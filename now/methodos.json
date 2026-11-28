@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T16:25:40.429444+00:00",
+  "generated_at": "2026-11-28T15:18:28.874653+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "type": "cardio",
     "status": "completed",
     "exercises": [
@@ -16,10 +16,11 @@
     ]
   },
   "acwr": {
-    "asOfDate": "2026-11-27",
-    "acute": 101,
-    "chronic": 47.25,
-    "acwr": 2.14,
+    "asOfDate": "2026-11-28",
+    "acute": 1777.87,
+    "chronic": 899.3,
+    "acwr": 1.98,
+    "zone": "danger_zone",
     "deloadFlag": true
   },
   "profile_url": "https://methodos.barati.dev"
