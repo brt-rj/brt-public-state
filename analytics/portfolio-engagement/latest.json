@@ -1,13 +1,7 @@
 {
   "chart": {
     "dimension": "referrer_utm",
-    "series": [
-      {
-        "count": 2,
-        "label": "barati.dev",
-        "source_type": "referrer"
-      }
-    ],
+    "series": [],
     "type": "breakdown"
   },
   "coverage": {
@@ -18,30 +12,23 @@
   },
   "error": null,
   "freshness": {
-    "last_attempt_at": "2026-11-28T00:00:20.310549Z",
-    "last_success_at": "2026-11-28T00:00:20.310549Z"
+    "last_attempt_at": "2026-11-29T00:00:18.618483Z",
+    "last_success_at": "2026-11-29T00:00:18.618483Z"
   },
   "kpis": {
-    "avg_observed_session_seconds": 4.6,
-    "demo_launches_total": 1,
-    "outbound_clicks": 1,
-    "pageviews": 2,
-    "sessions": 1
+    "avg_observed_session_seconds": null,
+    "demo_launches_total": 0,
+    "outbound_clicks": 0,
+    "pageviews": 0,
+    "sessions": 0
   },
   "ok": true,
   "status": "fresh",
-  "table": [
-    {
-      "card_clicks": 1,
-      "demo_launches": 1,
-      "project": "no-flab-brief",
-      "project_title": "No-Flab Brief"
-    }
-  ],
-  "updated_at": "2026-11-28T00:00:20.310549Z",
+  "table": [],
+  "updated_at": "2026-11-29T00:00:18.618483Z",
   "window": {
     "days": 30,
-    "end_at": "2026-11-28T00:00:00Z",
-    "start_at": "2026-10-29T00:00:00Z"
+    "end_at": "2026-11-29T00:00:00Z",
+    "start_at": "2026-10-30T00:00:00Z"
   }
 }
