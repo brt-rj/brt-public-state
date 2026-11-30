@@ -1,30 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T15:20:39.209686+00:00",
-  "ok": true,
-  "now_playing": null,
-  "recently_played": [
-    {
-      "name": "Neela Vaanam",
-      "artist": "Priya Hemesh, Kamal Haasan",
-      "album_art_url": "https://i.scdn.co/image/ab67616d0000b2734b6f1ed2285387b776d7a200",
-      "url": "https://open.spotify.com/track/3Uo9rRELbWvuIvTBPL4KPq",
-      "played_at": "2026-11-29T14:44:54.567Z"
-    },
-    {
-      "name": "Neela Vaanam",
-      "artist": "Priya Hemesh, Kamal Haasan",
-      "album_art_url": "https://i.scdn.co/image/ab67616d0000b2734b6f1ed2285387b776d7a200",
-      "url": "https://open.spotify.com/track/3Uo9rRELbWvuIvTBPL4KPq",
-      "played_at": "2026-11-29T14:24:42.057Z"
-    },
-    {
-      "name": "Neela Vaanam",
-      "artist": "Priya Hemesh, Kamal Haasan",
-      "album_art_url": "https://i.scdn.co/image/ab67616d0000b2734b6f1ed2285387b776d7a200",
-      "url": "https://open.spotify.com/track/3Uo9rRELbWvuIvTBPL4KPq",
-      "played_at": "2026-11-29T11:25:43.729Z"
-    }
-  ],
-  "profile_url": "https://open.spotify.com"
+  "generated_at": "2026-11-30T18:50:15.550557+00:00",
+  "ok": false,
+  "error": "Server error '503 Service Unavailable' for url 'https://api.spotify.com/v1/me/player/currently-playing'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
 }
