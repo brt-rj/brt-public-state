@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T15:20:40.322107+00:00",
+  "generated_at": "2026-11-30T18:50:17.220589+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "type": "cardio",
     "status": "completed",
     "exercises": [
@@ -16,10 +16,10 @@
     ]
   },
   "acwr": {
-    "asOfDate": "2026-11-29",
-    "acute": 1543.06,
-    "chronic": 943.49,
-    "acwr": 1.64,
+    "asOfDate": "2026-11-30",
+    "acute": 1711.16,
+    "chronic": 924.26,
+    "acwr": 1.85,
     "zone": "danger_zone",
     "deloadFlag": true
   },
