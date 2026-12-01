@@ -1,0 +1,5376 @@
+{
+  "clusters": [
+    {
+      "article_count": 12,
+      "cluster_id": "cluster-87ef5bf41aa5",
+      "metrics": {
+        "coverage": 1.0,
+        "diversity": 0.25,
+        "freshness": 0.889,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T22:04:09Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Apple\u2019s cheapest MacBook is down to $599, and Microsoft\u2019s 13.8-inch Surface Laptop is $470 off.",
+        "title": "The 8 Best Cyber Monday Deals on Laptops (2026): Last Call for up to $800 Off",
+        "url": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/"
+      },
+      "score": 0.422,
+      "source_class_rank": 1,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-f28ef539f0a1",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.918,
+        "gravity": 0.0,
+        "prominence": 0.898
+      },
+      "newest_published_at": "2026-11-30T22:55:32Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "cirg.org",
+        "summary": "",
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+        "url": "https://cirg.org/statements/1/?dedupe"
+      },
+      "score": 0.383,
+      "source_class_rank": 1,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 13,
+      "cluster_id": "cluster-b40cbff11408",
+      "metrics": {
+        "coverage": 1.0,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:53Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Bedford Today",
+        "summary": "The conference was co-hosted by the China Association of Agricultural Science Societies and Shandong Agricultural University, and organized by Yangxin Niuzhigu Industrial Park",
+        "title": "Beef cattle industry conference held in Binzhou",
+        "url": "https://www.bedfordtoday.co.uk/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+      },
+      "score": 0.204,
+      "source_class_rank": 1,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": [
+        {
+          "publisher": "Burnley Express",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.burnleyexpress.net/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        },
+        {
+          "publisher": "Glasgowworld",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.glasgowworld.com/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        },
+        {
+          "publisher": "Hartlepool Mail",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.hartlepoolmail.co.uk/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        },
+        {
+          "publisher": "Leighton Buzzard Observer",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.leightonbuzzardonline.co.uk/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        },
+        {
+          "publisher": "Northumberland Gazette",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.northumberlandgazette.co.uk/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        },
+        {
+          "publisher": "Shields Gazette",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.shieldsgazette.com/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        },
+        {
+          "publisher": "Sussexworld",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.sussexexpress.co.uk/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        },
+        {
+          "publisher": "The Scotsman",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.scotsman.com/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        },
+        {
+          "publisher": "Warwickshireworld",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.warwickshireworld.com/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        },
+        {
+          "publisher": "Worksop Guardian",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.worksopguardian.co.uk/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        },
+        {
+          "publisher": "Yorkshire Evening Post",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.yorkshireeveningpost.co.uk/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        },
+        {
+          "publisher": "Yorkshire Post",
+          "title": "Beef cattle industry conference held in Binzhou",
+          "url": "https://www.yorkshirepost.co.uk/must-read/second-conference-beef-cattle-industry-chain-held-binzhou-9382621"
+        }
+      ]
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3b9d6465de68",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.921,
+        "gravity": 0.0,
+        "prominence": 0.769
+      },
+      "newest_published_at": "2026-11-30T23:00:42Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "",
+        "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+        "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+      },
+      "score": 0.348,
+      "source_class_rank": 2,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 6,
+      "cluster_id": "cluster-30b721962f19",
+      "metrics": {
+        "coverage": 0.812,
+        "diversity": 0.25,
+        "freshness": 0.805,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T19:30:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "We found discounts on toys and games we\u2019ve played with and loved, from Magna-Tiles to the crowd-pleasing Herd Mentality.",
+        "title": "Last Call for the Best Cyber Monday Toy Deals (2026): Lego, Board Games, Toys",
+        "url": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/"
+      },
+      "score": 0.344,
+      "source_class_rank": 2,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 2,
+      "cluster_id": "cluster-d2227d1c016e",
+      "metrics": {
+        "coverage": 0.458,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Pr Newswire Apac",
+        "summary": "One system lets investigators focus on their research and helps pharmaceutical companies support more studies with less effort and less waste. NOTTINGHAM, England, Nov. 30, 2026 /PRNewswire/ -- Perceptive eClinical today announced the launch of ClinPhone Pro IST, a new solution built on the ClinPhone Pro platform that simplifies drug supply for investigator-sponsored trials (ISTs), bringing every study in a portfolio into a single system. ISTs are led by physicians and academic groups to test th",
+        "title": "Perceptive eClinical Launches ClinPhone Pro IST to Take the Administrative Burden Out of Investigator-Sponsored Trials",
+        "url": "https://en.prnasia.com/story/558593-0.shtml"
+      },
+      "score": 0.119,
+      "source_class_rank": 2,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": [
+        {
+          "publisher": "Pr Newswire Apac",
+          "title": "Perceptive eClinical Launches ClinPhone Pro IST to Take the Administrative Burden Out of Investigator-Sponsored Trials",
+          "url": "https://www.prnewswire.com/apac/news-releases/perceptive-eclinical-launches-clinphone-pro-ist-to-take-the-administrative-burden-out-of-investigator-sponsored-trials-302952606.html"
+        }
+      ]
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-edec2739e51e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.839,
+        "gravity": 0.0,
+        "prominence": 0.867
+      },
+      "newest_published_at": "2026-11-30T20:35:08Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "synthanatomy.com",
+        "summary": "",
+        "title": "Behringer shuts down its German development center after 37 Years",
+        "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html"
+      },
+      "score": 0.342,
+      "source_class_rank": 3,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 2,
+      "cluster_id": "cluster-a439905d9012",
+      "metrics": {
+        "coverage": 0.458,
+        "diversity": 0.5,
+        "freshness": 0.914,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T22:47:56Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "It describes low quality propaganda produced using AI and distributed online, said Oxford University Press.",
+        "title": "'Slopaganda' named Oxford word of the year 2026",
+        "url": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.333,
+      "source_class_rank": 3,
+      "source_classes": [
+        "Hacker News",
+        "RSS"
+      ],
+      "supporting_articles": [
+        {
+          "publisher": "bbc.com",
+          "title": "'Slopaganda' named Oxford word of the year 2026",
+          "url": "https://www.bbc.com/news/articles/c6rrgeevnw8lo"
+        }
+      ]
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e5ce217b122b",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Birmingham Live",
+        "summary": "",
+        "title": "Andy Burnham government confirms 7 new rules for millions of social housing tenants",
+        "url": "https://www.birminghammail.co.uk/news/midlands-news/andy-burnham-government-confirms-7-34986339"
+      },
+      "score": 0.093,
+      "source_class_rank": 3,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e10cd15ab2ee",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.939,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T23:29:26Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "\"We made our accounting folks extremely ecstatic.\"",
+        "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+        "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
+      },
+      "score": 0.279,
+      "source_class_rank": 4,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-24daca621b23",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Biztoc",
+        "summary": "The post She\u2019ll Inherit Her Father\u2019s $300,000 Annuity and His $300,000 in Stocks. The Stocks Will Get a Tax-Free Step-Up. The Annuity\u2019s Gain Will Be Taxed as Her Income appeared first on 24/7 Wall St.. A retired person with $300,000 in a nonqualified deferred annuity and another $300,000 in a\u2026",
+        "title": "She\u2019ll Inherit Her Father\u2019s $300,000 Annuity and His $300,000 in Stocks. The Stocks Will Get a Tax-Free Step-Up. The Annuity\u2019s Gain Will Be Taxed as Her Income",
+        "url": "https://biztoc.com/x/fd539e190ed5def3"
+      },
+      "score": 0.093,
+      "source_class_rank": 4,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e6e5975a76bb",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.797,
+        "gravity": 0.0,
+        "prominence": 0.938
+      },
+      "newest_published_at": "2026-11-30T19:15:22Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "reddit.com",
+        "summary": "",
+        "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/"
+      },
+      "score": 0.342,
+      "source_class_rank": 4,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-748fc35668bb",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Chicago Tribune",
+        "summary": "A masked federal immigration agent dragged a man in a red apron out of a grocery store in rural California on Sunday morning, then pepper sprayed others who were holding the man\u2019s legs to try to keep him inside.",
+        "title": "Video shows ICE agent dragging man out of a California grocery store as others cling to his legs",
+        "url": "https://www.chicagotribune.com/2026/11/30/video-ice-agent-california-grocery-store/"
+      },
+      "score": 0.093,
+      "source_class_rank": 5,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ec81490df1ca",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.92,
+        "gravity": 0.0,
+        "prominence": 0.74
+      },
+      "newest_published_at": "2026-11-30T22:58:26Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "media4k.pages.dev",
+        "summary": "",
+        "title": "Best Buy will officially sell physical media in stores again",
+        "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/"
+      },
+      "score": 0.34,
+      "source_class_rank": 5,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-84bbf33267e8",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.937,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T23:27:25Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+        "title": "Allstate\u2019s tech outage enters second week as some systems come back online",
+        "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+      },
+      "score": 0.279,
+      "source_class_rank": 5,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3a5ed01af664",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.814,
+        "gravity": 0.0,
+        "prominence": 0.897
+      },
+      "newest_published_at": "2026-11-30T19:48:01Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "crowdgpt.net",
+        "summary": "",
+        "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+        "url": "https://www.crowdgpt.net/"
+      },
+      "score": 0.339,
+      "source_class_rank": 6,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-6ba01d67c508",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Finanznachrichten.de",
+        "summary": "Ray Therapeutics (RayTx), a clinical-stage biopharmaceutical company pioneering optogenetic vision restoration therapies for those living with severe retinal degenerations, today announced that the...",
+        "title": "Ray Therapeutics, Inc.: Ray Therapeutics to Present Phase 1/2 Results for RTx-015 in Retinitis Pigmentosa at FLORetina-ICOOR 2026",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70260786-ray-therapeutics-inc-ray-therapeutics-to-present-phase-1-2-results-for-rtx-015-in-retinitis-pigmentosa-at-floretina-icoor-2026-004.htm"
+      },
+      "score": 0.093,
+      "source_class_rank": 6,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d37743f5b6b4",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.911,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T22:43:06Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "World champion Wu Yize holds off a spirited Michael Holt fightback to win 6-5 in a decider as he books his place in the last 16 of the UK Championship at the York Barbican.",
+        "title": "Wu holds off Holt as Ding stuns Carter at UK Championship",
+        "url": "https://www.bbc.co.uk/sport/snooker/articles/cry490qk24xyo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.271,
+      "source_class_rank": 6,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-2aaa9ddd829f",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.868,
+        "gravity": 0.0,
+        "prominence": 0.811
+      },
+      "newest_published_at": "2026-11-30T21:27:13Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "lemire.me",
+        "summary": "",
+        "title": "Writing a paper is no longer a signal",
+        "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"
+      },
+      "score": 0.339,
+      "source_class_rank": 7,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-0728fe320e45",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.91,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T22:40:40Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+        "title": "Nine European gadgets worth gifting this holiday season",
+        "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/"
+      },
+      "score": 0.27,
+      "source_class_rank": 7,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-7acf60682a73",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Finanznachrichten.de",
+        "summary": "Omilia has earned the AWS AI Competency in the Generative AI category, recognizing its technical proficiency and proven customer success in implementing Generative AI technologiesOmilia, the Self-L...",
+        "title": "Omilia Achieves the AWS Generative AI Competency",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70260784-omilia-achieves-the-aws-generative-ai-competency-004.htm"
+      },
+      "score": 0.093,
+      "source_class_rank": 7,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-51fcb62587bf",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.774,
+        "gravity": 0.0,
+        "prominence": 0.917
+      },
+      "newest_published_at": "2026-11-30T18:28:15Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "piyh.github.io",
+        "summary": "",
+        "title": "A 5090 has more transistors than existed on the planet in 1972",
+        "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/"
+      },
+      "score": 0.327,
+      "source_class_rank": 8,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-a196e41e25cc",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.907,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T22:36:23Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit.",
+        "title": "Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
+        "url": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/"
+      },
+      "score": 0.27,
+      "source_class_rank": 8,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ab3e4e32456b",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Finanznachrichten.de",
+        "summary": "TeamViewer achieves ISO/IEC 42001 certification, reinforcing its commitment to responsible AI governance Independent audits validate TeamViewer's management system for governing AI across corporate...",
+        "title": "TeamViewer Germany GmbH: TeamViewer achieves ISO/IEC 42001 certification, reinforcing its commitment to responsible AI governance",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70260787-teamviewer-germany-gmbh-teamviewer-achieves-iso-iec-42001-certification-reinforcing-its-commitment-to-responsible-ai-governance-008.htm"
+      },
+      "score": 0.093,
+      "source_class_rank": 8,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d86e85700e3d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.918,
+        "gravity": 0.0,
+        "prominence": 0.664
+      },
+      "newest_published_at": "2026-11-30T22:54:47Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "micjm.com",
+        "summary": "",
+        "title": "Opus 5.5 is the most condescending model",
+        "url": "https://micjm.com/blog/opus-5.5-most-condescending/"
+      },
+      "score": 0.318,
+      "source_class_rank": 9,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-8525909281b6",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.905,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T22:33:20Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Paul McGuinness, who managed U2 for 35 years, has died aged 75.",
+        "title": "Death of former manager Paul McGuinness an 'incalculable loss' - U2",
+        "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.269,
+      "source_class_rank": 9,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-be917e58ffdb",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Finanznachrichten.de",
+        "summary": "WASHINGTON (dpa-AFX) - Worldwide measles deaths are at a historic low as more children are vaccinated, the World Health Organization said in a report released last week. In 2025, an estimated 72,0...",
+        "title": "Measles Deaths At Historic Low, WHO Says",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70260783-measles-deaths-at-historic-low-who-says-020.htm"
+      },
+      "score": 0.093,
+      "source_class_rank": 9,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-24ac1af8e2f0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Finanznachrichten.de",
+        "summary": "BRUSSELS/FRANKFURT/PARIS (dpa-AFX) - Lifted by the momentum in AI-related stocks, the DAX benchmark is close to recording a three-day gaining streak. Renewed enthusiasm in artificial intelligence ...",
+        "title": "DAX Extends Gains On Monday",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70260782-dax-extends-gains-on-monday-020.htm"
+      },
+      "score": 0.093,
+      "source_class_rank": 10,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d3adf2f9193a",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.897,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T22:19:21Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+        "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+        "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+      },
+      "score": 0.267,
+      "source_class_rank": 10,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-1802f8bfddc9",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.867,
+        "gravity": 0.0,
+        "prominence": 0.727
+      },
+      "newest_published_at": "2026-11-30T21:26:04Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "usb2shell.com",
+        "summary": "",
+        "title": "Usb2shell: Root on Linux from a USB Plug-In",
+        "url": "https://usb2shell.com/"
+      },
+      "score": 0.317,
+      "source_class_rank": 10,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-8ae3832e18f7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.784,
+        "gravity": 0.0,
+        "prominence": 0.835
+      },
+      "newest_published_at": "2026-11-30T18:49:06Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "openai.com",
+        "summary": "",
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+      },
+      "score": 0.312,
+      "source_class_rank": 11,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-9dc42c9b05c0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.893,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T22:12:15Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NPR",
+        "summary": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
+        "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan"
+      },
+      "score": 0.266,
+      "source_class_rank": 11,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-0378542c6df0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Finanznachrichten.de",
+        "summary": "Harris Williams, a global investment bank specializing in M&A and private capital advisory services, today announced that Christopher Ragazzo has joined the firm as a Senior Advisor to its Primary...",
+        "title": "Harris Williams Hires Christopher Ragazzo as Senior Advisor, Primary Fund Placement",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70260785-harris-williams-hires-christopher-ragazzo-as-senior-advisor-primary-fund-placement-004.htm"
+      },
+      "score": 0.093,
+      "source_class_rank": 11,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-4900b56a4b82",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Finanznachrichten.de",
+        "summary": "CANACCORD GENUITY GROUP INC. THROUGH ITS WEALTH MANAGEMENT BUSINESS IN THE UK & CROWN DEPENDENCIES ANNOUNCES THE COMPLETION OF THE ACQUISITION OF EFG HARRIS ALLDAY TORONTO, Nov. 30, 2026 /PRNewswir...",
+        "title": "CANACCORD GENUITY GROUP INC. THROUGH ITS WEALTH MANAGEMENT BUSINESS IN THE UK & CROWN DEPENDENCIES ANNOUNCES THE COMPLETION OF THE ACQUISITION OF EFG HARRIS ALLDAY",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70260788-canaccord-genuity-group-inc-through-its-wealth-management-business-in-the-uk-crown-dependencies-announces-the-completion-of-the-acquisition-of-efg-008.htm"
+      },
+      "score": 0.093,
+      "source_class_rank": 12,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-fa50836e0f7a",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.695,
+        "gravity": 0.0,
+        "prominence": 1.0
+      },
+      "newest_published_at": "2026-11-30T15:41:36Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "twitter.com",
+        "summary": "See also \n<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F;anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F;anthropic...</a><p><a href=\"https:&#x2F;&#x2F;scottaaronson.blog&#x2F;?p=10405\" rel=\"nofollow\">https:&#x2F;&#x2F;scottaaronson.blog&#x2F;?p=10405</a>",
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277"
+      },
+      "score": 0.311,
+      "source_class_rank": 12,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-03ddeba422f2",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.892,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T22:09:54Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.",
+        "title": "Russell Brand accuser speaks out to criticise use of rape myths in court",
+        "url": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.265,
+      "source_class_rank": 12,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b844a7187d60",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.891,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T22:07:30Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "US companies like Tesla still depend heavily on China\u2019s robotics supply chain.",
+        "title": "China\u2019s new export rules may block US access to robotics hardware",
+        "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+      },
+      "score": 0.265,
+      "source_class_rank": 13,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-894cde00efb1",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.765,
+        "gravity": 0.0,
+        "prominence": 0.856
+      },
+      "newest_published_at": "2026-11-30T18:11:45Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "careersatdoordash.com",
+        "summary": "",
+        "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+        "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+      },
+      "score": 0.309,
+      "source_class_rank": 13,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-a371829a68b4",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Geo Tv",
+        "summary": "King Charles, Prince Harry secret meeting leak: Who was behind it? King Charles and Prince Harry\u2019s meeting had been kept tightly under wraps and reports have claimed that the monarch took every measure to make sure it stays that way. According to Royal Rota reporter Rebecca...",
+        "title": "King Charles, Prince Harry secret meeting leak: Who was behind it?",
+        "url": "https://www.geo.tv/latest/693226-king-charles-prince-harry-secret-meeting-leak-who-was-behind-it"
+      },
+      "score": 0.093,
+      "source_class_rank": 13,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-2aadf17f6954",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.766,
+        "gravity": 0.0,
+        "prominence": 0.85
+      },
+      "newest_published_at": "2026-11-30T18:13:02Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "twitter.com",
+        "summary": "",
+        "title": "No WiFi on British Airways today: SSL certificate expired",
+        "url": "https://twitter.com/andrewjscott/status/2127358922671497266"
+      },
+      "score": 0.308,
+      "source_class_rank": 14,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b5d8d9be35bb",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Headtopics",
+        "summary": "A stretch of Route 322 in Mifflin County is shut down Sunday afternoon after a crash and fire.",
+        "title": "3-vehicle crash, fire shuts down stretch of Route 322 in Mifflin County",
+        "url": "https://us.headtopics.com/news/3-vehicle-crash-fire-shuts-down-stretch-of-route-322-in-90314570"
+      },
+      "score": 0.093,
+      "source_class_rank": 14,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-374944756c30",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.888,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T22:03:24Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+        "title": "Estonia's border shutdown with Russia poses dilemma for families",
+        "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.264,
+      "source_class_rank": 14,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-7bdebb9bfa7d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Headtopics",
+        "summary": "CD Projekt Red reveals Ciri replaces Geralt in Witcher 4, focusing on emotional choices and flexible gameplay with a target release of 2028.",
+        "title": "Witcher 4 Story Update Ciri Gameplay Details 2028 Release",
+        "url": "https://us.headtopics.com/news/witcher-4-story-update-ciri-gameplay-details-2028-release-90314583"
+      },
+      "score": 0.093,
+      "source_class_rank": 15,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5b511ec67dc9",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.788,
+        "gravity": 0.0,
+        "prominence": 0.791
+      },
+      "newest_published_at": "2026-11-30T18:56:37Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "netflixtechblog.com",
+        "summary": "",
+        "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+        "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da"
+      },
+      "score": 0.303,
+      "source_class_rank": 15,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-65b84df45eed",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.879,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T21:47:33Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Some of the best looks from the 2026 Fashion Awards in London's Royal Albert Hall.",
+        "title": "Fashion Awards 2026: Stars on the red carpet in pictures",
+        "url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.261,
+      "source_class_rank": 15,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-574c2b3473b1",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.874,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T21:38:56Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "From Kindles and Echo speakers to smart-home gadgets and Fire TV devices, these are the Amazon deals worth grabbing before Cyber Monday ends.",
+        "title": "Your Last Chance to Score Deals on Kindles, Echo Speakers, and More (2026)",
+        "url": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/"
+      },
+      "score": 0.26,
+      "source_class_rank": 16,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-1abb84b1aee3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.69,
+        "gravity": 0.0,
+        "prominence": 0.899
+      },
+      "newest_published_at": "2026-11-30T15:30:16Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "techxplore.com",
+        "summary": "",
+        "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+        "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html"
+      },
+      "score": 0.288,
+      "source_class_rank": 16,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-dd9e628f089c",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Headtopics",
+        "summary": "Netflix officially launches its dedicated 'Home of Anime' hub on December 1, 2026, featuring global rankings and new Japanese content initiatives to rival Crunchyroll's market dominance.",
+        "title": "Netflix Launches Home of Anime Hub to Challenge Crunchyroll",
+        "url": "https://us.headtopics.com/news/netflix-launches-home-of-anime-hub-to-challenge-crunchyroll-90314594"
+      },
+      "score": 0.093,
+      "source_class_rank": 16,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-414b98fc799a",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.799,
+        "gravity": 0.0,
+        "prominence": 0.692
+      },
+      "newest_published_at": "2026-11-30T19:18:14Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "devicedaw.github.io",
+        "summary": "",
+        "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+        "url": "https://devicedaw.github.io/"
+      },
+      "score": 0.284,
+      "source_class_rank": 17,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-11bb76ed6122",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.873,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T21:37:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Snopes",
+        "summary": "The claim stemmed from a New York Times article that said the Pentagon dismissed a lead azide removal method that didn't require a detonation.",
+        "title": "Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa?",
+        "url": "https://www.snopes.com/news/2026/11/30/iowa-lead-azide-hegseth-no-blast-solution/"
+      },
+      "score": 0.26,
+      "source_class_rank": 17,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-4dfe7e2892c1",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Headtopics",
+        "summary": "ScreenRant lists top crime movies for Grand Theft Auto Online missions, highlighting Point Break and The Dark Knight.",
+        "title": "ScreenRant Ranks Best Crime Films for GTA Online Adaptations",
+        "url": "https://headtopics.com/news/screenrant-ranks-best-crime-films-for-gta-online-adaptations-90314603"
+      },
+      "score": 0.093,
+      "source_class_rank": 17,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5ac59998f49a",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.868,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T21:27:32Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "I know you said you were done shopping, but hear me out.",
+        "title": "Up to 30% Off Alo Yoga\u2014Shop Before the Cyber Monday Sale Ends (2026)",
+        "url": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/"
+      },
+      "score": 0.258,
+      "source_class_rank": 18,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-4d680806fe3b",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.641,
+        "gravity": 0.0,
+        "prominence": 0.962
+      },
+      "newest_published_at": "2026-11-30T13:35:52Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "darioamodei.com",
+        "summary": "<a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-models-safety-concerns\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-model...</a>",
+        "title": "We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      },
+      "score": 0.279,
+      "source_class_rank": 18,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-8b594144eb8e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Headtopics",
+        "summary": "Mel Day remains absent in Tracker season 4 episodes 7 and 8 despite her crucial role. Discover why Cassady McClincy Zhang misses the latest episode and what it means for the season finale.",
+        "title": "Tracker Season 4 Episode 8 Mel Day Absence Explained",
+        "url": "https://us.headtopics.com/news/tracker-season-4-episode-8-mel-day-absence-explained-90314587"
+      },
+      "score": 0.093,
+      "source_class_rank": 18,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b686463cf521",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.627,
+        "gravity": 0.0,
+        "prominence": 0.969
+      },
+      "newest_published_at": "2026-11-30T13:00:19Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "weights-as-code.pages.dev",
+        "summary": "",
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "url": "https://weights-as-code.pages.dev/"
+      },
+      "score": 0.274,
+      "source_class_rank": 19,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d3d486201f95",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.868,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T21:27:12Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "(RED) Apple products return for World AIDS day.",
+        "title": "Apple launches its first (RED) products in three years",
+        "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/"
+      },
+      "score": 0.258,
+      "source_class_rank": 19,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-469aa2e2d6ef",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Headtopics",
+        "summary": "A road is closed in York County on Saturday morning after a crash brought down a utility pole.",
+        "title": "Road closed after crash downs utility pole in York County",
+        "url": "https://us.headtopics.com/news/road-closed-after-crash-downs-utility-pole-in-york-county-90314564"
+      },
+      "score": 0.093,
+      "source_class_rank": 19,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-683e92fc97f3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.862,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T21:17:40Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+        "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+      },
+      "score": 0.256,
+      "source_class_rank": 20,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-9770160d3226",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.613,
+        "gravity": 0.0,
+        "prominence": 1.0
+      },
+      "newest_published_at": "2026-11-30T12:24:47Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "",
+        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "url": "https://github.com/QuixiAI/nvdriver"
+      },
+      "score": 0.274,
+      "source_class_rank": 20,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e3caae36042f",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "News9live",
+        "summary": "After the Labubu doll craze, the Chu Chu hammer is emerging as another social media toy trend. The miniature squeaky hammer doubles as a fidget toy and fashion accessory, with its funny sounds, cartoon designs and affordable pricing attracting attention online.",
+        "title": "What is Chu Chu hammer? The squeaky toy taking social media by storm",
+        "url": "https://www.news9live.com/viral-news/chu-chu-hammer-viral-toy-after-labubu-price-in-india-social-media-trend-3029054"
+      },
+      "score": 0.093,
+      "source_class_rank": 20,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-1946bb6015d7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Pr Newswire",
+        "summary": "Includes Observations from Robert Chapek and M. Ashton Hudson on How They Will Contribute to Vail's Board of Directors Urges Shareholders to Vote \"FOR\" Robert Chapek and M. Ashton Hudson on the BLUE Proxy Card AUSTIN, Texas, Nov. 30, 2026 /PRNewswire/ -- Oasis Management Company Ltd....",
+        "title": "Oasis Management Sends Letter to Vail Resorts Shareholders Highlighting the Experience and Perspectives of its Nominees",
+        "url": "https://www.prnewswire.com/news-releases/oasis-management-sends-letter-to-vail-resorts-shareholders-highlighting-the-experience-and-perspectives-of-its-nominees-302952605.html"
+      },
+      "score": 0.093,
+      "source_class_rank": 21,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-c7ff211e3823",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.897,
+        "gravity": 0.0,
+        "prominence": 0.52
+      },
+      "newest_published_at": "2026-11-30T22:18:48Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "italiaciv.it",
+        "summary": "",
+        "title": "ItaliaCiv",
+        "url": "https://italiaciv.it/"
+      },
+      "score": 0.272,
+      "source_class_rank": 21,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-815b0751d071",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.861,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T21:15:50Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "WIRED reviewers have been working at these standing desks for years to find the best options for your home office.",
+        "title": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
+        "url": "https://www.wired.com/gallery/best-standing-desks/"
+      },
+      "score": 0.256,
+      "source_class_rank": 21,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d1accf82ba42",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.607,
+        "gravity": 0.0,
+        "prominence": 1.0
+      },
+      "newest_published_at": "2026-11-30T12:09:28Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "reddit.com",
+        "summary": "",
+        "title": "People report Claude sabotages any ML-related projects/tasks",
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+      },
+      "score": 0.271,
+      "source_class_rank": 22,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-1173bdfa3e6d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.854,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T21:02:11Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Don\u2019t snooze on these savings\u2014Cyber Monday mattress deals are winding down.",
+        "title": "Last Call: Get Up to 55% Off With These Cyber Monday Mattress Deals (2026)",
+        "url": "https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026/"
+      },
+      "score": 0.254,
+      "source_class_rank": 22,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-71118d155ce7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "The Star",
+        "summary": "MELAKA: The Higher Education Ministry has strengthened its guidelines on research fund management to help universities identify and report unspent allocations more transparently, rather than allow them to accumulate.",
+        "title": "Higher Education Ministry tightens guidelines to ensure research funds are utilised",
+        "url": "https://www.thestar.com.my/news/nation/2026/11/30/higher-education-ministry-tightens-guidelines-to-ensure-research-funds-are-utilised"
+      },
+      "score": 0.093,
+      "source_class_rank": 22,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-7d7de6e28f38",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.853,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T20:59:55Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+        "title": "Nvidia is reportedly considering \u2018sweeping changes\u2019 to its board following the Jensen Huang crisis",
+        "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+      },
+      "score": 0.253,
+      "source_class_rank": 23,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3a1172b4798f",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.724,
+        "gravity": 0.0,
+        "prominence": 0.741
+      },
+      "newest_published_at": "2026-11-30T16:45:17Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "newsletter.maartengrootendorst.com",
+        "summary": "",
+        "title": "A Visual Guide to Agent Harnesses",
+        "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+      },
+      "score": 0.268,
+      "source_class_rank": 23,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3c4d150a7e05",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:06:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "The Star",
+        "summary": "Indonesia's National Police have fired four-star general Listyo Sigit Prabowo following an eight-hour-long ethics hearing into allegations that the former police chief orchestrated a wiretapping scheme targeting President Prabowo Subianto.",
+        "title": "Indonesian police fire ex-chief Listyo over alleged plot to wiretap Prabowo",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/indonesian-police-fire-ex-chief-listyo-over-alleged-plot-to-wiretap-prabowo"
+      },
+      "score": 0.093,
+      "source_class_rank": 23,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-25b939f0afb1",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.7,
+        "gravity": 0.0,
+        "prominence": 0.775
+      },
+      "newest_published_at": "2026-11-30T15:52:05Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "claude.com",
+        "summary": "",
+        "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+        "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+      },
+      "score": 0.266,
+      "source_class_rank": 24,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d2c029237f79",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.848,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T20:50:53Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.",
+        "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+        "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.252,
+      "source_class_rank": 24,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-77a42db38822",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:59Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Biztoc",
+        "summary": "A powerful 7.4-magnitude earthquake struck the Bering Sea near Alaska's Aleutian Islands on Sunday evening, prompting a temporary tsunami advisory for parts of Alaska and the Pribilof Islands. The advisory was later lifted, with officials confirming no tsunami threat to the United States or\u2026",
+        "title": "7.4-Magnitude Earthquake Near Alaska Triggers Brief Tsunami Advisory",
+        "url": "https://biztoc.com/x/e42f24e47ec20353"
+      },
+      "score": 0.093,
+      "source_class_rank": 24,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ce2191eebd44",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:59Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Ksat",
+        "summary": "The San Antonio Marathon kicks off Friday night with a 5K through a lit-up downtown, but the larger races unfold Sunday, with more than 22,000 runners taking over city streets and neighborhoods across San Antonio.",
+        "title": "What to know before San Antonio Marathon takes over city streets this weekend",
+        "url": "https://www.ksat.com/news/local/2026/11/30/what-to-know-before-san-antonio-marathon-takes-over-city-streets-this-weekend/"
+      },
+      "score": 0.093,
+      "source_class_rank": 25,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-072477c0ef96",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.764,
+        "gravity": 0.0,
+        "prominence": 0.657
+      },
+      "newest_published_at": "2026-11-30T18:08:05Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "",
+        "title": "FujiKit \u2013 Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+        "url": "https://github.com/maam00/fujikit"
+      },
+      "score": 0.263,
+      "source_class_rank": 25,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-29993e3e1d57",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.845,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T20:46:16Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NPR",
+        "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+        "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
+      },
+      "score": 0.251,
+      "source_class_rank": 25,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-468aee11a616",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:58Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Biztoc",
+        "summary": "The trial of the former Philippines president Rodrigo Duterte has been dubbed a test for global justice as the International Criminal Court (ICC) faces condemnation by Presidents Donald Trump, Xi Jinping and Vladimir Putin. The trial of the man nicknamed \"the punisher\" for his brutal war on drugs\u2026",
+        "title": "'The Punisher' Duterte On Trial\u2014Why It Matters For Trump, Xi and Putin",
+        "url": "https://biztoc.com/x/974cd7e72fb0e87d"
+      },
+      "score": 0.093,
+      "source_class_rank": 26,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-50d6b16188d2",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.845,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T20:45:23Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NPR",
+        "summary": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
+        "title": "These identical twins are making history, with one replacing the other in Congress",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins"
+      },
+      "score": 0.251,
+      "source_class_rank": 26,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-346e0262c619",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.609,
+        "gravity": 0.0,
+        "prominence": 0.942
+      },
+      "newest_published_at": "2026-11-30T12:15:41Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "rtfeldman.com",
+        "summary": "",
+        "title": "Roc version 0.1.0, eight years in the making",
+        "url": "https://rtfeldman.com/roc-0.1.0"
+      },
+      "score": 0.262,
+      "source_class_rank": 26,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-09570b228638",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.837,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T20:30:14Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
+        "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+        "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.249,
+      "source_class_rank": 27,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-17c1a6cefdf4",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.625,
+        "gravity": 0.0,
+        "prominence": 0.886
+      },
+      "newest_published_at": "2026-11-30T12:56:40Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "geohot.github.io",
+        "summary": "",
+        "title": "AI is now smarter than me",
+        "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+      },
+      "score": 0.258,
+      "source_class_rank": 27,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-6453a63d8017",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:58Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Malawi 24",
+        "summary": "This article was originally published on Malawi24\">Malawi24, Malawi's #1 independent news platform. The National Council for Higher Education (NCHE) has refused to accredit the Malawi University of Science and Technology (MUST) while warning universities in Malawi against graduating students from unaccredited programmes. The council accredited MUST\u2019s Blantyre campus following an assessment from 20 to 24 July 2026. The assessment also examined the university\u2019s capacity to offer distance [\u2026] Read ",
+        "title": "NCHE refuses to accredit MUST",
+        "url": "https://malawi24.com/2026/11/30/nche-refuses-to-accredit-must/"
+      },
+      "score": 0.093,
+      "source_class_rank": 27,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5bf16e406fc2",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.834,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T20:25:07Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+        "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+        "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.248,
+      "source_class_rank": 28,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-4acfa6bdcdfb",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.722,
+        "gravity": 0.0,
+        "prominence": 0.695
+      },
+      "newest_published_at": "2026-11-30T16:41:20Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "blog.jetbrains.com",
+        "summary": "",
+        "title": "JetBrains Subscription Prices Will Increase on February 1, 2027",
+        "url": "https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/"
+      },
+      "score": 0.257,
+      "source_class_rank": 28,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-11dbf7121ff4",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:58Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Right Side Broadcasting Network",
+        "summary": "Watch RSBN LIVE for breaking news and complete coverage of the White House Event with First Lady Melania Trump. Tune in at 9:30 am EST on November 30, 2026. The post LIVE: First Lady Melania Trump Welcomes Adopted & Military Children to the White House \u2013 11/30/26 first appeared on Right Side Broadcasting Network (RSBN).",
+        "title": "LIVE: First Lady Melania Trump Welcomes Adopted & Military Children to the White House \u2013 11/30/26",
+        "url": "https://www.rsbnetwork.com/video/live-first-lady-melania-trump-welcomes-adopted-military-children-to-the-white-house-11-30-26/"
+      },
+      "score": 0.093,
+      "source_class_rank": 28,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b050c6dad568",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.828,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T20:13:36Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+      },
+      "score": 0.246,
+      "source_class_rank": 29,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-74892f31a8d8",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:57Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Cnbc",
+        "summary": "Helima Croft, RBC Capital Markets global head of commodity strategy, joins 'Squawk Box' to discuss the state of the energy markets, impact of the U.S.-Iran war on oil prices, and more.",
+        "title": "The war remains the main character for the oil market right now, says RBC's Helima Croft",
+        "url": "https://www.cnbc.com/video/2026/11/30/the-war-remains-the-main-character-for-the-oil-market-right-now-says-rbcs-helima-croft.html"
+      },
+      "score": 0.093,
+      "source_class_rank": 29,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-129af4b095e2",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.909,
+        "gravity": 0.0,
+        "prominence": 0.45
+      },
+      "newest_published_at": "2026-11-30T22:39:12Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "cirgrg.org",
+        "summary": "",
+        "title": "Cryptography Incident Review Group Review Group",
+        "url": "https://cirgrg.org/"
+      },
+      "score": 0.256,
+      "source_class_rank": 29,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-19125ce4e9a0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:57Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "International Business Times",
+        "summary": "Rockstar's GTA 6 update 01.003.000 fixes weather glitches, graphics issues, mission blockers and Xbox performance problems.",
+        "title": "GTA 6 Update 01.003.000 Rolls Out as Players Raise Graphics and Performance Concerns",
+        "url": "https://www.ibtimes.sg/gta-6-update-01-003-000-rolls-out-players-raise-graphics-performance-concerns-96850"
+      },
+      "score": 0.093,
+      "source_class_rank": 30,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-6afeb81c17a7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.633,
+        "gravity": 0.0,
+        "prominence": 0.841
+      },
+      "newest_published_at": "2026-11-30T13:15:32Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "cdn77.com",
+        "summary": "",
+        "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+        "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
+      },
+      "score": 0.253,
+      "source_class_rank": 30,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-1ba0bb88eed4",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.826,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T20:09:28Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+        "title": "OpenAI\u2019s latest model cracked a  historical mystery. That\u2019s a warning for the future.",
+        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+      },
+      "score": 0.245,
+      "source_class_rank": 30,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ed879818883b",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:57Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Siliconrepublic",
+        "summary": "If you want to be part of a team that contributes to an organisation\u2019s resilience then consider an available role at one of these exciting companies.",
+        "title": "Jobs: Do you want to work in a resilience-based role in Ireland?",
+        "url": "https://www.siliconrepublic.com/jobs-news/jobs-resilience-roles-ireland-working-life-careers-skills"
+      },
+      "score": 0.093,
+      "source_class_rank": 31,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-72be6a7c3c0a",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.805,
+        "gravity": 0.0,
+        "prominence": 0.548
+      },
+      "newest_published_at": "2026-11-30T19:30:21Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "twitter.com",
+        "summary": "",
+        "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+        "url": "https://twitter.com/OpenRouter/status/2127441848339988867"
+      },
+      "score": 0.251,
+      "source_class_rank": 31,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-05fe51430862",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.816,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T19:51:31Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites\u2014vetted for price hikes and fake deals.",
+        "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+        "url": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/"
+      },
+      "score": 0.243,
+      "source_class_rank": 31,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-667c1cffd50c",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.814,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T19:46:57Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "They admit taking cufflinks and a clock from Anmer Hall on the Sandringham Estate.",
+        "title": "Two men plead guilty to burglary at home of William and Catherine",
+        "url": "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.242,
+      "source_class_rank": 32,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-390f1aaebb07",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:55Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Kfgo Radio",
+        "summary": "BERLIN, Nov 30 (Reuters) - German inflation slowed slightly in November to 2.7% year-on-year, preliminary data from the federal statistics office show...",
+        "title": "German inflation slows slightly in November",
+        "url": "https://kfgo.com/2026/11/30/german-inflation-slows-slightly-in-november/"
+      },
+      "score": 0.093,
+      "source_class_rank": 32,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-582ac7eba578",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.745,
+        "gravity": 0.0,
+        "prominence": 0.625
+      },
+      "newest_published_at": "2026-11-30T17:30:06Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "baldur.dk",
+        "summary": "",
+        "title": "How we got RCE in ARTEX",
+        "url": "https://baldur.dk/blog/artex-go-hack-yourself/"
+      },
+      "score": 0.249,
+      "source_class_rank": 32,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-21a6656b055d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.902,
+        "gravity": 0.0,
+        "prominence": 0.413
+      },
+      "newest_published_at": "2026-11-30T22:27:19Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "bel.belfortlabs.com",
+        "summary": "",
+        "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+        "url": "https://bel.belfortlabs.com/"
+      },
+      "score": 0.244,
+      "source_class_rank": 33,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-efe3c0ff84a3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:55Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Vccircle",
+        "summary": "Homegrown private equity firm Xponentia Capital Partners has started raising its third fund that could more than double its assets under management,...",
+        "title": "Xponentia aims to more than double AUM as it floats third PE fund",
+        "url": "https://www.vccircle.com/xponentiaaims-to-more-than-double-aum-as-it-floats-third-pe-fund"
+      },
+      "score": 0.093,
+      "source_class_rank": 33,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b23f9e4f36a1",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.813,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T19:45:37Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
+        "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+        "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
+      },
+      "score": 0.242,
+      "source_class_rank": 33,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-af4696ba4be2",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.754,
+        "gravity": 0.0,
+        "prominence": 0.57
+      },
+      "newest_published_at": "2026-11-30T17:47:14Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "gentable.ai",
+        "summary": "",
+        "title": "Compare AI models side by side in a spreadsheet format",
+        "url": "https://gentable.ai/"
+      },
+      "score": 0.24,
+      "source_class_rank": 34,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5f2f2aa854e3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:54Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Ammon News",
+        "summary": "Speaker of the Lower House of Parliament Ibrahim Tarawneh on Monday stressed the need for legislation that effectively deters terrorism and mechanisms to ensure its implementation, emphasizing that Jordan's national interests, security and stability must remain paramount in deliberations on proposed...",
+        "title": "Lower House Speaker calls for stronger counterterrorism legislation, effective enforcement",
+        "url": "https://en.ammonnews.net/article/97677"
+      },
+      "score": 0.093,
+      "source_class_rank": 34,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5c9443cca314",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.809,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T19:38:05Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+        "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+        "url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/"
+      },
+      "score": 0.241,
+      "source_class_rank": 34,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-697be9eb85eb",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.809,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T19:37:09Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+        "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+        "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.24,
+      "source_class_rank": 35,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d34a125565c4",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.844,
+        "gravity": 0.0,
+        "prominence": 0.457
+      },
+      "newest_published_at": "2026-11-30T20:43:12Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "forbes.com",
+        "summary": "",
+        "title": "Forbes 30 Under 30 Hall Of Shame",
+        "url": "https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/"
+      },
+      "score": 0.24,
+      "source_class_rank": 35,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ca3dc1f977d7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:54Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Biztoc",
+        "summary": "The Entire Business World on a Single Page with the Web's Most Comprehensive One-Stop Finance News Hub.",
+        "title": "Denmark Steps Up Life Science Funding to Keep Pace with China",
+        "url": "https://biztoc.com/x/801db177a8ea6683"
+      },
+      "score": 0.093,
+      "source_class_rank": 35,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d4112f24d481",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.619,
+        "gravity": 0.0,
+        "prominence": 0.771
+      },
+      "newest_published_at": "2026-11-30T12:41:57Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "ncase.me",
+        "summary": "",
+        "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+        "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf"
+      },
+      "score": 0.235,
+      "source_class_rank": 36,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-9c3925a02e20",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:54Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Timesofoman",
+        "summary": "Muscat\u2014 The members of the Shura Council were briefed today on the employment initiatives and targets for the period (2026\u20132030), as well as the...",
+        "title": "Shura Council reviews employment initiatives, draft national employment policy",
+        "url": "https://timesofoman.com//article/179780-shura-council-reviews-employment-initiatives-draft-national-employment-policy"
+      },
+      "score": 0.093,
+      "source_class_rank": 36,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-f96ca86b4b20",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.797,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T19:14:57Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+        "title": "Automattic\u2019s troubles continue with more layoffs, sources say",
+        "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"
+      },
+      "score": 0.237,
+      "source_class_rank": 36,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-813cf467a29a",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.878,
+        "gravity": 0.0,
+        "prominence": 0.372
+      },
+      "newest_published_at": "2026-11-30T21:45:25Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "gadgetreview.com",
+        "summary": "",
+        "title": "Physicist Discovers a Wormhole Model That Lets Humans Survive Time Travel Trip",
+        "url": "https://www.gadgetreview.com/physicist-discovers-a-wormhole-model-that-lets-humans-survive-time-travel-trip-building-one-is-another-matter"
+      },
+      "score": 0.227,
+      "source_class_rank": 37,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-271f9bf2f312",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.629,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-11-30T13:05:53Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Beforeitsnews",
+        "summary": "Thousands of girls and women report bleeding and miscarriages after French police use of teargas by tts-admin | Nov 29, 2026 Margeaux Seigneur \u2014 The Guardian Oct 27, 2026 For three years, Na\u00efma Di Piero says she barely had a period. [...]",
+        "title": "Thousands of girls and women report bleeding and miscarriages after French police use of teargas",
+        "url": "https://beforeitsnews.com/alternative/2026/11/thousands-of-girls-and-women-report-bleeding-and-miscarriages-after-french-police-use-of-teargas-3871280.html"
+      },
+      "score": 0.093,
+      "source_class_rank": 37,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-7e844224f3e3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.789,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:59:27Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
+        "title": "VAR-style manager challenges set for EFL Trophy trial",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.235,
+      "source_class_rank": 37,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-921781e4a843",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.78,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:41:40Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+        "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.232,
+      "source_class_rank": 38,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-118f16720a2d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.755,
+        "gravity": 0.0,
+        "prominence": 0.506
+      },
+      "newest_published_at": "2026-11-30T17:50:58Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "jeremykun.com",
+        "summary": "",
+        "title": "Homomorphically Encrypted Llama3-8B at 2 tokens/sec",
+        "url": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/"
+      },
+      "score": 0.226,
+      "source_class_rank": 38,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-6aaf0b0c9dae",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.953,
+        "gravity": 0.0,
+        "prominence": 0.272
+      },
+      "newest_published_at": "2026-11-30T23:53:03Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "businessinsider.com",
+        "summary": "",
+        "title": "Google CEO promises changes after user's automated account ban goes viral",
+        "url": "https://www.businessinsider.com/google-account-bans-locking-users-out-changes-sundar-pichai-2026-11"
+      },
+      "score": 0.218,
+      "source_class_rank": 39,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3886fc646286",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.78,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:40:42Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+        "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+        "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.232,
+      "source_class_rank": 39,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-52a601c58f38",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.901,
+        "gravity": 0.0,
+        "prominence": 0.312
+      },
+      "newest_published_at": "2026-11-30T22:26:04Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "gist.github.com",
+        "summary": "",
+        "title": "Philipp Emanuel Weidmann (P-E-W): Our Era's Aaron Swartz",
+        "url": "https://gist.github.com/Hellisotherpeople/b6554c0e03c7bb9ab9b0829b9062ff09"
+      },
+      "score": 0.217,
+      "source_class_rank": 40,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-7a269cc9b4d4",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.774,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:30:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Some of the best prices have already disappeared. Here are the discounts on WIRED-tested Apple gear you can still grab.",
+        "title": "Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+        "url": "https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026/"
+      },
+      "score": 0.23,
+      "source_class_rank": 40,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-6ede80c850cb",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.774,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:28:53Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
+        "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.23,
+      "source_class_rank": 41,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-c94f1c3172dc",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.68,
+        "gravity": 0.0,
+        "prominence": 0.57
+      },
+      "newest_published_at": "2026-11-30T15:06:39Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "nicole.express",
+        "summary": "",
+        "title": "The TV Mahjong Game: Straight and to the Point",
+        "url": "https://nicole.express/2026/girlfriend-mode-activated.html"
+      },
+      "score": 0.216,
+      "source_class_rank": 41,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-7620830fa953",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.774,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:28:09Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia\u2019s gain.",
+        "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+        "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
+      },
+      "score": 0.23,
+      "source_class_rank": 42,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e2fcfc3649f0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.922,
+        "gravity": 0.0,
+        "prominence": 0.285
+      },
+      "newest_published_at": "2026-11-30T23:02:12Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "",
+        "title": "Anthropic Papers on Lattice Attacks",
+        "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+      },
+      "score": 0.215,
+      "source_class_rank": 42,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-fe045bd8906c",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.769,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:18:28Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
+        "title": "The Star Wars: Starfighter teaser is finally here",
+        "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/"
+      },
+      "score": 0.229,
+      "source_class_rank": 43,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-9e61942b70c2",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.824,
+        "gravity": 0.0,
+        "prominence": 0.372
+      },
+      "newest_published_at": "2026-11-30T20:06:20Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "reddit.com",
+        "summary": "",
+        "title": "Heretic LLM Abliteration tool author found dead",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead/"
+      },
+      "score": 0.213,
+      "source_class_rank": 43,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-c472aca37fe5",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.768,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:15:59Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Andy Burnham told MPs that AI could tip into a technology that creates significant harm.",
+        "title": "Burnham wants to lead on AI security - but international agreement won't be easy",
+        "url": "https://www.bbc.co.uk/news/articles/c8n501602qwzo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.228,
+      "source_class_rank": 44,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-fff5fd34fb05",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.605,
+        "gravity": 0.0,
+        "prominence": 0.663
+      },
+      "newest_published_at": "2026-11-30T12:05:44Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "",
+        "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+        "url": "https://github.com/0xSufi/fieldforge"
+      },
+      "score": 0.21,
+      "source_class_rank": 44,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-a454051cb047",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.714,
+        "gravity": 0.0,
+        "prominence": 0.471
+      },
+      "newest_published_at": "2026-11-30T16:23:12Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "",
+        "title": "Show HN: ZAR \u2013 A new archive format with history, deduplication, encryption",
+        "url": "https://github.com/brmmm3/zar-rs"
+      },
+      "score": 0.206,
+      "source_class_rank": 45,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-a313f5b3954b",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.764,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:08:40Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+        "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.227,
+      "source_class_rank": 45,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-4c71982a29d0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.761,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:03:19Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "FactCheck.org",
+        "summary": "<p><img width=\"640\" height=\"273\" src=\"https://cdn.factcheck.org/UploadedFiles/Measles-Screening-720-x-307.png\" class=\"attachment-medium_large size-medium_large wp-post-image\" alt=\"\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://cdn.factcheck.org/UploadedFiles/Measles-Screening-720-x-307.png 720w, https://cdn.factcheck.org/UploadedFiles/Measles-Screening-720-x-307-340x145.png 340w\" sizes=\"(max-width: 640px) 100vw, 640px\" />With the U.S. losing its",
+        "title": "With Measles No Longer Eliminated, Politicians Point Fingers",
+        "url": "https://www.factcheck.org/2026/11/with-measles-no-longer-eliminated-politicians-point-fingers/"
+      },
+      "score": 0.226,
+      "source_class_rank": 46,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-4e21f97c26b5",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.705,
+        "gravity": 0.0,
+        "prominence": 0.476
+      },
+      "newest_published_at": "2026-11-30T16:04:30Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "",
+        "title": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",
+        "url": "https://github.com/satviksinha/dictate"
+      },
+      "score": 0.205,
+      "source_class_rank": 46,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-8041f4ba9123",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.867,
+        "gravity": 0.0,
+        "prominence": 0.279
+      },
+      "newest_published_at": "2026-11-30T21:26:30Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "npr.org",
+        "summary": "",
+        "title": "Anthropic has found a theoretical way to crack advanced encryption",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+      },
+      "score": 0.2,
+      "source_class_rank": 47,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-6f38f712ca48",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.761,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:02:15Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "The government is overhauling what is taught in England's schools and how it is assessed.",
+        "title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes",
+        "url": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.226,
+      "source_class_rank": 47,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-0bb71788dba8",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.761,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T18:02:03Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Despite doomsday rumors, Anthropic\u2019s forthcoming research appears to affect the systems that could power post-quantum cryptography\u2014not the encryption that\u2019s widely used today.",
+        "title": "Relax, Anthropic Probably Didn\u2019t Break Encryption. But It Could Pose a Post-Quantum Threat",
+        "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+      },
+      "score": 0.226,
+      "source_class_rank": 48,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-87e122be6db8",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.564
+      },
+      "newest_published_at": "2026-11-30T13:12:59Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "symphony.stavros.io",
+        "summary": "",
+        "title": "Show HN: Symphony \u2013 sandboxed coding agents you manage like tickets",
+        "url": "https://symphony.stavros.io"
+      },
+      "score": 0.2,
+      "source_class_rank": 48,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b7b581e89bbd",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.622,
+        "gravity": 0.0,
+        "prominence": 0.566
+      },
+      "newest_published_at": "2026-11-30T12:49:23Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "piano.alexitc.com",
+        "summary": "While learning to play piano, I have tried a few apps that allow connecting it to get live feedback. This is fun but most apps have subscriptions involved with a limited song list + inconsistent features.<p>I wanted to build one of these for a long time but never had the time, I tried AI to see how far I can go and I&#x27;m very happy with the result.<p>This works by selecting a MIDI file as input, showing falling notes over a piano (like Synthesia but on the web).<p>The most helpful feature is ",
+        "title": "Show HN: Web app to practice piano from a MIDI file",
+        "url": "https://piano.alexitc.com"
+      },
+      "score": 0.197,
+      "source_class_rank": 49,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-98ed3f7db939",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.755,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T17:50:11Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix.",
+        "title": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
+        "url": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.224,
+      "source_class_rank": 49,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-318adf2c235e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.819,
+        "gravity": 0.0,
+        "prominence": 0.308
+      },
+      "newest_published_at": "2026-11-30T19:57:33Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "gimp.org",
+        "summary": "",
+        "title": "After 25 Years GIMP Adds a Shape Tool",
+        "url": "https://www.gimp.org/news/2026/11/29/dev-update-shape-tool/"
+      },
+      "score": 0.196,
+      "source_class_rank": 50,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-94808e1f864f",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.75,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T17:39:34Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
+        "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+        "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/"
+      },
+      "score": 0.223,
+      "source_class_rank": 50,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-28b6ceb9ada0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.749,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T17:37:03Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Throughout the autumn there were some incredible individual performances, and using the Opta Index we can identify which players really shone.",
+        "title": "One England player - who makes Opta's team of the autumn?",
+        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqy7rev2dxkzo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.223,
+      "source_class_rank": 51,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-f00e8dac45e7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.44,
+        "gravity": 0.0,
+        "prominence": 0.982
+      },
+      "newest_published_at": "2026-11-30T03:49:48Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "cyrusjavan.com",
+        "summary": "",
+        "title": "Sudoku's Hidden Rule",
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
+      },
+      "score": 0.195,
+      "source_class_rank": 51,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-f599ac8d1b42",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.729,
+        "gravity": 0.0,
+        "prominence": 0.371
+      },
+      "newest_published_at": "2026-11-30T16:55:32Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "orlp.net",
+        "summary": "",
+        "title": "A Better UTF-8 Automaton",
+        "url": "https://orlp.net/blog/utf8-dfa/"
+      },
+      "score": 0.189,
+      "source_class_rank": 52,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-c76aaf789cb6",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.744,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T17:28:24Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+        "title": "UK says cyberattack on pensions department was \u2018AI-enabled\u2019",
+        "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+      },
+      "score": 0.221,
+      "source_class_rank": 52,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-801ccac9cfec",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.716,
+        "gravity": 0.0,
+        "prominence": 0.343
+      },
+      "newest_published_at": "2026-11-30T16:28:12Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "philschmid.de",
+        "summary": "",
+        "title": "What Are Agent Swarms?",
+        "url": "https://www.philschmid.de/what-are-agent-swarms"
+      },
+      "score": 0.179,
+      "source_class_rank": 53,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ff36c355f42b",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.741,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T17:22:08Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+        "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+      },
+      "score": 0.22,
+      "source_class_rank": 53,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-01398c151bf3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.887,
+        "gravity": 0.0,
+        "prominence": 0.181
+      },
+      "newest_published_at": "2026-11-30T22:01:06Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "kenbak.com",
+        "summary": "",
+        "title": "John v Blankenbaker, the maker of the Kenbak-1 computer, has died",
+        "url": "https://www.kenbak.com/johnblankenbaker"
+      },
+      "score": 0.179,
+      "source_class_rank": 54,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-90b59eb32e63",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.735,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T17:09:01Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Luke Littler will again begin the defence of his World Championship crown against Dutchman Christian Kist.",
+        "title": "Littler draws Kist in World Championship first round",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cjqlq9kw1ydwo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.219,
+      "source_class_rank": 54,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-8764ac7321e7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.735,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T17:08:12Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Spain's conservative People's Party (PP) leader Alberto N\u00fa\u00f1ez Feij\u00f3o has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
+        "title": "Who are Spain's People's Party and what do they stand for?",
+        "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.218,
+      "source_class_rank": 55,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-91f7ca7c9366",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.724,
+        "gravity": 0.0,
+        "prominence": 0.319
+      },
+      "newest_published_at": "2026-11-30T16:44:46Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "arcentry.com",
+        "summary": "",
+        "title": "Software's Industrial Revolution",
+        "url": "https://arcentry.com/blog/softwares-industrial-revolution/"
+      },
+      "score": 0.176,
+      "source_class_rank": 55,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-a2f414f77eb3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.705,
+        "gravity": 0.0,
+        "prominence": 0.317
+      },
+      "newest_published_at": "2026-11-30T16:04:01Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "clove.fast",
+        "summary": "",
+        "title": "Clove: A Git worktree in ~1s on large repos, with dependencies handled",
+        "url": "https://clove.fast/"
+      },
+      "score": 0.171,
+      "source_class_rank": 56,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-cd063ecdb14b",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.731,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T17:00:38Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NPR",
+        "summary": "As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails.",
+        "title": "What does a Senate majority leader actually do anyway?",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen"
+      },
+      "score": 0.217,
+      "source_class_rank": 56,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-80a42373c8ed",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.73,
+        "gravity": 0.0,
+        "prominence": 0.285
+      },
+      "newest_published_at": "2026-11-30T16:58:27Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "irpp.org",
+        "summary": "",
+        "title": "Ending the IT Megaproject Curse",
+        "url": "https://irpp.org/research-studies/ending-it-megaproject-curse/"
+      },
+      "score": 0.17,
+      "source_class_rank": 57,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-f8f599b30130",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.731,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T17:00:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+        "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
+        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+      },
+      "score": 0.217,
+      "source_class_rank": 57,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-aa8e665bd0b3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.724,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T16:44:41Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+        "title": "Google backtracks on controversial AI training policy",
+        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+      },
+      "score": 0.215,
+      "source_class_rank": 58,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-6807865efc54",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.624,
+        "gravity": 0.0,
+        "prominence": 0.385
+      },
+      "newest_published_at": "2026-11-30T12:53:12Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "books.opendb.app",
+        "summary": "",
+        "title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
+        "url": "https://books.opendb.app/"
+      },
+      "score": 0.164,
+      "source_class_rank": 58,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-0e03c39b2bd3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.721,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T16:39:28Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "This year's display features patriotic themes, tributes to Gold Star families and references to America's 250th anniversary.",
+        "title": "Watch: Melania Trump unveils White House Christmas decorations",
+        "url": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.214,
+      "source_class_rank": 59,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-77458b9b223a",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.715,
+        "gravity": 0.0,
+        "prominence": 0.272
+      },
+      "newest_published_at": "2026-11-30T16:26:06Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "skegdb.com",
+        "summary": "",
+        "title": "Show HN: Skeg \u2013 A memory-efficient vector database and KV store written in Rust",
+        "url": "https://skegdb.com/"
+      },
+      "score": 0.164,
+      "source_class_rank": 59,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-86ece784a325",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.719,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T16:33:34Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Xabi Alonso's start at Chelsea has drawn comparisons to predecessor Liam Rosenior, but despite some concerns over performances and tactics, the club's hierarchy remain firmly behind their manager.",
+        "title": "Why Chelsea are backing Alonso despite another difficult run",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.214,
+      "source_class_rank": 60,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ce36293ea7cd",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.448,
+        "gravity": 0.0,
+        "prominence": 0.701
+      },
+      "newest_published_at": "2026-11-30T04:17:15Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "unya.github.io",
+        "summary": "",
+        "title": "Emulator for Symbolics XL-1200 Lisp machine",
+        "url": "https://unya.github.io/xl1200-emu/"
+      },
+      "score": 0.16,
+      "source_class_rank": 60,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3d272e76b132",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.718,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T16:31:39Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "George Russell\u2019s yearlong streak of miserable luck continued in Qatar.",
+        "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+        "url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/"
+      },
+      "score": 0.213,
+      "source_class_rank": 61,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5f9d2960943e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.405,
+        "gravity": 0.0,
+        "prominence": 0.755
+      },
+      "newest_published_at": "2026-11-30T01:40:11Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "umr.io",
+        "summary": "",
+        "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+        "url": "https://www.umr.io/blog/charlie-munger-harvard-speech"
+      },
+      "score": 0.151,
+      "source_class_rank": 61,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ce34cf9fd954",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.45,
+        "gravity": 0.0,
+        "prominence": 0.481
+      },
+      "newest_published_at": "2026-11-30T04:25:25Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "aws.amazon.com",
+        "summary": "",
+        "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/"
+      },
+      "score": 0.131,
+      "source_class_rank": 62,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d3caa92f5704",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.711,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T16:16:57Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NASA",
+        "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able [&#8230;]",
+        "title": "Hubble Studies Galaxy Similar to Milky Way",
+        "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+      },
+      "score": 0.211,
+      "source_class_rank": 62,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-99b6af47a0be",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.468,
+        "gravity": 0.0,
+        "prominence": 0.431
+      },
+      "newest_published_at": "2026-11-30T05:25:11Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "trentorch.com",
+        "summary": "",
+        "title": "TrenTorch: Learn machine learning by building it",
+        "url": "https://trentorch.com/"
+      },
+      "score": 0.129,
+      "source_class_rank": 63,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-828d725d31cd",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.711,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T16:15:45Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+        "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+        "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+      },
+      "score": 0.211,
+      "source_class_rank": 63,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-fefc48349584",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.71,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T16:14:53Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Whether you want a compact tablet for travel or more room for multitasking, here are the iPad discounts we\u2019d check before calling it a night.",
+        "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $150",
+        "url": "https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/"
+      },
+      "score": 0.211,
+      "source_class_rank": 64,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3ae3b8cb79ae",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.706,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T16:05:58Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+        "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+        "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/"
+      },
+      "score": 0.21,
+      "source_class_rank": 65,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3bfec8cf772b",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.703,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T16:00:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Snopes",
+        "summary": "The alleged quote, while different in content, seemed to build off of a speech the former president delivered in 1838.",
+        "title": "Did Lincoln say Democrats might destroy US 'from within'?",
+        "url": "https://www.snopes.com/fact-check/lincoln-democrats-destroy-within/"
+      },
+      "score": 0.209,
+      "source_class_rank": 66,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-cb8e51ec9c68",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.703,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T15:59:45Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+        "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      },
+      "score": 0.209,
+      "source_class_rank": 67,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-1f452cbe5d6a",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.702,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T15:57:46Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age-checking rules.",
+        "title": "Most adults would rather quit social media than comply with digital ID age checks",
+        "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/"
+      },
+      "score": 0.209,
+      "source_class_rank": 68,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-4857f8e941a7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.7,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T15:52:50Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NPR",
+        "summary": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+        "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+        "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot"
+      },
+      "score": 0.208,
+      "source_class_rank": 69,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-db8d6bb291ca",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.697,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T15:46:43Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Alberto N\u00fa\u00f1ez Feij\u00f3o's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+        "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+        "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.207,
+      "source_class_rank": 70,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-1c472fa3dff1",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.697,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T15:45:19Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+        "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+        "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+      },
+      "score": 0.207,
+      "source_class_rank": 71,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-4e85024f135e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.69,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T15:30:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
+        "title": "Apple Music\u2019s Replay 2026 launches alongside new \u2018Replay All Time\u2019 dashboard",
+        "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/"
+      },
+      "score": 0.205,
+      "source_class_rank": 72,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-4cd7f3408db8",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.686,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T15:20:19Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Glazed donut skin days are ahead. Save on select LED masks and devices through December 8.",
+        "title": "Best CurrentBody Cyber Monday: Save 20 Percent Sitewide (2026)",
+        "url": "https://www.wired.com/story/currentbody-cyber-monday-deals-11-30-2026/"
+      },
+      "score": 0.204,
+      "source_class_rank": 73,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-38bb2d6ba821",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.679,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T15:05:53Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+        "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+        "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+      },
+      "score": 0.202,
+      "source_class_rank": 74,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-a03c75edbb05",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.671,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T14:45:56Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "The latest review of the Army's Ajax armoured vehicle programme found serious failures in quality and safety.",
+        "title": "Army's Ajax armoured vehicle programme costs to rise to more than \u00a38bn",
+        "url": "https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.199,
+      "source_class_rank": 75,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-c81062179118",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.668,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T14:40:03Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+        "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+        "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+      },
+      "score": 0.199,
+      "source_class_rank": 76,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-c2791fd25c36",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.667,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T14:36:25Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
+        "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+        "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.198,
+      "source_class_rank": 77,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-2dee1fa738bc",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.665,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T14:33:21Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Score discounts on WIRED-tested coffee gear before these Cyber Monday savings disappear.",
+        "title": "Last Chance: Save Up to 38% on WIRED-Tested Espresso Machines (2026)",
+        "url": "https://www.wired.com/story/cyber-monday-coffee-espresso-deals-11-30-2026/"
+      },
+      "score": 0.198,
+      "source_class_rank": 78,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5f58c787f399",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.661,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T14:23:06Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+        "title": "This startup uses AI to predict building and bridge collapses from space",
+        "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+      },
+      "score": 0.196,
+      "source_class_rank": 79,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-a1dcd441ae1d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.656,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T14:11:43Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+        "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+        "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+      },
+      "score": 0.195,
+      "source_class_rank": 80,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-aa939f2755ad",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.655,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T14:07:49Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "Google said it is expanding SMS-based verification to resolve automated account suspensions.",
+        "title": "Google to roll out SMS verification to resolve automated account locks",
+        "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/"
+      },
+      "score": 0.195,
+      "source_class_rank": 81,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-41e3d40f1987",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.651,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T14:00:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Snopes",
+        "summary": "The patient, activist Rosaria Iardino, later recreated the iconic kiss with Italian TV host Maurizio Costanzo.",
+        "title": "Does image authentically show doctor kissing patient with HIV?",
+        "url": "https://www.snopes.com/fact-check/doctor-kissing-hiv-patient/"
+      },
+      "score": 0.194,
+      "source_class_rank": 82,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-de006b6f3fa0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.646,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T13:47:50Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+        "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+        "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+      },
+      "score": 0.192,
+      "source_class_rank": 83,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-105ecf7a9a23",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.642,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T13:38:52Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NPR",
+        "summary": "The Supreme Court this week is hearing arguments testing what \u2014 if any \u2014 power states have to make their own judgments about semi-automatic weapons.",
+        "title": "The Supreme Court case that could change America's gun laws",
+        "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws"
+      },
+      "score": 0.191,
+      "source_class_rank": 84,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-36846af17b4e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.638,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T13:27:51Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Stock up on outdoor gear and gifts for friends at REI\u2019s annual holiday sale.",
+        "title": "The 36 Best REI Holiday Sale Outdoor Deals (2026)",
+        "url": "https://www.wired.com/story/best-rei-cyber-week-outdoor-deals-2026/"
+      },
+      "score": 0.19,
+      "source_class_rank": 85,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-332cbbe216b3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.623,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T12:50:49Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we\u2019re here to share our best finds and hot takes.",
+        "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
+        "url": "https://www.wired.com/live/cyber-monday-live-2026/"
+      },
+      "score": 0.185,
+      "source_class_rank": 86,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-364529f4d365",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.621,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T12:45:40Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
+        "title": "This bullet-stopping metal foam could make cars dramatically safer",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+      },
+      "score": 0.185,
+      "source_class_rank": 87,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5ae9d66b5b26",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.617,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T12:34:53Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientists\u2019 understanding of how we process sound and lead to significant improvements in cochlear implant technology.",
+        "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm"
+      },
+      "score": 0.183,
+      "source_class_rank": 88,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b0f95ca29776",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.615,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T12:29:59Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NPR",
+        "summary": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
+        "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy"
+      },
+      "score": 0.183,
+      "source_class_rank": 89,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d403975aad6a",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.613,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T12:25:06Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
+        "title": "600 years of collective happiness research points to one surprisingly simple secret",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+      },
+      "score": 0.182,
+      "source_class_rank": 90,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ce69892178e7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.611,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T12:20:11Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NPR",
+        "summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto N\u00fa\u00f1ez Feij\u00f3o to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+        "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+        "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+      },
+      "score": 0.182,
+      "source_class_rank": 91,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-1d57261834ed",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.603,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T12:00:18Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Ars Technica",
+        "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
+        "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+        "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/"
+      },
+      "score": 0.179,
+      "source_class_rank": 92,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5d32c14c91b0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.603,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T12:00:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Snopes",
+        "summary": "Trump allegedly announced a trade deal with Thailand and the Philippines, plus measures to get AI companies to build data centers in the U.S.",
+        "title": "Will Trump policies lay groundwork for 'new American economic era'?",
+        "url": "https://www.snopes.com/news/2026/11/30/trump-new-economic-era/"
+      },
+      "score": 0.179,
+      "source_class_rank": 93,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-6ad5cff9877e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.602,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T11:56:34Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrupts energy production in muscle cells, while supplementation improves this function in older mice. Even marginally low levels of the vitamin may have broader health consequences than previously thought.",
+        "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm"
+      },
+      "score": 0.179,
+      "source_class_rank": 94,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b6193b6b5856",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.6,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T11:52:42Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NPR",
+        "summary": "Rep. Glenn Ivey, D-Md., says another government shutdown would distract his party from addressing the cost of living as Democrats prepare to take control of Congress in January.",
+        "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations"
+      },
+      "score": 0.178,
+      "source_class_rank": 95,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-eaad29d48e12",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.58,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T11:00:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Snopes",
+        "summary": "People sharing the supposed tip are glossing over many important details.",
+        "title": "Does putting a comma in your password protect you from hackers?",
+        "url": "https://www.snopes.com/fact-check/comma-password-protect-from-hackers/"
+      },
+      "score": 0.172,
+      "source_class_rank": 96,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-54b17b387ca9",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.58,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T11:00:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "The company behind Truth Social faces a plummeting stock price, multiple investigations, and just took out $450 million in loans on Monday. And that\u2019s just for starters.",
+        "title": "Trump Media Is in a World of Trouble",
+        "url": "https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/"
+      },
+      "score": 0.172,
+      "source_class_rank": 97,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b4258c735571",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.58,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T10:59:10Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while reducing a key marker of kidney damage by 55% compared with a placebo. It works by suppressing a hormone that contributes to high blood pressure and kidney scarring.",
+        "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm"
+      },
+      "score": 0.172,
+      "source_class_rank": 98,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ba8ab3aa33ad",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.569,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T10:30:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Not every pass, ticket, coupon, or discount card is compatible with your phone\u2019s digital wallet. A couple of free apps can solve that for you.",
+        "title": "Add Almost Anything to Your Apple Wallet or Google Wallet",
+        "url": "https://www.wired.com/story/add-almost-anything-to-your-apple-wallet-or-google-wallet/"
+      },
+      "score": 0.169,
+      "source_class_rank": 99,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-07280f33d8b9",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.568,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T10:26:24Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes responsible for cartilage destruction, but its levels diminish as the disease advances. In animal experiments, a single gene therapy injection produced long-lasting cartilage protection and pain relief.",
+        "title": "A single injection could help stop osteoarthritis in its tracks",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm"
+      },
+      "score": 0.169,
+      "source_class_rank": 100,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d6257d0a74bc",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.563,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T10:13:20Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+        "title": "Should I fix my energy bill? Four things to consider as prices soar",
+        "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.167,
+      "source_class_rank": 101,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ed7d3469003f",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.527,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T08:29:22Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "The 2026 Kindle and Kindle Aluminum get their first-ever deal event discount for Cyber Monday.",
+        "title": "The New Amazon Kindle is On Sale (20% off) for Cyber Monday (2026)",
+        "url": "https://www.wired.com/story/amazon-kindle-2026-cyber-monday-sale/"
+      },
+      "score": 0.157,
+      "source_class_rank": 102,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-40441bd8bd32",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.517,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T08:00:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+        "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived\u2014Sort Of",
+        "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+      },
+      "score": 0.154,
+      "source_class_rank": 103,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-1d0f14c5d7af",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.497,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T07:00:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Wired",
+        "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+        "title": "\u2018Like Being Friends With Your Drug Dealer\u2019:    Inside AA for AI",
+        "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/"
+      },
+      "score": 0.148,
+      "source_class_rank": 104,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-02c5832ca628",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.462,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T05:05:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NASA",
+        "summary": "APOD Science APOD APOD: 2026 November 30 \u2013\u2026 Today\u2019s APOD Archive Submissions Index Search Calendar RSS Education About Discuss \u00a0 APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star [&#8230;]",
+        "title": "APOD: 2026 November 30 \u2013 Supermoon Before Star Cluster",
+        "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+      },
+      "score": 0.137,
+      "source_class_rank": 105,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3de804751c31",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.461,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T05:01:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NASA",
+        "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+        "title": "Alpenglow Bathes Himalayas in Gold",
+        "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
+      },
+      "score": 0.137,
+      "source_class_rank": 106,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-814afc1b615a",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.425,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T02:54:32Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "Night owls may face a significantly higher risk of being forced into early retirement due to poor health. A 12-year Finnish study found that people who naturally preferred staying up late were 70% more likely to receive a disability pension than morning people. Researchers suspect that disruptions to the body's internal clock, sleep problems, and unhealthy lifestyle habits may contribute to this increased risk.",
+        "title": "Night owls face a 70% higher risk of early retirement due to poor health",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm"
+      },
+      "score": 0.126,
+      "source_class_rank": 107,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-f3acdd1a1620",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.411,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T02:03:01Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the \u201cdragon ball,\u201d could reveal new insights into the evolution of complex life.",
+        "title": "Scientists discover a microscopic \u201cdragon ball\u201d inside a mysterious deep-sea creature",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
+      },
+      "score": 0.122,
+      "source_class_rank": 108,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-bc016c8dc3bc",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.395,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T01:02:24Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
+        "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+      },
+      "score": 0.118,
+      "source_class_rank": 109,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-f1416d4e95b0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.385,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T00:19:07Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness, and lowered blood pressure in a six-month clinical trial. Some improvements appeared within just one hour of the first dose, offering promising clues about how targeting the biology of aging could support cardiovascular health.",
+        "title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm"
+      },
+      "score": 0.114,
+      "source_class_rank": 110,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-aa8d55aa984d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.38,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-11-30T00:00:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Snopes",
+        "summary": "The story behind Velcro is one that will probably stick with you.",
+        "title": "How a hunting trip inspired Velcro's invention",
+        "url": "https://www.snopes.com/fact-check/how-was-velcro-invented/"
+      },
+      "score": 0.113,
+      "source_class_rank": 111,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    }
+  ],
+  "coverage": {
+    "completed_source_classes": [
+      "gdelt",
+      "hacker_news",
+      "newsdata",
+      "rss"
+    ],
+    "enabled_source_classes": [
+      "rss",
+      "gdelt",
+      "hacker_news",
+      "newsdata"
+    ],
+    "missing_source_classes": []
+  },
+  "generated_at": "2026-12-01T01:08:22.909235Z",
+  "metrics": {
+    "published_clusters": 211,
+    "retained_articles": 241
+  },
+  "report_date": "2026-11-30",
+  "status": "READY",
+  "version": 2
+}
