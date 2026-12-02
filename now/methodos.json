@@ -1,27 +1,1499 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T18:50:17.220589+00:00",
+  "generated_at": "2026-12-02T01:49:24.625140+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-11-30",
-    "type": "cardio",
+    "date": "2026-12-01",
+    "type": "strength",
     "status": "completed",
     "exercises": [
       {
-        "exercise": "Outdoor Walk",
+        "exercise": "Pike Push-Up",
         "sets": null,
         "top_set_load_kg": null,
+        "top_set_reps": null
+      },
+      {
+        "exercise": "Sit-ups",
+        "sets": null,
+        "top_set_load_kg": null,
+        "top_set_reps": null
+      },
+      {
+        "exercise": "Reverse lunge",
+        "sets": null,
+        "top_set_load_kg": null,
+        "top_set_reps": null
+      },
+      {
+        "exercise": "Push-Up",
+        "sets": null,
+        "top_set_load_kg": null,
+        "top_set_reps": null
+      },
+      {
+        "exercise": "Dead hang",
+        "sets": null,
+        "top_set_load_kg": null,
+        "top_set_reps": null
+      },
+      {
+        "exercise": "SkiErg",
+        "sets": null,
+        "top_set_load_kg": null,
+        "top_set_reps": null
+      },
+      {
+        "exercise": "Renegade Row",
+        "sets": null,
+        "top_set_load_kg": 10,
+        "top_set_reps": null
+      },
+      {
+        "exercise": "Kettlebell Swing",
+        "sets": null,
+        "top_set_load_kg": 10,
+        "top_set_reps": null
+      },
+      {
+        "exercise": "Kettlebell Press",
+        "sets": null,
+        "top_set_load_kg": 20,
+        "top_set_reps": null
+      },
+      {
+        "exercise": "Kettlebell Row",
+        "sets": null,
+        "top_set_load_kg": 20,
         "top_set_reps": null
       }
     ]
   },
   "acwr": {
-    "asOfDate": "2026-11-30",
-    "acute": 1711.16,
-    "chronic": 924.26,
-    "acwr": 1.85,
-    "zone": "danger_zone",
-    "deloadFlag": true
+    "asOfDate": "2026-12-02",
+    "acute": 824,
+    "chronic": 111.25,
+    "acwr": null,
+    "zone": "incomplete_data",
+    "incomplete": true,
+    "incompleteSessions": [
+      {
+        "date": "2026-10-29",
+        "sessionId": "26d695aa-19cf-4b2d-8b74-2327b7cf1fa8",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-10-29",
+        "sessionId": "bc918c6e-f737-4b0d-8418-aa454f745fe0",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-10-29",
+        "sessionId": "e388b7a4-bb2f-4371-b7e1-581b1bd73650",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-10-29",
+        "sessionId": "f518aabe-a2c3-4808-a61e-0921f11b3a7e",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-10-30",
+        "sessionId": "5b0ffa13-a71a-483c-aadf-53129a626e78",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-10-31",
+        "sessionId": "339c6b4a-8227-42d1-becf-28ba952ebc53",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-10-31",
+        "sessionId": "8aaa5739-d44f-4be9-85d0-50a1f8a5c47b",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-10-31",
+        "sessionId": "f92ede97-59b6-43cc-b5a7-4f5be16b1164",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-01",
+        "sessionId": "afb9d449-daac-46f7-85c4-30ed335bc79d",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-01",
+        "sessionId": "e03b140e-8383-4d55-85e5-d1bf88141a0d",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-01",
+        "sessionId": "ea42877a-e3e5-44cf-8a48-313a4d4598e3",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-02",
+        "sessionId": "0966f09f-9198-490a-8ca0-5f1a71ba2fb2",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-02",
+        "sessionId": "0bc0cd8e-c2e0-4c8f-a3e6-c1b854a1b0b6",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-02",
+        "sessionId": "fe509085-6d1f-49c0-be28-c1cef7a7e0f8",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-03",
+        "sessionId": "5ac19007-9ccb-48b9-ae55-2eba3feeaf42",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-03",
+        "sessionId": "9317c993-11d3-4858-ac2e-8b08dc22d91d",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-03",
+        "sessionId": "9f117fa1-7da8-4e72-95fa-5e57496665fc",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-04",
+        "sessionId": "38f30391-607d-411a-9a75-f2fe9bbcab34",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-04",
+        "sessionId": "e1077e41-7729-4683-bb6b-856bbf3d3a06",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-05",
+        "sessionId": "339d2674-8281-4fac-a2f4-c7eed28f1c9a",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-05",
+        "sessionId": "5b15149a-fe62-484c-8750-d3ad627eaf15",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-05",
+        "sessionId": "7153da79-f7a7-41d3-b902-79b5dc999ab9",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-05",
+        "sessionId": "af90e4c4-46e3-4fe7-8769-22ee584ae409",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-05",
+        "sessionId": "be546b15-c940-43fb-add7-d1a25df91f89",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-06",
+        "sessionId": "e056275e-dd48-4001-9b23-94a3c7ccc4fa",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-06",
+        "sessionId": "ec2452fd-b1f0-4fce-b82b-5f10be112f18",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-06",
+        "sessionId": "fd9a618a-4086-44e4-a906-3588fbd79533",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-07",
+        "sessionId": "a1a15a98-fff4-4ca3-a8ae-b405fe8cfeb6",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-08",
+        "sessionId": "ace84603-5b7f-442e-8286-2b983de93c8b",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-09",
+        "sessionId": "7e9108ea-8244-4b25-a016-3cf4170e5287",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-09",
+        "sessionId": "9078e27c-c9e2-4b01-97d3-297123dc840a",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-10",
+        "sessionId": "578aa61a-5c45-4c36-8a72-1fb9ca87275d",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-10",
+        "sessionId": "ee63c1a4-ca03-4579-a821-94c50177170d",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-11",
+        "sessionId": "4d46cded-e722-4234-bb92-ded6ddf283f2",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-11",
+        "sessionId": "67975035-c057-4584-9a0f-4e4e071847b6",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-11",
+        "sessionId": "a08a52ba-7290-4362-8ab1-742516dc8bbc",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-11",
+        "sessionId": "e47b577b-0390-47b3-b0cb-ff86062a5610",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-12",
+        "sessionId": "3f04366f-75f2-49d8-9d8b-b5c2b73bf347",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-12",
+        "sessionId": "7f059b57-7266-4ade-a40e-9e7a797c18f3",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-12",
+        "sessionId": "87277abd-7973-4925-a9b9-13073da1b558",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-13",
+        "sessionId": "1202600a-2aef-4603-b0cf-b0c10e630e0b",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-13",
+        "sessionId": "8248846a-dd2c-4042-96d5-d620b36f1c51",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-13",
+        "sessionId": "b5e7c156-b544-4e11-881c-ef2f43e5bd83",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-14",
+        "sessionId": "504fd5ea-e641-481b-857a-2c3d8ba7e2d2",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-14",
+        "sessionId": "72cad3c2-e73b-4e86-b34d-d59a7bb7cf55",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-14",
+        "sessionId": "f1041c3a-1e2c-4e9e-bf30-4067d13e5b4c",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-15",
+        "sessionId": "1a3f486d-7786-4d72-a617-8a7b649f6049",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-15",
+        "sessionId": "72064273-5455-4017-a73b-17f80264cb85",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-15",
+        "sessionId": "8cb7bc54-5635-4125-9126-0b2059cf0543",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-16",
+        "sessionId": "364296a6-f88d-4348-8c9c-4e03c06d7cd7",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-16",
+        "sessionId": "53722919-9995-4863-833f-c16952598f17",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-16",
+        "sessionId": "adc8403e-2223-4764-a642-e0957091715d",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-17",
+        "sessionId": "1b50b8fb-e1ff-492e-b27e-ecd9e08d9a3b",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-17",
+        "sessionId": "5a8b8ca1-e21b-416f-bc57-b77c53e93c84",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-17",
+        "sessionId": "900a024b-5957-4c62-ad12-1f29a56e043b",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-17",
+        "sessionId": "f18da965-6592-4391-b940-70c57fc9e8f9",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-18",
+        "sessionId": "6116f448-c4eb-4262-8cef-950ecda353a3",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-18",
+        "sessionId": "7729be65-9650-4ac5-8117-15a1a1a1d2ec",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-18",
+        "sessionId": "ef704ba0-9c5e-4648-a93a-5825a6e8e152",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-19",
+        "sessionId": "3b19bf24-c9ad-4368-9b42-5d2a310567e0",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-19",
+        "sessionId": "f45f3be0-65b5-464f-9fc0-45dad0a2faba",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-20",
+        "sessionId": "2f8cc64b-ec18-45f3-89ac-319f2c22ba52",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-20",
+        "sessionId": "46d8921c-db74-4adb-8b5b-b33f7fc06c59",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-20",
+        "sessionId": "4b241dbc-7b91-4777-877c-1f6fe28289c1",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-20",
+        "sessionId": "8ca6b567-5430-423c-a6fa-c554e3fd9760",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-21",
+        "sessionId": "49d38b2e-15c1-4a2d-aefa-465c4e51a3b8",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-21",
+        "sessionId": "52612b66-ddaf-4aaf-a68e-4e51dd46e94b",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-21",
+        "sessionId": "f275c189-90f7-42f1-ac5b-c877cf2c7f2a",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-22",
+        "sessionId": "603b1f60-4f11-4879-bcb2-3a56ff895cf8",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-22",
+        "sessionId": "99ccd5c2-249c-434d-a47d-8687d7ea0fb8",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-22",
+        "sessionId": "fa003c5b-3640-4839-a091-684c058b8166",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-23",
+        "sessionId": "0895b939-b42c-4561-a2ab-a870ca51e154",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-23",
+        "sessionId": "9c7c6247-3e04-4f17-b63d-aed5b0a480db",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-23",
+        "sessionId": "de45c155-1746-47b6-bcfa-c8132b07f145",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-24",
+        "sessionId": "5e65ac7a-30e4-4e34-a996-2be24c0cc013",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-24",
+        "sessionId": "82399773-354a-45e4-a663-6396c894fcc9",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-24",
+        "sessionId": "fb6ab5c2-b162-449c-846b-6a87433530f0",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-25",
+        "sessionId": "0409e0d3-d23c-469d-981e-0695d6431d84",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-25",
+        "sessionId": "9fe1f037-c743-441c-ba03-b73fcfda56f5",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-25",
+        "sessionId": "b861447a-b5bd-461d-9c1b-1063bc1d639b",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-25",
+        "sessionId": "e143fdc5-3e40-4f9f-8230-cd5bad4f30d2",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-26",
+        "sessionId": "0eea9847-6a08-49c2-b8f9-772ac7a19284",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-26",
+        "sessionId": "681402eb-3196-489b-bee7-2bcff1da2d69",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-26",
+        "sessionId": "9270684e-d3fe-4fc4-85a6-bdd7183116b7",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-26",
+        "sessionId": "f649b5c6-410c-44da-a2b1-f86b1ecae748",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-27",
+        "sessionId": "06a24a55-f1b8-49ea-90eb-7003b06f40dd",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-27",
+        "sessionId": "4808c9f4-d89d-463e-b64f-31032944bd65",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-27",
+        "sessionId": "6c45e901-8116-4b34-b2fc-68a8abbabeb0",
+        "missing": [
+          "rpe"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "sessionId": "ef8ebffa-10b0-4abd-8002-b8e2f3e6d809",
+        "missing": [
+          "rpe"
+        ]
+      }
+    ],
+    "loadBreakdown": [
+      {
+        "date": "2026-10-29",
+        "sessionId": "26d695aa-19cf-4b2d-8b74-2327b7cf1fa8",
+        "durationMin": 19,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-10-29",
+        "sessionId": "bc918c6e-f737-4b0d-8418-aa454f745fe0",
+        "durationMin": 47,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-10-29",
+        "sessionId": "e388b7a4-bb2f-4371-b7e1-581b1bd73650",
+        "durationMin": 20,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-10-29",
+        "sessionId": "f518aabe-a2c3-4808-a61e-0921f11b3a7e",
+        "durationMin": 28,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-10-30",
+        "sessionId": "5b0ffa13-a71a-483c-aadf-53129a626e78",
+        "durationMin": 24,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-10-31",
+        "sessionId": "339c6b4a-8227-42d1-becf-28ba952ebc53",
+        "durationMin": 31,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-10-31",
+        "sessionId": "8aaa5739-d44f-4be9-85d0-50a1f8a5c47b",
+        "durationMin": 17,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-10-31",
+        "sessionId": "f92ede97-59b6-43cc-b5a7-4f5be16b1164",
+        "durationMin": 44,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-01",
+        "sessionId": "afb9d449-daac-46f7-85c4-30ed335bc79d",
+        "durationMin": 16,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-01",
+        "sessionId": "e03b140e-8383-4d55-85e5-d1bf88141a0d",
+        "durationMin": 36,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-01",
+        "sessionId": "ea42877a-e3e5-44cf-8a48-313a4d4598e3",
+        "durationMin": 21,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-02",
+        "sessionId": "0966f09f-9198-490a-8ca0-5f1a71ba2fb2",
+        "durationMin": 17,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-02",
+        "sessionId": "0bc0cd8e-c2e0-4c8f-a3e6-c1b854a1b0b6",
+        "durationMin": 19,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-02",
+        "sessionId": "fe509085-6d1f-49c0-be28-c1cef7a7e0f8",
+        "durationMin": 20,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-03",
+        "sessionId": "5ac19007-9ccb-48b9-ae55-2eba3feeaf42",
+        "durationMin": 22,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-03",
+        "sessionId": "9317c993-11d3-4858-ac2e-8b08dc22d91d",
+        "durationMin": 22,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-03",
+        "sessionId": "9f117fa1-7da8-4e72-95fa-5e57496665fc",
+        "durationMin": 25,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-04",
+        "sessionId": "38f30391-607d-411a-9a75-f2fe9bbcab34",
+        "durationMin": 15,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-04",
+        "sessionId": "e1077e41-7729-4683-bb6b-856bbf3d3a06",
+        "durationMin": 13,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-05",
+        "sessionId": "339d2674-8281-4fac-a2f4-c7eed28f1c9a",
+        "durationMin": 44,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-05",
+        "sessionId": "5b15149a-fe62-484c-8750-d3ad627eaf15",
+        "durationMin": 23,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-05",
+        "sessionId": "7153da79-f7a7-41d3-b902-79b5dc999ab9",
+        "durationMin": 43,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-05",
+        "sessionId": "af90e4c4-46e3-4fe7-8769-22ee584ae409",
+        "durationMin": 46,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-05",
+        "sessionId": "be546b15-c940-43fb-add7-d1a25df91f89",
+        "durationMin": 18,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-06",
+        "sessionId": "e056275e-dd48-4001-9b23-94a3c7ccc4fa",
+        "durationMin": 20,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-06",
+        "sessionId": "ec2452fd-b1f0-4fce-b82b-5f10be112f18",
+        "durationMin": 21,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-06",
+        "sessionId": "fd9a618a-4086-44e4-a906-3588fbd79533",
+        "durationMin": 40,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-07",
+        "sessionId": "a1a15a98-fff4-4ca3-a8ae-b405fe8cfeb6",
+        "durationMin": 15,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-08",
+        "sessionId": "ace84603-5b7f-442e-8286-2b983de93c8b",
+        "durationMin": 14,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-09",
+        "sessionId": "7e9108ea-8244-4b25-a016-3cf4170e5287",
+        "durationMin": 11,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-09",
+        "sessionId": "9078e27c-c9e2-4b01-97d3-297123dc840a",
+        "durationMin": 15,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-10",
+        "sessionId": "578aa61a-5c45-4c36-8a72-1fb9ca87275d",
+        "durationMin": 18,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-10",
+        "sessionId": "ee63c1a4-ca03-4579-a821-94c50177170d",
+        "durationMin": 22,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-11",
+        "sessionId": "4d46cded-e722-4234-bb92-ded6ddf283f2",
+        "durationMin": 12,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-11",
+        "sessionId": "67975035-c057-4584-9a0f-4e4e071847b6",
+        "durationMin": 22,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-11",
+        "sessionId": "a08a52ba-7290-4362-8ab1-742516dc8bbc",
+        "durationMin": 28,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-11",
+        "sessionId": "e47b577b-0390-47b3-b0cb-ff86062a5610",
+        "durationMin": 17,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-12",
+        "sessionId": "3f04366f-75f2-49d8-9d8b-b5c2b73bf347",
+        "durationMin": 17,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-12",
+        "sessionId": "7f059b57-7266-4ade-a40e-9e7a797c18f3",
+        "durationMin": 14,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-12",
+        "sessionId": "87277abd-7973-4925-a9b9-13073da1b558",
+        "durationMin": 28,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-13",
+        "sessionId": "1202600a-2aef-4603-b0cf-b0c10e630e0b",
+        "durationMin": 28,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-13",
+        "sessionId": "8248846a-dd2c-4042-96d5-d620b36f1c51",
+        "durationMin": 38,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-13",
+        "sessionId": "b5e7c156-b544-4e11-881c-ef2f43e5bd83",
+        "durationMin": 24,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-14",
+        "sessionId": "504fd5ea-e641-481b-857a-2c3d8ba7e2d2",
+        "durationMin": 40,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-14",
+        "sessionId": "72cad3c2-e73b-4e86-b34d-d59a7bb7cf55",
+        "durationMin": 16,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-14",
+        "sessionId": "f1041c3a-1e2c-4e9e-bf30-4067d13e5b4c",
+        "durationMin": 20,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-15",
+        "sessionId": "1a3f486d-7786-4d72-a617-8a7b649f6049",
+        "durationMin": 20,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-15",
+        "sessionId": "72064273-5455-4017-a73b-17f80264cb85",
+        "durationMin": 21,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-15",
+        "sessionId": "8cb7bc54-5635-4125-9126-0b2059cf0543",
+        "durationMin": 13,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-16",
+        "sessionId": "364296a6-f88d-4348-8c9c-4e03c06d7cd7",
+        "durationMin": 16,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-16",
+        "sessionId": "53722919-9995-4863-833f-c16952598f17",
+        "durationMin": 30,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-16",
+        "sessionId": "adc8403e-2223-4764-a642-e0957091715d",
+        "durationMin": 34,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-17",
+        "sessionId": "1b50b8fb-e1ff-492e-b27e-ecd9e08d9a3b",
+        "durationMin": 22,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-17",
+        "sessionId": "5a8b8ca1-e21b-416f-bc57-b77c53e93c84",
+        "durationMin": 16,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-17",
+        "sessionId": "900a024b-5957-4c62-ad12-1f29a56e043b",
+        "durationMin": 18,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-17",
+        "sessionId": "f18da965-6592-4391-b940-70c57fc9e8f9",
+        "durationMin": 22,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-18",
+        "sessionId": "6116f448-c4eb-4262-8cef-950ecda353a3",
+        "durationMin": 17,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-18",
+        "sessionId": "7729be65-9650-4ac5-8117-15a1a1a1d2ec",
+        "durationMin": 27,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-18",
+        "sessionId": "ef704ba0-9c5e-4648-a93a-5825a6e8e152",
+        "durationMin": 26,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-19",
+        "sessionId": "3b19bf24-c9ad-4368-9b42-5d2a310567e0",
+        "durationMin": 19,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-19",
+        "sessionId": "f45f3be0-65b5-464f-9fc0-45dad0a2faba",
+        "durationMin": 25,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-20",
+        "sessionId": "2f8cc64b-ec18-45f3-89ac-319f2c22ba52",
+        "durationMin": 19,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-20",
+        "sessionId": "46d8921c-db74-4adb-8b5b-b33f7fc06c59",
+        "durationMin": 28,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-20",
+        "sessionId": "4b241dbc-7b91-4777-877c-1f6fe28289c1",
+        "durationMin": 18,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-20",
+        "sessionId": "8ca6b567-5430-423c-a6fa-c554e3fd9760",
+        "durationMin": 27,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-20",
+        "sessionId": "95f15a4f-464c-4305-b16f-fa7ab4b1e746",
+        "durationMin": 40,
+        "sessionRpe": 2,
+        "load": 80
+      },
+      {
+        "date": "2026-11-21",
+        "sessionId": "49d38b2e-15c1-4a2d-aefa-465c4e51a3b8",
+        "durationMin": 37,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-21",
+        "sessionId": "52612b66-ddaf-4aaf-a68e-4e51dd46e94b",
+        "durationMin": 15,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-21",
+        "sessionId": "8a177487-4538-43ce-8fe9-b26f9ecb4be5",
+        "durationMin": 40,
+        "sessionRpe": 2,
+        "load": 80
+      },
+      {
+        "date": "2026-11-21",
+        "sessionId": "f275c189-90f7-42f1-ac5b-c877cf2c7f2a",
+        "durationMin": 26,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-22",
+        "sessionId": "28b225f1-70e0-47e8-ab44-1828f91c52a8",
+        "durationMin": 45,
+        "sessionRpe": 1,
+        "load": 45
+      },
+      {
+        "date": "2026-11-22",
+        "sessionId": "603b1f60-4f11-4879-bcb2-3a56ff895cf8",
+        "durationMin": 41,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-22",
+        "sessionId": "99ccd5c2-249c-434d-a47d-8687d7ea0fb8",
+        "durationMin": 21,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-22",
+        "sessionId": "fa003c5b-3640-4839-a091-684c058b8166",
+        "durationMin": 42,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-23",
+        "sessionId": "0895b939-b42c-4561-a2ab-a870ca51e154",
+        "durationMin": 22,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-23",
+        "sessionId": "6346f714-3b10-45da-abce-9277a6eba48f",
+        "durationMin": 40,
+        "sessionRpe": 2,
+        "load": 80
+      },
+      {
+        "date": "2026-11-23",
+        "sessionId": "9c7c6247-3e04-4f17-b63d-aed5b0a480db",
+        "durationMin": 21,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-23",
+        "sessionId": "de45c155-1746-47b6-bcfa-c8132b07f145",
+        "durationMin": 28,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-24",
+        "sessionId": "38a67b8b-81f3-4517-852c-1c274b293832",
+        "durationMin": 40,
+        "sessionRpe": 2,
+        "load": 80
+      },
+      {
+        "date": "2026-11-24",
+        "sessionId": "5e65ac7a-30e4-4e34-a996-2be24c0cc013",
+        "durationMin": 15,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-24",
+        "sessionId": "82399773-354a-45e4-a663-6396c894fcc9",
+        "durationMin": 33,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-24",
+        "sessionId": "fb6ab5c2-b162-449c-846b-6a87433530f0",
+        "durationMin": 15,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-25",
+        "sessionId": "0409e0d3-d23c-469d-981e-0695d6431d84",
+        "durationMin": 23,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-25",
+        "sessionId": "9fe1f037-c743-441c-ba03-b73fcfda56f5",
+        "durationMin": 28,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-25",
+        "sessionId": "a81ddbd4-5b0d-454d-8f3a-020f13d06d27",
+        "durationMin": 40,
+        "sessionRpe": 2,
+        "load": 80
+      },
+      {
+        "date": "2026-11-25",
+        "sessionId": "b861447a-b5bd-461d-9c1b-1063bc1d639b",
+        "durationMin": 10,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-25",
+        "sessionId": "e143fdc5-3e40-4f9f-8230-cd5bad4f30d2",
+        "durationMin": 18,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-26",
+        "sessionId": "0eea9847-6a08-49c2-b8f9-772ac7a19284",
+        "durationMin": 18,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-26",
+        "sessionId": "6289e500-eebb-496f-838b-64265b127e89",
+        "durationMin": 40,
+        "sessionRpe": 2,
+        "load": 80
+      },
+      {
+        "date": "2026-11-26",
+        "sessionId": "681402eb-3196-489b-bee7-2bcff1da2d69",
+        "durationMin": 28,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-26",
+        "sessionId": "9270684e-d3fe-4fc4-85a6-bdd7183116b7",
+        "durationMin": 27,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-26",
+        "sessionId": "f649b5c6-410c-44da-a2b1-f86b1ecae748",
+        "durationMin": 18,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-27",
+        "sessionId": "06a24a55-f1b8-49ea-90eb-7003b06f40dd",
+        "durationMin": 20,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-27",
+        "sessionId": "4808c9f4-d89d-463e-b64f-31032944bd65",
+        "durationMin": 17,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-27",
+        "sessionId": "4a413627-183b-49c1-b6d1-3f115aad73cb",
+        "durationMin": 26,
+        "sessionRpe": 1,
+        "load": 26
+      },
+      {
+        "date": "2026-11-27",
+        "sessionId": "4bc142f8-313b-41cc-a706-db3d9a4ab896",
+        "durationMin": 40,
+        "sessionRpe": 2,
+        "load": 80
+      },
+      {
+        "date": "2026-11-27",
+        "sessionId": "6c45e901-8116-4b34-b2fc-68a8abbabeb0",
+        "durationMin": 20,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-28",
+        "sessionId": "b2aa1784-6271-4cec-92f7-ccbef2102646",
+        "durationMin": 27,
+        "sessionRpe": 1,
+        "load": 27
+      },
+      {
+        "date": "2026-11-28",
+        "sessionId": "e18798fb-360f-413b-9f02-f576f378bbfa",
+        "durationMin": 25,
+        "sessionRpe": 1,
+        "load": 25
+      },
+      {
+        "date": "2026-11-29",
+        "sessionId": "78c42a9f-ca17-4e3e-97f8-0e8936abe79b",
+        "durationMin": 21,
+        "sessionRpe": 1,
+        "load": 21
+      },
+      {
+        "date": "2026-11-29",
+        "sessionId": "ef8ebffa-10b0-4abd-8002-b8e2f3e6d809",
+        "durationMin": 22,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2026-11-30",
+        "sessionId": "4a2d2922-ead3-4f7f-b1ba-784d55efea4a",
+        "durationMin": 30,
+        "sessionRpe": 3,
+        "load": 90
+      },
+      {
+        "date": "2026-11-30",
+        "sessionId": "6e5b9163-0176-45ed-be1d-0bcda385822e",
+        "durationMin": 23,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-11-30",
+        "sessionId": "a3756476-3094-4a5a-878b-5a9b933651dc",
+        "durationMin": 25,
+        "sessionRpe": 3,
+        "load": 75
+      },
+      {
+        "date": "2026-11-30",
+        "sessionId": "b098e7c1-c9a7-41e6-ba70-7943d95e73fa",
+        "durationMin": 30,
+        "sessionRpe": 1,
+        "load": 30
+      },
+      {
+        "date": "2026-11-30",
+        "sessionId": "b0af0eb0-9bde-4966-b305-f9df8c685d17",
+        "durationMin": 15,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-11-30",
+        "sessionId": "daa6b03f-956f-411d-ab3b-f0dd110c97b3",
+        "durationMin": 40,
+        "sessionRpe": 4,
+        "load": 160
+      },
+      {
+        "date": "2026-11-30",
+        "sessionId": "e9f99cd8-88a6-4b5b-91ee-6ac6b469d4e6",
+        "durationMin": 30,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-01",
+        "sessionId": "0c64b0d0-1dbe-4cc6-bc0f-a032e7be0e47",
+        "durationMin": 14,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-01",
+        "sessionId": "48bbfcd8-118a-499b-ad8c-630b451ff59e",
+        "durationMin": 30,
+        "sessionRpe": 3,
+        "load": 90
+      },
+      {
+        "date": "2026-12-01",
+        "sessionId": "6491cc4e-8a6f-4efd-a62c-4ac0767fd844",
+        "durationMin": 16,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-01",
+        "sessionId": "6728d52c-f872-4d92-974a-6f8f19a6f634",
+        "durationMin": 17,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-01",
+        "sessionId": "9280f538-3d0b-43bf-b19b-8b084802e31d",
+        "durationMin": 40,
+        "sessionRpe": 3,
+        "load": 120
+      }
+    ]
   },
   "profile_url": "https://methodos.barati.dev"
 }
