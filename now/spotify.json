@@ -1,6 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T18:50:15.550557+00:00",
-  "ok": false,
-  "error": "Server error '503 Service Unavailable' for url 'https://api.spotify.com/v1/me/player/currently-playing'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+  "generated_at": "2026-12-02T01:49:22.949985+00:00",
+  "ok": true,
+  "now_playing": null,
+  "recently_played": [
+    {
+      "name": "Where Does It Lead",
+      "artist": "Miriam Makeba",
+      "album_art_url": "https://i.scdn.co/image/ab67616d0000b2737f396e9ad1ff2fe44d4c7a96",
+      "url": "https://open.spotify.com/track/5gJ8VNul9qQ8M7p3FZUs55",
+      "played_at": "2026-12-02T01:37:00.396Z"
+    },
+    {
+      "name": "The Naughty Little Flea",
+      "artist": "Miriam Makeba",
+      "album_art_url": "https://i.scdn.co/image/ab67616d0000b2737f396e9ad1ff2fe44d4c7a96",
+      "url": "https://open.spotify.com/track/3uPYm2dlE3PIvEmHjZkdrP",
+      "played_at": "2026-12-02T01:34:25.384Z"
+    },
+    {
+      "name": "Mbube",
+      "artist": "Miriam Makeba",
+      "album_art_url": "https://i.scdn.co/image/ab67616d0000b2737f396e9ad1ff2fe44d4c7a96",
+      "url": "https://open.spotify.com/track/1KjkL2T5ZPYdYoMoaMeZ7C",
+      "played_at": "2026-12-02T01:30:36.996Z"
+    }
+  ],
+  "profile_url": "https://open.spotify.com"
 }
