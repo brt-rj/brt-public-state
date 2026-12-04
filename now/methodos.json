@@ -1,66 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T06:45:01.267157+00:00",
+  "generated_at": "2026-12-04T14:34:48.058599+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-12-02",
-    "type": "strength",
+    "date": "2026-12-04",
+    "type": "cardio",
     "status": "completed",
     "exercises": [
       {
-        "exercise": "Trap-bar deadlift",
+        "exercise": "Outdoor Walk",
         "sets": null,
-        "top_set_load_kg": 60.5,
-        "top_set_reps": 8
-      },
-      {
-        "exercise": "Dip",
-        "sets": 3,
-        "top_set_load_kg": 0,
-        "top_set_reps": 5
-      },
-      {
-        "exercise": "Pull-ups",
-        "sets": 3,
-        "top_set_load_kg": 0,
-        "top_set_reps": 5
-      },
-      {
-        "exercise": "Garhammer raise",
-        "sets": 3,
-        "top_set_load_kg": 0,
-        "top_set_reps": 18
-      },
-      {
-        "exercise": "Open-book rotation",
-        "sets": 1,
         "top_set_load_kg": null,
-        "top_set_reps": 6
-      },
-      {
-        "exercise": "SkiErg",
-        "sets": null,
-        "top_set_load_kg": 0,
-        "top_set_reps": 1500
+        "top_set_reps": null
       }
     ]
   },
   "acwr": {
-    "asOfDate": "2026-12-03",
-    "acute": 866,
-    "chronic": 131.25,
-    "acwr": 6.6,
+    "asOfDate": "2026-12-04",
+    "acute": 754,
+    "chronic": 81.5,
+    "acwr": 9.25,
     "zone": "substantially_elevated",
     "incomplete": false,
     "incompleteSessions": [],
     "loadBreakdown": [
-      {
-        "date": "2026-10-30",
-        "sessionId": "5b0ffa13-a71a-483c-aadf-53129a626e78",
-        "durationMin": 24,
-        "sessionRpe": 0,
-        "load": 0
-      },
       {
         "date": "2026-10-31",
         "sessionId": "339c6b4a-8227-42d1-becf-28ba952ebc53",
@@ -484,9 +447,9 @@
       {
         "date": "2026-11-20",
         "sessionId": "95f15a4f-464c-4305-b16f-fa7ab4b1e746",
-        "durationMin": 40,
+        "durationMin": 20,
         "sessionRpe": 2,
-        "load": 80
+        "load": 40
       },
       {
         "date": "2026-11-21",
@@ -505,9 +468,9 @@
       {
         "date": "2026-11-21",
         "sessionId": "8a177487-4538-43ce-8fe9-b26f9ecb4be5",
-        "durationMin": 40,
+        "durationMin": 20,
         "sessionRpe": 2,
-        "load": 80
+        "load": 40
       },
       {
         "date": "2026-11-21",
@@ -519,9 +482,9 @@
       {
         "date": "2026-11-22",
         "sessionId": "28b225f1-70e0-47e8-ab44-1828f91c52a8",
-        "durationMin": 45,
+        "durationMin": 20,
         "sessionRpe": 1,
-        "load": 45
+        "load": 20
       },
       {
         "date": "2026-11-22",
@@ -554,9 +517,9 @@
       {
         "date": "2026-11-23",
         "sessionId": "6346f714-3b10-45da-abce-9277a6eba48f",
-        "durationMin": 40,
+        "durationMin": 20,
         "sessionRpe": 2,
-        "load": 80
+        "load": 40
       },
       {
         "date": "2026-11-23",
@@ -575,9 +538,9 @@
       {
         "date": "2026-11-24",
         "sessionId": "38a67b8b-81f3-4517-852c-1c274b293832",
-        "durationMin": 40,
+        "durationMin": 20,
         "sessionRpe": 2,
-        "load": 80
+        "load": 40
       },
       {
         "date": "2026-11-24",
@@ -617,9 +580,9 @@
       {
         "date": "2026-11-25",
         "sessionId": "a81ddbd4-5b0d-454d-8f3a-020f13d06d27",
-        "durationMin": 40,
+        "durationMin": 20,
         "sessionRpe": 2,
-        "load": 80
+        "load": 40
       },
       {
         "date": "2026-11-25",
@@ -645,9 +608,9 @@
       {
         "date": "2026-11-26",
         "sessionId": "6289e500-eebb-496f-838b-64265b127e89",
-        "durationMin": 40,
+        "durationMin": 20,
         "sessionRpe": 2,
-        "load": 80
+        "load": 40
       },
       {
         "date": "2026-11-26",
@@ -694,9 +657,9 @@
       {
         "date": "2026-11-27",
         "sessionId": "4bc142f8-313b-41cc-a706-db3d9a4ab896",
-        "durationMin": 40,
+        "durationMin": 20,
         "sessionRpe": 2,
-        "load": 80
+        "load": 40
       },
       {
         "date": "2026-11-27",
@@ -771,9 +734,9 @@
       {
         "date": "2026-11-30",
         "sessionId": "daa6b03f-956f-411d-ab3b-f0dd110c97b3",
-        "durationMin": 40,
+        "durationMin": 20,
         "sessionRpe": 4,
-        "load": 160
+        "load": 80
       },
       {
         "date": "2026-11-30",
@@ -813,9 +776,9 @@
       {
         "date": "2026-12-01",
         "sessionId": "9280f538-3d0b-43bf-b19b-8b084802e31d",
-        "durationMin": 40,
+        "durationMin": 20,
         "sessionRpe": 3,
-        "load": 120
+        "load": 60
       },
       {
         "date": "2026-12-01",
@@ -862,9 +825,51 @@
       {
         "date": "2026-12-02",
         "sessionId": "fc79d65d-cf0a-4cca-9a8f-68303de60286",
-        "durationMin": 5,
+        "durationMin": 20,
         "sessionRpe": 2,
-        "load": 10
+        "load": 40
+      },
+      {
+        "date": "2026-12-03",
+        "sessionId": "175ae2ea-4d92-43ed-ab2c-a9b25f17d73a",
+        "durationMin": 23,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-03",
+        "sessionId": "1e4bca52-ec30-4314-8c9c-bd7c428c1ea2",
+        "durationMin": 26,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-03",
+        "sessionId": "4e19b1eb-ad87-4af5-ace5-aca0c2d77ac2",
+        "durationMin": 30,
+        "sessionRpe": 3,
+        "load": 90
+      },
+      {
+        "date": "2026-12-03",
+        "sessionId": "ac7fef2f-7489-47b3-82ce-9778f44fa2e8",
+        "durationMin": 25,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-03",
+        "sessionId": "de51e074-cae0-4db5-8783-a04f775ad56f",
+        "durationMin": 7,
+        "sessionRpe": 2,
+        "load": 14
+      },
+      {
+        "date": "2026-12-04",
+        "sessionId": "17d2195b-eb99-4701-a1a0-6a28f96ff23d",
+        "durationMin": 16,
+        "sessionRpe": 0,
+        "load": 0
       }
     ]
   },
