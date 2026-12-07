@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:45:28.915746+00:00",
+  "generated_at": "2026-12-07T18:54:15.476230+00:00",
   "ok": true,
   "latest_session": {
     "date": "2026-12-07",
@@ -17,9 +17,9 @@
   },
   "acwr": {
     "asOfDate": "2026-12-07",
-    "acute": 780.93,
+    "acute": 808.93,
     "chronic": 168.5,
-    "acwr": 4.63,
+    "acwr": 4.8,
     "zone": "substantially_elevated",
     "incomplete": false,
     "incompleteSessions": [],
@@ -880,13 +880,6 @@
       },
       {
         "date": "2026-12-06",
-        "sessionId": "0fae386d-3e4c-430f-95c0-7dda2c298080",
-        "durationMin": 28,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-12-06",
         "sessionId": "31981909-82c8-4852-a802-cae945db84a6",
         "durationMin": 13,
         "sessionRpe": 0,
@@ -922,13 +915,6 @@
       },
       {
         "date": "2026-12-07",
-        "sessionId": "64456368-8ccb-4d93-9926-c8014e07aead",
-        "durationMin": 14,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-12-07",
         "sessionId": "6e25d254-aae5-42f8-8968-f6403e4c1318",
         "durationMin": 20,
         "sessionRpe": 5,
@@ -936,10 +922,10 @@
       },
       {
         "date": "2026-12-07",
-        "sessionId": "be08221c-20ac-4b82-a0f8-70477bc36859",
-        "durationMin": 25,
-        "sessionRpe": 0,
-        "load": 0
+        "sessionId": "f49c9a16-b133-48b1-be76-106201a2e1a1",
+        "durationMin": 7,
+        "sessionRpe": 4,
+        "load": 28
       },
       {
         "date": "2026-12-07",
