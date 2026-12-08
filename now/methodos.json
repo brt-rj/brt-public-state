@@ -1,50 +1,59 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T18:54:15.476230+00:00",
+  "generated_at": "2026-12-08T17:57:13.335003+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-12-07",
-    "type": "cardio",
+    "date": "2026-12-08",
+    "type": "strength",
     "status": "completed",
     "exercises": [
       {
-        "exercise": "SkiErg",
-        "sets": null,
-        "top_set_load_kg": null,
-        "top_set_reps": null
+        "exercise": "Pike Push-ups",
+        "sets": 4,
+        "top_set_load_kg": 0,
+        "top_set_reps": 3
+      },
+      {
+        "exercise": "Inverted Row",
+        "sets": 3,
+        "top_set_load_kg": 0,
+        "top_set_reps": 7
+      },
+      {
+        "exercise": "Dumbbell Curl",
+        "sets": 3,
+        "top_set_load_kg": 10,
+        "top_set_reps": 12
+      },
+      {
+        "exercise": "Reverse lunge",
+        "sets": 2,
+        "top_set_load_kg": 0,
+        "top_set_reps": 8
+      },
+      {
+        "exercise": "Push-Up",
+        "sets": 3,
+        "top_set_load_kg": 0,
+        "top_set_reps": 15
+      },
+      {
+        "exercise": "Dead hang",
+        "sets": 2,
+        "top_set_load_kg": 0,
+        "top_set_reps": 60
       }
     ]
   },
   "acwr": {
-    "asOfDate": "2026-12-07",
-    "acute": 808.93,
-    "chronic": 168.5,
-    "acwr": 4.8,
+    "asOfDate": "2026-12-08",
+    "acute": 829.04,
+    "chronic": 206,
+    "acwr": 4.02,
     "zone": "substantially_elevated",
     "incomplete": false,
     "incompleteSessions": [],
     "loadBreakdown": [
-      {
-        "date": "2026-11-03",
-        "sessionId": "5ac19007-9ccb-48b9-ae55-2eba3feeaf42",
-        "durationMin": 22,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-03",
-        "sessionId": "9317c993-11d3-4858-ac2e-8b08dc22d91d",
-        "durationMin": 22,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-03",
-        "sessionId": "9f117fa1-7da8-4e72-95fa-5e57496665fc",
-        "durationMin": 25,
-        "sessionRpe": 0,
-        "load": 0
-      },
       {
         "date": "2026-11-04",
         "sessionId": "38f30391-607d-411a-9a75-f2fe9bbcab34",
@@ -933,6 +942,34 @@
         "durationMin": 44.1593836247921,
         "sessionRpe": 2,
         "load": 88.32
+      },
+      {
+        "date": "2026-12-08",
+        "sessionId": "4570462a-4432-4df4-9337-65d73412c4af",
+        "durationMin": 19,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-08",
+        "sessionId": "479d4408-a6db-41ee-b578-29ec423eabfc",
+        "durationMin": 49.05731722712517,
+        "sessionRpe": 2,
+        "load": 98.11
+      },
+      {
+        "date": "2026-12-08",
+        "sessionId": "b85fecc3-79fd-4bb6-9a37-5d751a021ccc",
+        "durationMin": 12,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-08",
+        "sessionId": "e81afd41-c28e-4145-a272-eb9acf1325c5",
+        "durationMin": 24,
+        "sessionRpe": 3,
+        "load": 72
       }
     ]
   },
