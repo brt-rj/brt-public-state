@@ -1,73 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T17:57:13.335003+00:00",
+  "generated_at": "2026-12-09T20:21:12.867856+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-12-08",
-    "type": "strength",
-    "status": "completed",
-    "exercises": [
-      {
-        "exercise": "Pike Push-ups",
-        "sets": 4,
-        "top_set_load_kg": 0,
-        "top_set_reps": 3
-      },
-      {
-        "exercise": "Inverted Row",
-        "sets": 3,
-        "top_set_load_kg": 0,
-        "top_set_reps": 7
-      },
-      {
-        "exercise": "Dumbbell Curl",
-        "sets": 3,
-        "top_set_load_kg": 10,
-        "top_set_reps": 12
-      },
-      {
-        "exercise": "Reverse lunge",
-        "sets": 2,
-        "top_set_load_kg": 0,
-        "top_set_reps": 8
-      },
-      {
-        "exercise": "Push-Up",
-        "sets": 3,
-        "top_set_load_kg": 0,
-        "top_set_reps": 15
-      },
-      {
-        "exercise": "Dead hang",
-        "sets": 2,
-        "top_set_load_kg": 0,
-        "top_set_reps": 60
-      }
-    ]
+    "date": "2026-12-09",
+    "type": "mixed",
+    "status": "partial",
+    "exercises": []
   },
   "acwr": {
-    "asOfDate": "2026-12-08",
-    "acute": 829.04,
-    "chronic": 206,
-    "acwr": 4.02,
+    "asOfDate": "2026-12-09",
+    "acute": 731.13,
+    "chronic": 244,
+    "acwr": 3,
     "zone": "substantially_elevated",
     "incomplete": false,
     "incompleteSessions": [],
     "loadBreakdown": [
-      {
-        "date": "2026-11-04",
-        "sessionId": "38f30391-607d-411a-9a75-f2fe9bbcab34",
-        "durationMin": 15,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-04",
-        "sessionId": "e1077e41-7729-4683-bb6b-856bbf3d3a06",
-        "durationMin": 13,
-        "sessionRpe": 0,
-        "load": 0
-      },
       {
         "date": "2026-11-05",
         "sessionId": "339d2674-8281-4fac-a2f4-c7eed28f1c9a",
@@ -970,6 +919,41 @@
         "durationMin": 24,
         "sessionRpe": 3,
         "load": 72
+      },
+      {
+        "date": "2026-12-09",
+        "sessionId": "20f463c0-8693-3ef9-867d-4c3aa184c0f9",
+        "durationMin": 10.454266369342804,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-09",
+        "sessionId": "4479ab6f-8d8c-43fc-b742-d699f1fa1177",
+        "durationMin": 19,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-09",
+        "sessionId": "71277693-73ac-4557-bc89-79ff0ea67f9c",
+        "durationMin": 12,
+        "sessionRpe": 2,
+        "load": 24
+      },
+      {
+        "date": "2026-12-09",
+        "sessionId": "97ed7370-8fa3-4d69-9d14-6aea87dc69be",
+        "durationMin": 17,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-09",
+        "sessionId": "9ddfec01-eb9d-3337-84ca-5ab484e53a68",
+        "durationMin": 30.086833387613297,
+        "sessionRpe": 1,
+        "load": 30.09
       }
     ]
   },
