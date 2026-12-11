@@ -1,8 +1,8 @@
 {
   "hypecheck_daily": {
-    "end_date": "2026-12-10T00:11:11.234604+00:00",
-    "generated_at": "2026-12-10T00:11:14.757932+00:00",
-    "logical_date": "2026-12-10T00:00:00+00:00",
+    "end_date": "2026-12-11T00:22:10.841775+00:00",
+    "generated_at": "2026-12-11T00:22:13.635500+00:00",
+    "logical_date": "2026-12-11T00:00:00+00:00",
     "tasks": [
       {
         "downstream": [
@@ -57,14 +57,14 @@
         ],
         "duration_seconds": null,
         "operator": "_PythonDecoratedOperator",
-        "state": "success",
+        "state": "failed",
         "task_id": "load_feeds"
       },
       {
         "downstream": [],
         "duration_seconds": null,
         "operator": "TriggerDagRunOperator",
-        "state": "success",
+        "state": "upstream_failed",
         "task_id": "trigger_dbt_transform"
       }
     ]
