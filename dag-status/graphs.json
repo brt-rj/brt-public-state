@@ -70,9 +70,9 @@
     ]
   },
   "no_flab_brief_daily": {
-    "end_date": "2026-12-10T01:07:14.775508+00:00",
-    "generated_at": "2026-12-10T01:07:18.248020+00:00",
-    "logical_date": "2026-12-10T01:00:00+00:00",
+    "end_date": "2026-12-11T01:17:29.481193+00:00",
+    "generated_at": "2026-12-11T01:17:32.702285+00:00",
+    "logical_date": "2026-12-11T01:00:00+00:00",
     "tasks": [
       {
         "downstream": [
@@ -105,7 +105,7 @@
         "downstream": [],
         "duration_seconds": null,
         "operator": "_PythonDecoratedOperator",
-        "state": "success",
+        "state": "upstream_failed",
         "task_id": "deliver"
       },
       {
@@ -124,7 +124,7 @@
         ],
         "duration_seconds": null,
         "operator": "_PythonDecoratedOperator",
-        "state": "success",
+        "state": "failed",
         "task_id": "publish"
       }
     ]
