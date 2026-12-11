@@ -24,11 +24,11 @@
     "status": "succeeded"
   },
   "saas_fraud__main_pipeline": {
-    "duration_seconds": 161.002852,
-    "end_date": "2026-12-10T00:02:41.847079+00:00",
-    "generated_at": "2026-12-10T00:02:43.110092+00:00",
-    "logical_date": "2026-12-10T00:00:00+00:00",
-    "start_date": "2026-12-10T00:00:00.844227+00:00",
-    "status": "succeeded"
+    "duration_seconds": 459.198125,
+    "end_date": "2026-12-11T00:07:40.409089+00:00",
+    "generated_at": "2026-12-11T00:07:40.755698+00:00",
+    "logical_date": "2026-12-11T00:00:00+00:00",
+    "start_date": "2026-12-11T00:00:01.210964+00:00",
+    "status": "failed"
   }
 }
