@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T22:14:40.736995+00:00",
+  "generated_at": "2026-12-11T23:06:37.125096+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "type": "cardio",
     "status": "completed",
     "exercises": [
       {
-        "exercise": "SkiErg",
+        "exercise": "Outdoor Walk",
         "sets": null,
         "top_set_load_kg": null,
         "top_set_reps": null
@@ -16,35 +16,14 @@
     ]
   },
   "acwr": {
-    "asOfDate": "2026-12-10",
-    "acute": 747.47,
-    "chronic": 270,
-    "acwr": 2.77,
+    "asOfDate": "2026-12-11",
+    "acute": 625.5,
+    "chronic": 300.5,
+    "acwr": 2.08,
     "zone": "substantially_elevated",
     "incomplete": false,
     "incompleteSessions": [],
     "loadBreakdown": [
-      {
-        "date": "2026-11-06",
-        "sessionId": "e056275e-dd48-4001-9b23-94a3c7ccc4fa",
-        "durationMin": 20,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-06",
-        "sessionId": "ec2452fd-b1f0-4fce-b82b-5f10be112f18",
-        "durationMin": 21,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-06",
-        "sessionId": "fd9a618a-4086-44e4-a906-3588fbd79533",
-        "durationMin": 40,
-        "sessionRpe": 0,
-        "load": 0
-      },
       {
         "date": "2026-11-07",
         "sessionId": "a1a15a98-fff4-4ca3-a8ae-b405fe8cfeb6",
@@ -929,6 +908,13 @@
       },
       {
         "date": "2026-12-10",
+        "sessionId": "0ea5f0b7-3931-3ff8-b33b-89c8c7f915bd",
+        "durationMin": 0.014550313353538513,
+        "sessionRpe": 2,
+        "load": 0.03
+      },
+      {
+        "date": "2026-12-10",
         "sessionId": "4ebfe4a3-6c95-44dd-855e-613c0628081a",
         "durationMin": 27,
         "sessionRpe": 0,
@@ -947,6 +933,20 @@
         "durationMin": 30.08601665496826,
         "sessionRpe": 4,
         "load": 120.34
+      },
+      {
+        "date": "2026-12-11",
+        "sessionId": "88b31d5e-bf2b-47cb-8e84-2d008cbc54fd",
+        "durationMin": 22,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-11",
+        "sessionId": "9a7d1706-73e2-49c7-b094-5eda15c0e7b8",
+        "durationMin": 21,
+        "sessionRpe": 0,
+        "load": 0
       }
     ]
   },
