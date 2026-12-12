@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T23:06:37.125096+00:00",
+  "generated_at": "2026-12-12T21:52:50.957073+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "type": "cardio",
     "status": "completed",
     "exercises": [
       {
-        "exercise": "Outdoor Walk",
+        "exercise": "Imported Cardio",
         "sets": null,
         "top_set_load_kg": null,
         "top_set_reps": null
@@ -16,21 +16,14 @@
     ]
   },
   "acwr": {
-    "asOfDate": "2026-12-11",
-    "acute": 625.5,
+    "asOfDate": "2026-12-12",
+    "acute": 1008.55,
     "chronic": 300.5,
-    "acwr": 2.08,
+    "acwr": 3.36,
     "zone": "substantially_elevated",
     "incomplete": false,
     "incompleteSessions": [],
     "loadBreakdown": [
-      {
-        "date": "2026-11-07",
-        "sessionId": "a1a15a98-fff4-4ca3-a8ae-b405fe8cfeb6",
-        "durationMin": 15,
-        "sessionRpe": 0,
-        "load": 0
-      },
       {
         "date": "2026-11-08",
         "sessionId": "ace84603-5b7f-442e-8286-2b983de93c8b",
@@ -947,6 +940,41 @@
         "durationMin": 21,
         "sessionRpe": 0,
         "load": 0
+      },
+      {
+        "date": "2026-12-12",
+        "sessionId": "1708881a-08f4-38d0-8da7-6dc66b512654",
+        "durationMin": 0.1312827318906784,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-12",
+        "sessionId": "3f7232d6-8934-3195-bd54-41b5f12c5c11",
+        "durationMin": 31.049116775393486,
+        "sessionRpe": 1,
+        "load": 31.05
+      },
+      {
+        "date": "2026-12-12",
+        "sessionId": "5310fda3-090f-4438-86b5-7b16187b9a41",
+        "durationMin": 10,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-12",
+        "sessionId": "dcb2ebc2-8a06-4d3d-97e5-bc32b9fcd734",
+        "durationMin": 17,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-12",
+        "sessionId": "feede00a-b3a4-49b4-9ca3-f32de9cb085a",
+        "durationMin": 88,
+        "sessionRpe": 4,
+        "load": 352
       }
     ]
   },
