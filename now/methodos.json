@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T21:52:50.957073+00:00",
+  "generated_at": "2026-12-13T21:09:55.646009+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "type": "cardio",
     "status": "completed",
     "exercises": [
       {
-        "exercise": "Imported Cardio",
+        "exercise": "Outdoor Walk",
         "sets": null,
         "top_set_load_kg": null,
         "top_set_reps": null
@@ -16,21 +16,14 @@
     ]
   },
   "acwr": {
-    "asOfDate": "2026-12-12",
-    "acute": 1008.55,
-    "chronic": 300.5,
-    "acwr": 3.36,
+    "asOfDate": "2026-12-13",
+    "acute": 943.94,
+    "chronic": 316.65,
+    "acwr": 2.98,
     "zone": "substantially_elevated",
     "incomplete": false,
     "incompleteSessions": [],
     "loadBreakdown": [
-      {
-        "date": "2026-11-08",
-        "sessionId": "ace84603-5b7f-442e-8286-2b983de93c8b",
-        "durationMin": 14,
-        "sessionRpe": 0,
-        "load": 0
-      },
       {
         "date": "2026-11-09",
         "sessionId": "7e9108ea-8244-4b25-a016-3cf4170e5287",
@@ -964,6 +957,13 @@
       },
       {
         "date": "2026-12-12",
+        "sessionId": "b8179fca-d54f-4671-b76d-6dce78c5143e",
+        "durationMin": 94,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-12",
         "sessionId": "dcb2ebc2-8a06-4d3d-97e5-bc32b9fcd734",
         "durationMin": 17,
         "sessionRpe": 0,
@@ -975,6 +975,20 @@
         "durationMin": 88,
         "sessionRpe": 4,
         "load": 352
+      },
+      {
+        "date": "2026-12-13",
+        "sessionId": "85103ab9-b0b5-4e3f-a9cd-188d2d283284",
+        "durationMin": 18,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-13",
+        "sessionId": "a703f5ab-b62e-457e-ad2c-4983505ee9fe",
+        "durationMin": 15,
+        "sessionRpe": 0,
+        "load": 0
       }
     ]
   },
