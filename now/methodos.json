@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:09:55.646009+00:00",
+  "generated_at": "2026-12-15T01:08:34.023201+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "type": "cardio",
     "status": "completed",
     "exercises": [
@@ -16,42 +16,14 @@
     ]
   },
   "acwr": {
-    "asOfDate": "2026-12-13",
-    "acute": 943.94,
-    "chronic": 316.65,
-    "acwr": 2.98,
-    "zone": "substantially_elevated",
+    "asOfDate": "2026-12-15",
+    "acute": 557.51,
+    "chronic": 413.26,
+    "acwr": 1.35,
+    "zone": "elevated",
     "incomplete": false,
     "incompleteSessions": [],
     "loadBreakdown": [
-      {
-        "date": "2026-11-09",
-        "sessionId": "7e9108ea-8244-4b25-a016-3cf4170e5287",
-        "durationMin": 11,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-09",
-        "sessionId": "9078e27c-c9e2-4b01-97d3-297123dc840a",
-        "durationMin": 15,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-10",
-        "sessionId": "578aa61a-5c45-4c36-8a72-1fb9ca87275d",
-        "durationMin": 18,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-10",
-        "sessionId": "ee63c1a4-ca03-4579-a821-94c50177170d",
-        "durationMin": 22,
-        "sessionRpe": 0,
-        "load": 0
-      },
       {
         "date": "2026-11-11",
         "sessionId": "4d46cded-e722-4234-bb92-ded6ddf283f2",
@@ -987,6 +959,20 @@
         "date": "2026-12-13",
         "sessionId": "a703f5ab-b62e-457e-ad2c-4983505ee9fe",
         "durationMin": 15,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-14",
+        "sessionId": "3eeee4ef-7f06-4674-97af-bcd7273337d5",
+        "durationMin": 28,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-14",
+        "sessionId": "d377c4a7-22eb-4076-9b60-a8b9898e6def",
+        "durationMin": 32,
         "sessionRpe": 0,
         "load": 0
       }
