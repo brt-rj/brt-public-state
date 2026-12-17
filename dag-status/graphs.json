@@ -144,9 +144,9 @@
     ]
   },
   "saas_fraud__main_pipeline": {
-    "end_date": "2026-12-16T00:07:42.628143+00:00",
-    "generated_at": "2026-12-16T00:07:45.745217+00:00",
-    "logical_date": "2026-12-16T00:00:00+00:00",
+    "end_date": "2026-12-17T00:07:17.149483+00:00",
+    "generated_at": "2026-12-17T00:07:20.392567+00:00",
+    "logical_date": "2026-12-17T00:00:00+00:00",
     "tasks": [
       {
         "downstream": [
@@ -252,7 +252,7 @@
         ],
         "duration_seconds": null,
         "operator": "TriggerDagRunOperator",
-        "state": "failed",
+        "state": "success",
         "task_id": "trigger_bronze_fraud_fraud_signals"
       },
       {
@@ -261,7 +261,7 @@
         ],
         "duration_seconds": null,
         "operator": "TriggerDagRunOperator",
-        "state": "success",
+        "state": "failed",
         "task_id": "trigger_bronze_fraud_transactions"
       },
       {
@@ -270,7 +270,7 @@
         ],
         "duration_seconds": null,
         "operator": "TriggerDagRunOperator",
-        "state": "success",
+        "state": "failed",
         "task_id": "trigger_bronze_product_events"
       },
       {
