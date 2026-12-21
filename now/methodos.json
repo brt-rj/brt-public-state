@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T11:52:00.520379+00:00",
+  "generated_at": "2026-12-21T14:43:49.170585+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "type": "cardio",
     "status": "completed",
     "exercises": [
@@ -16,7 +16,7 @@
     ]
   },
   "acwr": {
-    "asOfDate": "2026-12-20",
+    "asOfDate": "2026-12-21",
     "acute": 185.25,
     "chronic": 552.64,
     "acwr": 0.34,
@@ -24,27 +24,6 @@
     "incomplete": false,
     "incompleteSessions": [],
     "loadBreakdown": [
-      {
-        "date": "2026-11-16",
-        "sessionId": "364296a6-f88d-4348-8c9c-4e03c06d7cd7",
-        "durationMin": 16,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-16",
-        "sessionId": "53722919-9995-4863-833f-c16952598f17",
-        "durationMin": 30,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-16",
-        "sessionId": "adc8403e-2223-4764-a642-e0957091715d",
-        "durationMin": 34,
-        "sessionRpe": 0,
-        "load": 0
-      },
       {
         "date": "2026-11-17",
         "sessionId": "1b50b8fb-e1ff-492e-b27e-ecd9e08d9a3b",
@@ -994,6 +973,34 @@
         "date": "2026-12-20",
         "sessionId": "3f0be68c-b293-416e-8806-59e779f1b029",
         "durationMin": 10,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-20",
+        "sessionId": "4116af06-f08c-4f37-86c8-45fcf9882f06",
+        "durationMin": 16,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-20",
+        "sessionId": "a7d99bad-c20c-4cdd-b979-d742fda1c464",
+        "durationMin": 18,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-21",
+        "sessionId": "7d2589f2-2b02-4767-883f-136a4f86ef41",
+        "durationMin": 31,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-21",
+        "sessionId": "968b12a7-5baf-4143-bcec-be6d4b2dca23",
+        "durationMin": 26,
         "sessionRpe": 0,
         "load": 0
       }
