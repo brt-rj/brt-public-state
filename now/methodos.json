@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T14:43:49.170585+00:00",
+  "generated_at": "2026-12-22T13:45:26.970583+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "type": "cardio",
     "status": "completed",
     "exercises": [
@@ -16,42 +16,14 @@
     ]
   },
   "acwr": {
-    "asOfDate": "2026-12-21",
-    "acute": 185.25,
-    "chronic": 552.64,
-    "acwr": 0.34,
+    "asOfDate": "2026-12-22",
+    "acute": 124.33,
+    "chronic": 575.47,
+    "acwr": 0.22,
     "zone": "lower_than_baseline",
     "incomplete": false,
     "incompleteSessions": [],
     "loadBreakdown": [
-      {
-        "date": "2026-11-17",
-        "sessionId": "1b50b8fb-e1ff-492e-b27e-ecd9e08d9a3b",
-        "durationMin": 22,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-17",
-        "sessionId": "5a8b8ca1-e21b-416f-bc57-b77c53e93c84",
-        "durationMin": 16,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-17",
-        "sessionId": "900a024b-5957-4c62-ad12-1f29a56e043b",
-        "durationMin": 18,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-17",
-        "sessionId": "f18da965-6592-4391-b940-70c57fc9e8f9",
-        "durationMin": 22,
-        "sessionRpe": 0,
-        "load": 0
-      },
       {
         "date": "2026-11-18",
         "sessionId": "6116f448-c4eb-4262-8cef-950ecda353a3",
@@ -1001,6 +973,55 @@
         "date": "2026-12-21",
         "sessionId": "968b12a7-5baf-4143-bcec-be6d4b2dca23",
         "durationMin": 26,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-22",
+        "sessionId": "09d03ea0-c12c-3e52-a38b-895d7b7da634",
+        "durationMin": 30.39758339524269,
+        "sessionRpe": 1,
+        "load": 30.4
+      },
+      {
+        "date": "2026-12-22",
+        "sessionId": "1f937afa-e2c3-4939-bd46-ad7568e8aa92",
+        "durationMin": 21,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-22",
+        "sessionId": "57f7fd7f-0ee4-4ea2-8ce3-3b08be884711",
+        "durationMin": 18,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-22",
+        "sessionId": "a7e7a504-2201-44d0-8ed9-837c9cfce3d6",
+        "durationMin": 24,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-22",
+        "sessionId": "c3edcbc3-4925-4aaa-bc4d-a9e37461273c",
+        "durationMin": 17,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-22",
+        "sessionId": "e2186bdc-a93e-4d0a-8848-c47bf6de4876",
+        "durationMin": 28,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-22",
+        "sessionId": "ebfe8972-fd59-4fbc-9c71-7e77e6e8c8df",
+        "durationMin": 21,
         "sessionRpe": 0,
         "load": 0
       }
