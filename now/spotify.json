@@ -1,29 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T14:43:47.462045+00:00",
+  "generated_at": "2026-12-22T13:45:25.247975+00:00",
   "ok": true,
-  "now_playing": null,
+  "now_playing": {
+    "name": "Itinerary",
+    "artist": "A.R. Rahman",
+    "album_art_url": "https://i.scdn.co/image/ab67616d0000b273c48109bc625b3ebbadc08035",
+    "url": "https://open.spotify.com/track/1ACpYORPbub4rkTf5QLNJs",
+    "is_playing": false
+  },
   "recently_played": [
     {
-      "name": "Aanaal",
-      "artist": "Ilaiyaraaja, Ananya Bhat",
-      "album_art_url": "https://i.scdn.co/image/ab67616d0000b2739613bd3a63182926a534ca62",
-      "url": "https://open.spotify.com/track/1I8Ndpi4x0ZAK03YGLdmZS",
-      "played_at": "2026-12-21T14:03:19.168Z"
+      "name": "Meeting Marcel",
+      "artist": "A.R. Rahman",
+      "album_art_url": "https://i.scdn.co/image/ab67616d0000b273c48109bc625b3ebbadc08035",
+      "url": "https://open.spotify.com/track/0hBRP1MKaV5cm16BCxxqcR",
+      "played_at": "2026-12-22T13:36:30.847Z"
     },
     {
-      "name": "Uravu",
-      "artist": "Sean Roldan, Padmapriya Raghavan",
-      "album_art_url": "https://i.scdn.co/image/ab67616d0000b2739613bd3a63182926a534ca62",
-      "url": "https://open.spotify.com/track/3bXhstkcy4TU5ZuOuJWOwy",
-      "played_at": "2026-12-21T13:51:18.774Z"
+      "name": "Tour Of The Villas",
+      "artist": "A.R. Rahman",
+      "album_art_url": "https://i.scdn.co/image/ab67616d0000b273c48109bc625b3ebbadc08035",
+      "url": "https://open.spotify.com/track/4vEtWIeyCQO2o8r4CRBipN",
+      "played_at": "2026-12-22T13:32:59.645Z"
     },
     {
-      "name": "Paavi Nenjae",
-      "artist": "Ilaiyaraaja",
-      "album_art_url": "https://i.scdn.co/image/ab67616d0000b2739613bd3a63182926a534ca62",
-      "url": "https://open.spotify.com/track/6xfidxKnxJztUYvzb0Lp0D",
-      "played_at": "2026-12-21T13:47:29.078Z"
+      "name": "Nana",
+      "artist": "A.R. Rahman",
+      "album_art_url": "https://i.scdn.co/image/ab67616d0000b273c48109bc625b3ebbadc08035",
+      "url": "https://open.spotify.com/track/7twfFiC5CD6mIeiYDgoUOT",
+      "played_at": "2026-12-22T13:30:03.950Z"
     }
   ],
   "profile_url": "https://open.spotify.com"
