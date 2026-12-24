@@ -1,43 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T13:27:06.809436+00:00",
+  "generated_at": "2026-12-24T13:33:58.831386+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-12-23",
-    "type": "cardio",
-    "status": "completed",
+    "date": "2026-12-24",
+    "type": "mixed",
+    "status": "partial",
     "exercises": [
       {
-        "exercise": "Outdoor Walk",
-        "sets": null,
-        "top_set_load_kg": null,
-        "top_set_reps": null
+        "exercise": "Pull-ups",
+        "sets": 3,
+        "top_set_load_kg": 0,
+        "top_set_reps": 8
       }
     ]
   },
   "acwr": {
-    "asOfDate": "2026-12-23",
-    "acute": 109.22,
-    "chronic": 586.77,
+    "asOfDate": "2026-12-24",
+    "acute": 109.98,
+    "chronic": 592.78,
     "acwr": 0.19,
     "zone": "lower_than_baseline",
     "incomplete": false,
     "incompleteSessions": [],
     "loadBreakdown": [
-      {
-        "date": "2026-11-19",
-        "sessionId": "3b19bf24-c9ad-4368-9b42-5d2a310567e0",
-        "durationMin": 19,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-19",
-        "sessionId": "f45f3be0-65b5-464f-9fc0-45dad0a2faba",
-        "durationMin": 25,
-        "sessionRpe": 0,
-        "load": 0
-      },
       {
         "date": "2026-11-20",
         "sessionId": "2f8cc64b-ec18-45f3-89ac-319f2c22ba52",
@@ -994,6 +980,27 @@
         "date": "2026-12-23",
         "sessionId": "a88b1114-465c-4f56-a15b-c9b9ca0e1b6d",
         "durationMin": 33,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-23",
+        "sessionId": "c3fecd6e-4d5c-3116-81dc-83e45763052f",
+        "durationMin": 24.78760041296482,
+        "sessionRpe": 1,
+        "load": 24.79
+      },
+      {
+        "date": "2026-12-23",
+        "sessionId": "c3ffa511-5f41-4674-a021-98edef45cf17",
+        "durationMin": 23,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-24",
+        "sessionId": "1a5a393a-d2c8-4d59-9321-f36e46199cb9",
+        "durationMin": 26,
         "sessionRpe": 0,
         "load": 0
       }
