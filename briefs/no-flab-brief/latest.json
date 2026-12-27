@@ -1,8 +1,95 @@
 {
   "clusters": [
     {
+      "article_count": 7,
+      "cluster_id": "cluster-243f9dc304f8",
+      "metrics": {
+        "coverage": 0.867,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:56Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Athensreview",
+        "summary": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
+        "title": "AP News Summary at 8:04 a.m. EST",
+        "url": "https://www.athensreview.com/national/ap-news-summary-at-8-04-a-m-est/article_fdf52173-63f4-54d3-b0b3-54746024ac72.html"
+      },
+      "score": 0.184,
+      "source_class_rank": 1,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": [
+        {
+          "publisher": "Cadillacnews",
+          "title": "AP News Summary at 8:04 a.m. EST",
+          "url": "https://www.cadillacnews.com/ap/national/ap-news-summary-at-8-04-a-m-est/article_b1483fa4-3fb9-5bae-996b-34bf4ae179f1.html"
+        },
+        {
+          "publisher": "Chronicle Online",
+          "title": "AP News Summary at 8:04 a.m. EST",
+          "url": "https://www.chronicleonline.com/news/national/ap-news-summary-at-8-04-a-m-est/article_a7984dee-aa6f-5c31-bb46-5f3eccc7c66d.html"
+        },
+        {
+          "publisher": "Nvdaily",
+          "title": "AP News Summary at 8:04 a.m. EST",
+          "url": "https://www.nvdaily.com/associated_press_national/ap-news-summary-at-8-04-a-m-est/article_39519753-a797-5514-9799-5e60d83cba5f.html"
+        },
+        {
+          "publisher": "The Joplin Globe",
+          "title": "AP News Summary at 8:04 a.m. EST",
+          "url": "https://www.joplinglobe.com/region/ap-news-summary-at-8-04-a-m-est/article_a178ee32-d909-5848-8e38-f0ff1b42526c.html"
+        },
+        {
+          "publisher": "Times Argus",
+          "title": "AP News Summary at 8:04 a.m. EST",
+          "url": "https://www.timesargus.com/news/national/ap-news-summary-at-8-04-a-m-est/article_cb06b14d-b370-5363-a1f9-b194c0150f40.html"
+        },
+        {
+          "publisher": "Weatherforddemocrat",
+          "title": "AP News Summary at 8:04 a.m. EST",
+          "url": "https://www.weatherforddemocrat.com/texas/ap-news-summary-at-8-04-a-m-est/article_93bab520-4b73-59c1-992c-ff7f99b2b794.html"
+        }
+      ]
+    },
+    {
+      "article_count": 2,
+      "cluster_id": "cluster-a3d23a9ca7ce",
+      "metrics": {
+        "coverage": 0.458,
+        "diversity": 0.25,
+        "freshness": 0.837,
+        "gravity": 0.0,
+        "prominence": 0.76
+      },
+      "newest_published_at": "2026-12-26T20:23:20Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "rysana.com",
+        "summary": "",
+        "title": "C/C++: Faster Than Light Compiler",
+        "url": "https://rysana.com/ftlc"
+      },
+      "score": 0.35,
+      "source_class_rank": 1,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": [
+        {
+          "publisher": "lemire.me",
+          "title": "A C++ compiler that is 40 times faster than GCC",
+          "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/"
+        }
+      ]
+    },
+    {
       "article_count": 1,
-      "cluster_id": "cluster-0c2b68609293",
+      "cluster_id": "cluster-3c6a8ccaf30b",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
@@ -10,13 +97,13 @@
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T23:50:51Z",
+      "newest_published_at": "2026-12-26T23:51:05Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "BBC News",
-        "summary": "Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.",
-        "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
-        "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&at_campaign=rss"
+        "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+        "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+        "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss"
       },
       "score": 0.284,
       "source_class_rank": 1,
@@ -27,21 +114,46 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-27ce7b924b9b",
+      "cluster_id": "cluster-1b46ae44072b",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.953,
+        "freshness": 0.716,
+        "gravity": 0.0,
+        "prominence": 1.0
+      },
+      "newest_published_at": "2026-12-26T16:19:19Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "epoch.ai",
+        "summary": "",
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      },
+      "score": 0.32,
+      "source_class_rank": 2,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-2553a57cc174",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.951,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T23:45:00Z",
+      "newest_published_at": "2026-12-26T23:41:23Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "TechCrunch",
-        "summary": "57 new unicorns were born out of Europe in 2026 \u2014 more than one a week.",
-        "title": "A look back at the European unicorns of 2026",
-        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+        "publisher": "BBC News",
+        "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+        "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
       },
       "score": 0.283,
       "source_class_rank": 2,
@@ -51,24 +163,121 @@
       "supporting_articles": []
     },
     {
+      "article_count": 4,
+      "cluster_id": "cluster-580916165003",
+      "metrics": {
+        "coverage": 0.671,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:45Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Daily Democrat",
+        "summary": "San Jose Sharks alternate captain says \u2018It\u2019s important to talk about\u2019 the decision the Sharks made to allow the convicted felon and rapper into their dressing room.",
+        "title": "Wennberg, Celebrini address Tekashi69 incident, Instagram posts: \u2018It\u2019s a terrible mistake by us\u2019",
+        "url": "https://www.dailydemocrat.com/2026/12/26/wennberg-celebrini-address-tekashi69-incident-instagram-posts-its-a-terrible-mistake-by-us/"
+      },
+      "score": 0.153,
+      "source_class_rank": 2,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": [
+        {
+          "publisher": "Marin Independent Journal",
+          "title": "Wennberg, Celebrini address Tekashi69 incident, Instagram posts: \u2018It\u2019s a terrible mistake by us\u2019",
+          "url": "https://www.marinij.com/2026/12/26/wennberg-celebrini-address-tekashi69-incident-instagram-posts-its-a-terrible-mistake-by-us/"
+        },
+        {
+          "publisher": "Santacruzsentinel.com",
+          "title": "Wennberg, Celebrini address Tekashi69 incident, Instagram posts: \u2018It\u2019s a terrible mistake by us\u2019",
+          "url": "https://www.santacruzsentinel.com/2026/12/26/wennberg-celebrini-address-tekashi69-incident-instagram-posts-its-a-terrible-mistake-by-us/"
+        },
+        {
+          "publisher": "The Reporter",
+          "title": "Wennberg, Celebrini address Tekashi69 incident, Instagram posts: \u2018It\u2019s a terrible mistake by us\u2019",
+          "url": "https://www.thereporter.com/2026/12/26/wennberg-celebrini-address-tekashi69-incident-instagram-posts-its-a-terrible-mistake-by-us/"
+        }
+      ]
+    },
+    {
       "article_count": 1,
-      "cluster_id": "cluster-20ece80c1f60",
+      "cluster_id": "cluster-30b27a5ba888",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.943,
+        "freshness": 0.867,
+        "gravity": 0.0,
+        "prominence": 0.725
+      },
+      "newest_published_at": "2026-12-26T21:16:53Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "arslan.io",
+        "summary": "",
+        "title": "Embrace the suck",
+        "url": "https://arslan.io/2026/12/25/embrace-the-suck/"
+      },
+      "score": 0.316,
+      "source_class_rank": 3,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 2,
+      "cluster_id": "cluster-f35be90c7a19",
+      "metrics": {
+        "coverage": 0.458,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Yardbarker",
+        "summary": "The San Francisco 49ers are on the brink of securing the number one seed of the NFC, but there are other teams in the conference that could pose a threat in the playoffs.",
+        "title": "Shannon Sharpe thinks there\u2019s a team in the NFL playing better than the 49ers",
+        "url": "https://www.yardbarker.com/nfl/articles/shannon_sharpe_thinks_theres_a_team_in_the_nfl_playing_better_than_the_49ers/s1_17664_44761554"
+      },
+      "score": 0.12,
+      "source_class_rank": 3,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": [
+        {
+          "publisher": "Hitc",
+          "title": "Shannon Sharpe thinks there\u2019s a team in the NFL playing better than the 49ers",
+          "url": "https://www.hitc.com/shannon-sharpe-thinks-theres-a-team-in-the-nfl-playing-better-than-the-49ers/"
+        }
+      ]
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3dbf8d261748",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.944,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T23:29:11Z",
+      "newest_published_at": "2026-12-26T23:30:51Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "Financial Times",
-        "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-        "title": "Finland says downed object was probably a Russian cruise missile",
-        "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
+        "publisher": "NPR",
+        "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+        "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
       },
-      "score": 0.28,
+      "score": 0.281,
       "source_class_rank": 3,
       "source_classes": [
         "RSS"
@@ -77,26 +286,2001 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-0d3479d5e0fa",
+      "cluster_id": "cluster-6dc8c225429a",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.941,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Baltimore Chronicle",
+        "summary": "The North Car Shop adds a layout Sunday. Families planning a train ride have five departures to choose from before New Year\u2019s Day.",
+        "title": "Baltimore\u2019s railroad museum reopens Dec. 26, but Reindeer Railway rides wait until Monday",
+        "url": "https://baltimorechronicle.com/baltimore/baltimore-reindeer-railway-december-rides/"
+      },
+      "score": 0.093,
+      "source_class_rank": 4,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-795d47ad1272",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.929,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T23:25:29Z",
+      "newest_published_at": "2026-12-26T23:05:52Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "TechCrunch",
-        "summary": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-        "title": "2026 was the year AI pace-quitting became a thing",
-        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        "publisher": "BBC News",
+        "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+        "title": "Korean food is having a global moment - but is struggling at home",
+        "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss"
       },
-      "score": 0.28,
+      "score": 0.276,
       "source_class_rank": 4,
       "source_classes": [
         "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-863e2ce644f8",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.849,
+        "gravity": 0.0,
+        "prominence": 0.74
+      },
+      "newest_published_at": "2026-12-26T20:44:20Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "ukpirateradio.co.uk",
+        "summary": "",
+        "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+        "url": "https://ukpirateradio.co.uk/"
+      },
+      "score": 0.313,
+      "source_class_rank": 4,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-bff16b0f0863",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.695,
+        "gravity": 0.0,
+        "prominence": 1.0
+      },
+      "newest_published_at": "2026-12-26T15:33:02Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "reddit.com",
+        "summary": "",
+        "title": "If using Opus 5.6, check your projects and skills with a different provider",
+        "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+      },
+      "score": 0.311,
+      "source_class_rank": 5,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-964a1097b307",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.891,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T22:00:02Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "How Newcastle and Man City players rated following their Premier League match.",
+        "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.265,
+      "source_class_rank": 5,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ec3ca7995105",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Business Times India",
+        "summary": "Rising ocean temperatures and less sea ice have turned East Greenland into a major feeding ground for baleen whales.",
+        "title": "Arctic Whale Feeding Ground Expands As 16,000 Whales Gather",
+        "url": "https://www.btin.co.in/arctic-whale-feeding-ground-expands-as-16-000-whales-gather-125104"
+      },
+      "score": 0.093,
+      "source_class_rank": 5,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-54541dad62a1",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Chowhound",
+        "summary": "To spice up your plain old pasta salad recipe, you just need to add this one ingredient. Here's exactly how much to add to ensure it isn't too spicy.",
+        "title": "Pasta Salad Gets A Spicy Makeover With One Briny Canned Addition",
+        "url": "https://www.chowhound.com/2348450/pasta-salad-spicy-makeover-with-canned-addition/"
+      },
+      "score": 0.093,
+      "source_class_rank": 6,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-12be51e55172",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.874,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T21:30:32Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      },
+      "score": 0.26,
+      "source_class_rank": 6,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d5687a8abf84",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.888,
+        "gravity": 0.0,
+        "prominence": 0.674
+      },
+      "newest_published_at": "2026-12-26T21:54:54Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "obsidian.md",
+        "summary": "",
+        "title": "State of Obsidian 2026",
+        "url": "https://obsidian.md/2026/"
+      },
+      "score": 0.31,
+      "source_class_rank": 6,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-f018114c5ea6",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.727,
+        "gravity": 0.0,
+        "prominence": 0.931
+      },
+      "newest_published_at": "2026-12-26T16:42:17Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "news.ycombinator.com",
+        "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don\u2019t write code, reading code produces the best mental model of what is going on.<p>The past 6 months has been full of \u201cprogramming is dead\u201d, \u201cdon\u2019t read code\u201d, \u201cjust prompt the LLM\u201d, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons:<p>1 - Reading code vs documentation takes roughly about t",
+        "title": "Ask HN: What is with the whole stop reading code posts?",
+        "url": "https://news.ycombinator.com/item?id=51063238"
+      },
+      "score": 0.31,
+      "source_class_rank": 7,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-88ee3e8babdc",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Cinemablend",
+        "summary": "",
+        "title": "Andrew Garfield's Artificial Surprised Me, And I Need To Talk About It",
+        "url": "https://www.cinemablend.com/movies/andrew-garfield-artificial-surprised-me-need-talk-about-it"
+      },
+      "score": 0.093,
+      "source_class_rank": 7,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e6ae3f20eb73",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.869,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T21:21:45Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+        "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.258,
+      "source_class_rank": 7,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-7eaf3e0f7495",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Good Housekeeping",
+        "summary": "See the top paint color trends designers say will take over homes in 2027. From textural finishes to bold palettes.",
+        "title": "6 Paint Trends That\u2019ll Take Over Homes in 2027, According to Designers",
+        "url": "https://www.goodhousekeeping.com/home/decorating-ideas/a74603154/2027-paint-trends/"
+      },
+      "score": 0.093,
+      "source_class_rank": 8,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3626637985f4",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.867,
+        "gravity": 0.0,
+        "prominence": 0.697
+      },
+      "newest_published_at": "2026-12-26T21:18:28Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "lesswrong.com",
+        "summary": "",
+        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
+      },
+      "score": 0.309,
+      "source_class_rank": 8,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e78c17522898",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.866,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T21:16:32Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+        "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.258,
+      "source_class_rank": 8,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e97177318579",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.685,
+        "gravity": 0.0,
+        "prominence": 1.0
+      },
+      "newest_published_at": "2026-12-26T15:10:46Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "news.ycombinator.com",
+        "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.<p>Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things.<p>All this code needs direction we are drown",
+        "title": "Tell HN: Everyone is building something and no one is using anything",
+        "url": "https://news.ycombinator.com/item?id=51061881"
+      },
+      "score": 0.306,
+      "source_class_rank": 9,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-82957609ee8e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Headtopics",
+        "summary": "Here are three things the Detroit Tigers have to do when the MLB lockout ends.",
+        "title": "Three Key Decisions Tigers Must Make When the MLB Lockout Ends",
+        "url": "https://us.headtopics.com/news/three-key-decisions-tigers-must-make-when-the-mlb-lockout-91052420"
+      },
+      "score": 0.093,
+      "source_class_rank": 9,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ede726f636b5",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.855,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T20:56:38Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "There\u2019s been a sharp downturn in the financial prospects for most influencers.",
+        "title": "It\u2019s a tough time for influencers",
+        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+      },
+      "score": 0.254,
+      "source_class_rank": 9,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-dad406c5f894",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Headtopics",
+        "summary": "The Panthers\u2019 offense has caught fire the last six weeks for many reasons., One of those factors is something Dave Canales\u2019s team has significantly improved on.",
+        "title": "One Aspect of Panthers\u2019 Offensive Rise That's Gone Under the Radar",
+        "url": "https://us.headtopics.com/news/one-aspect-of-panthers-offensive-rise-that-s-gone-under-91052419"
+      },
+      "score": 0.093,
+      "source_class_rank": 10,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-f832f8081a85",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.849,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T20:45:16Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.252,
+      "source_class_rank": 10,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-7af1a4703d81",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.746,
+        "gravity": 0.0,
+        "prominence": 0.862
+      },
+      "newest_published_at": "2026-12-26T17:23:59Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "news.ycombinator.com",
+        "summary": "Just scanning the front-page this morning, and it&#x27;s a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?",
+        "title": "Ask HN: How are you hoping to build a business in the AI era?",
+        "url": "https://news.ycombinator.com/item?id=51063812"
+      },
+      "score": 0.303,
+      "source_class_rank": 10,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-8ec5cb88178d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Inforum",
+        "summary": "Grovers junior now averaging 30.7 points per game.",
+        "title": "How summer shots are paying off for Oak Grove\u2019s Harper Brunsvold",
+        "url": "https://www.inforum.com/sports/prep/how-summer-shots-are-paying-off-for-oak-groves-harper-brunsvold"
+      },
+      "score": 0.093,
+      "source_class_rank": 11,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ac9510e46ffe",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.909,
+        "gravity": 0.0,
+        "prominence": 0.579
+      },
+      "newest_published_at": "2026-12-26T22:31:45Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "news.ycombinator.com",
+        "summary": "How are you using your 3D printer?\nDo you design random stuff and print them or download open source designs and use them?\nCan I use any AI tools to design the prints?<p>I am thinking to get one for my 6 year old for next year.<p>so what do you think? are 3D printers still a novelty gadgets ?",
+        "title": "Ask HN: Is your 3D printer worth the time and money for you?",
+        "url": "https://news.ycombinator.com/item?id=51067585"
+      },
+      "score": 0.292,
+      "source_class_rank": 11,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-887d7796efa7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.843,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T20:33:37Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+        "title": "Watch: Landslide captured on CCTV in Indonesia",
+        "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.251,
+      "source_class_rank": 11,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-8892b498d290",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.812,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T19:34:43Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+        "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.241,
+      "source_class_rank": 12,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d0ea55b099c5",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.752,
+        "gravity": 0.0,
+        "prominence": 0.783
+      },
+      "newest_published_at": "2026-12-26T17:35:31Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "stepsecurity.io",
+        "summary": "",
+        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+      },
+      "score": 0.287,
+      "source_class_rank": 12,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-afcb2b8158a5",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Jalopnik",
+        "summary": "The idea of cars driving themselves isn't nearly as modern as it sounds. One auto giant was already imagining a world without drivers in 1939.",
+        "title": "1939 World's Fair Showed Off Self Driving Cars Before The Interstate Highway System Even Existed",
+        "url": "https://www.jalopnik.com/2356506/1939-worlds-fair-self-driving-cars-before-interstate-highway-system-built/"
+      },
+      "score": 0.093,
+      "source_class_rank": 12,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b1ed8cb4f10f",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.677,
+        "gravity": 0.0,
+        "prominence": 0.924
+      },
+      "newest_published_at": "2026-12-26T14:51:39Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "aaronfeller.substack.com",
+        "summary": "",
+        "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
+        "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
+      },
+      "score": 0.287,
+      "source_class_rank": 13,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 2,
+      "cluster_id": "cluster-7f0743dc6eeb",
+      "metrics": {
+        "coverage": 0.458,
+        "diversity": 0.25,
+        "freshness": 0.707,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T16:00:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+      },
+      "score": 0.24,
+      "source_class_rank": 13,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-681f6ca40c11",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Miadhu Daily",
+        "summary": "2004 \u0788\u07a6\u0782\u07a6 \u0787\u07a6\u0780\u07a6\u0783\u07aa \u0783\u07a7\u0787\u07b0\u0796\u07ac\u0787\u07a6\u0781\u07b0 \u0786\u07aa\u0783\u07a8\u0789\u07a6\u078c\u07a8\u0788\u07a8 \u0790\u07aa\u0782\u07a7\u0789\u07a9\u078e\u07ac \u0780\u07a8\u078c\u07a7\u0789\u07a6\u0788\u07ac\u0783\u07a8 \u0786\u07a7\u0783\u07a8\u0790\u07a7\u0787\u07a6\u0781\u07b0 \u0789\u07a8\u0787\u07a6\u078b\u07aa 22 \u0787\u07a6\u0780\u07a6\u0783\u07aa \u078a\u07aa\u0783\u07aa\u0782\u07aa\u0787\u07a8\u0783\u07aa\u060c \u0787\u07ac \u0780\u07a7\u078b\u07a8\u0790\u07a7\u078e\u07a6\u0787\u07a8 \u078b\u07aa\u0782\u07a8\u0794\u07ac \u078b\u07ab\u0786\u07aa\u0783\u07a8 \u078a\u07a6\u0783\u07a7\u078c\u07b0\u078c\u07a6\u0786\u07a6\u0781\u07b0 \u0780\u07ac\u0794\u07ae \u0783\u07a6\u0799\u07b0\u0789\u07a6\u078c\u07b0\u078d\u07ac\u0787\u07b0\u0788\u07aa\u0782...",
+        "title": "\u0790\u07aa\u0782\u07a7\u0789\u07a9 \u0786\u07a7\u0783\u07a8\u0790\u07a7\u078e\u07a6\u0787\u07a8 \u0788\u07a6\u0786\u07a8\u0788\u07a8 \u078a\u07a6\u0783\u07a7\u078c\u07b0\u078c\u07a6\u0786\u07a6\u0781\u07b0 \u0780\u07ac\u0794\u07ae \u078b\u07aa\u07a2\u07a7\u0786\u07ae\u0781\u07b0\u060c \u078b\u07a8\u0788\u07ac\u0780\u07a9\u0782\u07b0\u078e\u07ac \u0790\u07a6\u078a\u07aa\u078c\u07a6\u0787\u07b0 \u0784\u07a6\u078b\u07a6\u0780\u07a8\u0786\u07aa\u0783\u07aa\u0789\u07a6\u0781\u07b0 \u0783\u07a6\u0787\u07a9\u0790\u07b0 \u078e\u07ae\u0788\u07a7\u078d\u07a6\u0787\u07b0\u0788\u07a6\u0787\u07a8\u078a\u07a8",
+        "url": "https://miadhu.mv/articles/4318463"
+      },
+      "score": 0.093,
+      "source_class_rank": 13,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-fed4822d47ef",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.693,
+        "gravity": 0.0,
+        "prominence": 0.874
+      },
+      "newest_published_at": "2026-12-26T15:29:30Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "",
+        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "url": "https://github.com/CyberTofue/Superintelligence-1"
+      },
+      "score": 0.284,
+      "source_class_rank": 14,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-94e7c25ba191",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Seeking Alpha",
+        "summary": "A 2027 S&P 500 decline is expected, while a diversified portfolio targets roughly 6% income and showed lower volatility in 13-year backtests.",
+        "title": "How To Invest For A Potential 2027 Downturn: 8 Funds With $5,000 Income",
+        "url": "https://seekingalpha.com/article/4979951-how-to-invest-for-potential-2027-downturn-8-funds-with-5000-income"
+      },
+      "score": 0.093,
+      "source_class_rank": 14,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-08e6feaad782",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.796,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T19:03:59Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.237,
+      "source_class_rank": 14,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-0915f4e29e35",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.794,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T19:00:00Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Snopes",
+        "summary": "Many of the rumors we've researched about the popular fast-food chain focus on its alleged politics.",
+        "title": "Chick-fil-A: 8 claims, examined",
+        "url": "https://www.snopes.com/collections/chick-fil-a-claims/"
+      },
+      "score": 0.236,
+      "source_class_rank": 15,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-faa6fc2f1432",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Stuff",
+        "summary": "Two pilots, two engineers, seven National Security Service members and four civilians were on board, the military said.",
+        "title": "A South Sudan military helicopter crashes on Christmas Day, killing all 15 aboard",
+        "url": "https://www.stuff.co.nz/world-news/361074883/south-sudan-military-helicopter-crashes-christmas-day-k"
+      },
+      "score": 0.093,
+      "source_class_rank": 15,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e5792d6e7c44",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.909,
+        "gravity": 0.0,
+        "prominence": 0.515
+      },
+      "newest_published_at": "2026-12-26T22:31:58Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "news.ycombinator.com",
+        "summary": "Thread for 2026: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46385197<p>Thread for 2025: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=42509408<p>Thread for 2024: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=38782613<p>Thread for 2023: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=33873800<p>Here are mine:<p>Technical skills:<p>- (ported over from last year) Create an e2e project that earns money as a side gig. It&#x27;s time to put my product and technical knowledge t",
+        "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+        "url": "https://news.ycombinator.com/item?id=51067587"
+      },
+      "score": 0.275,
+      "source_class_rank": 15,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-8caf19e10d54",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.776,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T18:25:12Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "TechCrunch",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      },
+      "score": 0.231,
+      "source_class_rank": 16,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-7a50cfa174e5",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.633,
+        "gravity": 0.0,
+        "prominence": 0.926
+      },
+      "newest_published_at": "2026-12-26T13:08:10Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "namios.dev",
+        "summary": "",
+        "title": "Simpler, Faster, Alternative to Nix",
+        "url": "https://namios.dev/#"
+      },
+      "score": 0.269,
+      "source_class_rank": 16,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-78bf63e7839c",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "The Business Standard",
+        "summary": "Prince Harry and Meghan Markle are spending another Christmas away from the British Royal Family as King Charles III leads the traditional Sandringham celebrations. The Duke and Duchess of Sussex celebrated in Montecito, California, with Prince Archie, Princess Lilibet and Meghan's mother, Doria Ragland. This report explores the Sussexes' continued absence from the Royal Family's Christmas gathering, their recent UK visits, and the strained relationship between Prince Harry, King Charles III, Pr",
+        "title": "Meghan Markle and Prince Harry celebrate Christmas in California without Royals",
+        "url": "https://www.tbsnews.net/videos/meghan-markle-and-prince-harry-celebrate-christmas-california-without-royals-1643516"
+      },
+      "score": 0.093,
+      "source_class_rank": 16,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-49a146a75025",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.879,
+        "gravity": 0.0,
+        "prominence": 0.524
+      },
+      "newest_published_at": "2026-12-26T21:38:21Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "orwellfoundation.com",
+        "summary": "",
+        "title": "Reflections on Gandhi (1949)",
+        "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/"
+      },
+      "score": 0.267,
+      "source_class_rank": 17,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-4ae8ba396945",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "The Economic Times",
+        "summary": "The PCB seeks annual multi-team white-ball tournaments in its proposed programme for the 2027\u20132031 cycle. The board believes these events can draw fans and create commercially viable matches at home. Recent triangular tournaments featuring Sri Lanka, Zimbabwe and England reportedly proved profitable for the PCB. PCB officials are negotiating with other boards, seeking approval from leading teams for annual tournaments.",
+        "title": "PCB seeks annual tri-series, quadrangular tournaments in next FTP",
+        "url": "https://economictimes.indiatimes.com/news/sports/cricket/pcb-seeks-annual-tri-series-quadrangular-tournaments-in-next-ftp/articleshow/137062790.cms"
+      },
+      "score": 0.093,
+      "source_class_rank": 17,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-9ba8fddeb033",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.758,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T17:47:54Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "After more than 165 years, one of mathematics\u2019 most famous unsolved problems may finally have met its match. Mathematician Levent Alp\u00f6ge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
+        "title": "AI may have solved one of math\u2019s greatest mysteries, but no human understands the proof",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+      },
+      "score": 0.225,
+      "source_class_rank": 17,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-8c2e77d56913",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.657,
+        "gravity": 0.0,
+        "prominence": 0.842
+      },
+      "newest_published_at": "2026-12-26T14:04:54Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "news.ycombinator.com",
+        "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe &#x2F; how haven&#x27;t we heard of any major incidents yet?",
+        "title": "Ask HN: Why are phone networks not compromised yet?",
+        "url": "https://news.ycombinator.com/item?id=51061126"
+      },
+      "score": 0.263,
+      "source_class_rank": 18,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-88711460d514",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.741,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T17:13:16Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NPR",
+        "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+        "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
+      },
+      "score": 0.22,
+      "source_class_rank": 18,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-42dd9a1bf5aa",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "The Jamestown Sun",
+        "summary": "A Class C felony is punishable by five years in prison and a $10,000 fine.",
+        "title": "One sentenced on felony charge in Southeast District Court",
+        "url": "https://www.jamestownsun.com/news/local/one-sentenced-on-felony-charge-in-southeast-district-court-13"
+      },
+      "score": 0.093,
+      "source_class_rank": 18,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-7a9fb0bb375e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Yahoo! News",
+        "summary": "Sean McVay has blamed himself for the Los Angeles Rams\u2019 loss against the Seattle Seahawks, and Tom Brady tends to agree with him. It was a game won on turnovers by the Seahawks, with Matthew Stafford turning the ball over to Seattle on three occasions in the Pacific Northwest.",
+        "title": "Tom Brady calls out Sean McVay decision he didn\u2019t like vs the Seahawks",
+        "url": "https://sports.yahoo.com/nfl/articles/tom-brady-calls-sean-mcvay-130500649.html"
+      },
+      "score": 0.093,
+      "source_class_rank": 19,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-fa8a37027c1d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.938,
+        "gravity": 0.0,
+        "prominence": 0.44
+      },
+      "newest_published_at": "2026-12-26T23:19:56Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "slate.com",
+        "summary": "",
+        "title": "The Art of the Holzhausen",
+        "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html"
+      },
+      "score": 0.262,
+      "source_class_rank": 19,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-695875b01c4c",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.734,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T16:57:16Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
+        "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+        "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.218,
+      "source_class_rank": 19,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-f6bde8beec9d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.949,
+        "gravity": 0.0,
+        "prominence": 0.429
+      },
+      "newest_published_at": "2026-12-26T23:38:35Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "biometricupdate.com",
+        "summary": "",
+        "title": "US bill would require identity checks to download certain AI models",
+        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+      },
+      "score": 0.262,
+      "source_class_rank": 20,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-cdcf3ee97d33",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:05:00Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Yahoo! News",
+        "summary": "Inter President Giuseppe Marotta has reaffirmed the club\u2019s desire to keep Hakan Calhanoglu beyond the current season. In a recent Sky Sport interview via Gazzetta dello Sport, Marotta highlighted th...",
+        "title": "Inter Chief Confirms Nerazzurri Ambition to Keep Hold of Veteran Midfielder",
+        "url": "https://sports.yahoo.com/soccer/articles/inter-chief-confirms-nerazzurri-ambition-130500369.html"
+      },
+      "score": 0.093,
+      "source_class_rank": 20,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5ff3b32123c5",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.729,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T16:48:08Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.217,
+      "source_class_rank": 20,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d4f947de88e3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:57Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Daily Press",
+        "summary": "King Charles III expressed confidence Friday that humanity would prevail over the perils posed by artificial intelligence even as he used his annual Christmas message to warn that while the search for technological progress had the\u2026",
+        "title": "King Charles warns of AI dangers in Christmas address",
+        "url": "https://www.dailypress.com/2026/12/26/king-charles-ai-dangers-christmas/"
+      },
+      "score": 0.093,
+      "source_class_rank": 21,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-c3ae79618186",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.723,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T16:34:51Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+        "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
+        "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.215,
+      "source_class_rank": 21,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-6391d76c0bfc",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.711,
+        "gravity": 0.0,
+        "prominence": 0.734
+      },
+      "newest_published_at": "2026-12-26T16:09:16Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "status.blackboard.com",
+        "summary": "",
+        "title": "Global Blackboard service outage due to security incident",
+        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+      },
+      "score": 0.261,
+      "source_class_rank": 21,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-97878bcf40e1",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:57Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Digg",
+        "summary": "The league\u2019s December 26 update credited Jackson with Aston Villa\u2019s opener and highlighted Johan Manzambi\u2019s involvement against Leeds.",
+        "title": "Jackson put Villa ahead against Leeds. The Premier League skipped the suspense.",
+        "url": "https://digg.com/sports/2wkad13g"
+      },
+      "score": 0.093,
+      "source_class_rank": 22,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-509ac97aca0c",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.714,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T16:14:23Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+        "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.212,
+      "source_class_rank": 22,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-aeadfe0573a7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.663,
+        "gravity": 0.0,
+        "prominence": 0.819
+      },
+      "newest_published_at": "2026-12-26T14:19:02Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "tomshardware.com",
+        "summary": "",
+        "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+        "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives"
+      },
+      "score": 0.26,
+      "source_class_rank": 22,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e6c82922ed06",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.709,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T16:04:16Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+        "title": "Bavuma battles before England dismiss South Africa for 247",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.211,
+      "source_class_rank": 23,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e6249c09248c",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:56Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Kollegeapply News",
+        "summary": "SNAP 2026 Test 3 Slot 2 was slightly tougher than previous slots. Scores of 43\u201344 and 49.5 are estimated for the 95th and 99th percentiles, respectively.",
+        "title": "SNAP Test 3 Slot 2 Analysis 2026: Check Expected Percentile",
+        "url": "https://news.kollegeapply.com/news/snap-test-3-slot-2-analysis-2026-check-expected-percentile"
+      },
+      "score": 0.093,
+      "source_class_rank": 23,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-8001596e1e13",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.73,
+        "gravity": 0.0,
+        "prominence": 0.698
+      },
+      "newest_published_at": "2026-12-26T16:48:44Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "ralfj.de",
+        "summary": "",
+        "title": "My blog does not have DNSSEC any more",
+        "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html"
+      },
+      "score": 0.26,
+      "source_class_rank": 23,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e9422a8e55a5",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:54Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Cedar News",
+        "summary": "\u0646\u064f\u0634\u0631 \u0647\u0630\u0627 \u0627\u0644\u0645\u0642\u0627\u0644 \u0623\u0648\u0644\u0627\u064b \u0639\u0628\u0631 Cedarnews.net. \u0644\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u062e\u0628\u0627\u0631 \u0648\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u062d\u0635\u0631\u064a\u0629\u060c \u0632\u0648\u0631\u0648\u0646\u0627 \u0639\u0644\u0649 \u0645\u0648\u0642\u0639\u0646\u0627. L\u00f8rdag morgen stjal tyver med seg nok en bunad fra Husfliden. Denne gangen var det herrebunaden til h\u00f8yre som ble stj\u00e5let fra butikken p\u00e5 Gj\u00f8vik. Foto. \u062a\u0645 \u0646\u0634\u0631 \u0647\u0630\u0627 \u0627\u0644\u062e\u0628\u0631 \u0639\u0628\u0631 \u0645\u0648\u0642\u0639 Cedarnews \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a. \u0644\u0644\u0627\u0637\u0644\u0627\u0639 \u0639\u0644\u0649 \u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u062e\u0628\u0627\u0631 \u0627\u0644\u0639\u0627\u062c\u0644\u0629 \u0648\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u062d\u0635\u0631\u064a\u0629\u060c \u0632\u0648\u0631\u0648\u0627 \u0645\u0648\u0642\u0639\u0646\u0627 \u0627\u0644\u0631\u0633\u0645\u064a.",
+        "title": "Nytt bunadsbrekk p\u00e5 Gj\u00f8vik",
+        "url": "https://cedarnews.net/norsk/1346122/nytt-bunadsbrekk-gjovik/"
+      },
+      "score": 0.093,
+      "source_class_rank": 24,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-09c964828605",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.685,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T15:10:21Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "NPR",
+        "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+        "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+        "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns"
+      },
+      "score": 0.204,
+      "source_class_rank": 24,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-dab068b42636",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.667,
+        "gravity": 0.0,
+        "prominence": 0.761
+      },
+      "newest_published_at": "2026-12-26T14:28:07Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "status.gem.com",
+        "summary": "",
+        "title": "We are investigating a security incident affecting the Gem platform",
+        "url": "https://status.gem.com"
+      },
+      "score": 0.25,
+      "source_class_rank": 24,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-497446c74ae3",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.655,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T14:00:09Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Financial Times",
+        "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+        "title": "Global real house prices suffer longest losing streak since 2008",
+        "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
+      },
+      "score": 0.195,
+      "source_class_rank": 25,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-2275361cdaa8",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.952,
+        "gravity": 0.0,
+        "prominence": 0.365
+      },
+      "newest_published_at": "2026-12-26T23:42:34Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "twitter.com",
+        "summary": "",
+        "title": "Moved from Vercel to Cloudflare, went from $1000 to $49",
+        "url": "https://twitter.com/johnrush/status/2136498056757473583"
+      },
+      "score": 0.244,
+      "source_class_rank": 25,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b11cc1c1ba73",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:54Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Lincolnshire Live",
+        "summary": "Residents in the area have described the incident as \"really awful\"",
+        "title": "Police remain at scene of Gainsborough Christmas Day fire that killed two men",
+        "url": "https://www.lincolnshirelive.co.uk/news/local-news/police-remain-scene-gainsborough-christmas-11293249"
+      },
+      "score": 0.093,
+      "source_class_rank": 25,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ea8a769135ec",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:53Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Bne Intellinews",
+        "summary": "US miner Critical Metals has agreed to buy Ukraine's titanium producer Velta and plans to sell it straight on to a group linked to its own advisers.",
+        "title": "CORPWATCH: US miner Critical Metals agrees to buy Ukraine's Velta, lines up resale to adviser-linked group",
+        "url": "https://www.intellinews.com/corpwatch-us-miner-critical-metals-agrees-to-buy-ukraines-velta-lines-up-resale-to-adviser-linked-group/"
+      },
+      "score": 0.093,
+      "source_class_rank": 26,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-72c1c2366696",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.913,
+        "gravity": 0.0,
+        "prominence": 0.386
+      },
+      "newest_published_at": "2026-12-26T22:38:20Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "osnews.com",
+        "summary": "",
+        "title": "Windows to get real NVMe support",
+        "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support/"
+      },
+      "score": 0.24,
+      "source_class_rank": 26,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5cc6dc340e04",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.653,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T13:54:53Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+        "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+      },
+      "score": 0.194,
+      "source_class_rank": 26,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-a946b402d557",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:53Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Otv News",
+        "summary": "#\u0b38\u0b4d\u0b71\u0b3e\u0b2e\u0b40_\u0b1b\u0b3e\u0b21\u0b3c\u0b3f_\u0b2a\u0b33\u0b3e\u0b07\u0b32\u0b3e #\u0b1b\u0b1f\u0b2a\u0b1f_\u0b39\u0b4b\u0b07_\u0b2e\u0b30\u0b3f\u0b17\u0b32\u0b3e_\u0b38\u0b4d\u0b24\u0b4d\u0b30\u0b40 \u0b39\u0b38\u0b4d\u0b2a\u0b3f\u0b1f\u0b3e\u0b32 \u0b2c\u0b47\u0b21\u0b30\u0b47 \u0b2e\u0b43\u0b24 \u0b38\u0b4d\u0b24\u0b4d\u0b30\u0b40 \u0b15\u0b41 \u0b1b\u0b3e\u0b21\u0b3f \u0b1b\u0b41' \u0b2e\u0b3e\u0b30\u0b3f\u0b32\u0b3e \u0b38\u0b4d\u0b2c\u0b3e\u0b2e\u0b40\u0964 \u0b39\u0b38\u0b4d\u0b2a\u0b3f\u0b1f\u0b3e\u0b32\u0b30\u0b47 \u0b26\u0b41\u0b07\u0b26\u0b3f\u0b28 \u0b27\u0b30\u0b3f \u0b2a\u0b21\u0b3f\u0b30\u0b39\u0b3f\u0b1b\u0b3f \u0b2e\u0b43\u0b24\u0b26\u0b47\u0b39, \u0b0f\u0b2d\u0b33\u0b3f \u0b05\u0b2d\u0b3e\u0b2c\u0b28\u0b40\u0b5f \u0b18\u0b1f\u0b23\u0b3e \u0b18\u0b1f\u0b3f\u0b1b\u0b3f \u0b15\u0b1f\u0b15 \u0b06\u0b1a\u0b3e\u0b30\u0b4d\u0b2f\u0b4d\u0b5f \u0b39\u0b30\u0b3f\u0b39\u0b30 \u0b15\u0b4d\u0b5f\u0b3e\u0b28\u0b4d\u0b38\u0b30 \u0b39\u0b38\u0b4d\u0b2a\u0b3f\u0b1f\u0b3e\u0b32\u0b30\u0b47\u0964 #CuttackNews_AcharyaHariharHospital #KendrapadaNews #OdishaNews #HospitalNews #RanjitaDas #CancerPatient #UnclaimedBody #PoliceInvestigation #CuttackHospitalIncident_Odisha #UnclaimedBody_Cuttack #AcharyaHariharHospital_Cuttack #OdishaTV #OTV In a shocking incident at Acharya Harihar Cancer Hospita",
+        "title": "Husband Abandons Wife At Cuttack Cancer Hospital, Woman's Body Lies Unclaimed For 2 Days",
+        "url": "https://otvkhabar.in/videosodisha/society/husband-abandons-wife-at-cuttack-cancer-hospital-womans-body-lies-unclaimed-for-2-days-12951337"
+      },
+      "score": 0.093,
+      "source_class_rank": 27,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-1b32873e423d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.857,
+        "gravity": 0.0,
+        "prominence": 0.423
+      },
+      "newest_published_at": "2026-12-26T20:59:48Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "mtlynch.io",
+        "summary": "",
+        "title": "I regret my website redesign (2022)",
+        "url": "https://mtlynch.io/tinypilot-redesign/"
+      },
+      "score": 0.235,
+      "source_class_rank": 27,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-c81f936aa72d",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.644,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T13:35:20Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+        "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+        "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.192,
+      "source_class_rank": 27,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-f3ad81465655",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:53Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "The Hindu",
+        "summary": "",
+        "title": "Burglars steal 18 sovereigns of gold, \u20b980,000 from retired railway employee\u2019s house in Ambattur",
+        "url": "https://www.thehindu.com/news/cities/chennai/burglars-steal-18-sovereigns-of-gold-80000-from-retired-railway-employees-house-in-ambattur/article71859134.ece"
+      },
+      "score": 0.093,
+      "source_class_rank": 28,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b5a174218e80",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.64,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T13:23:33Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Financial Times",
+        "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+        "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+        "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e"
+      },
+      "score": 0.19,
+      "source_class_rank": 28,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-dfcb58c7133c",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.859,
+        "gravity": 0.0,
+        "prominence": 0.413
+      },
+      "newest_published_at": "2026-12-26T21:03:07Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "",
+        "title": "Show HN: WholeChip \u2013 Swift Metal 4.1 FP8 training (2.1\u20132.4\u00d7 MLX) & M6 probes",
+        "url": "https://github.com/RavenscarAI/WholeChip"
+      },
+      "score": 0.233,
+      "source_class_rank": 28,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-175d7f7adce8",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:52Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Middleeasteye Net",
+        "summary": "'Another political assassination': Israel braces for more anti-Arab violence as Netanyahu rallies supporters Submitted by MEE staff on Sat, 12/26/2026 - 12:30 Palestinian citizens, journalists and police officers targeted in successive demonstrations against Eisenkot's government Demonstrators face police during a right-wing protest against Israel's new government in Tel Aviv, 19 December 2026 (Jack Guez/AFP) Off Israel is on the brink of \u201canother political assassination\u201d, a senior government of",
+        "title": "'Another political assassination': Israel braces for more anti-Arab violence as Netanyahu rallies supporters",
+        "url": "https://www.middleeasteye.net/news/israel-braces-more-anti-arab-violence-netanyahu-rallies-supporters"
+      },
+      "score": 0.093,
+      "source_class_rank": 29,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-8360ad55e365",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.638,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T13:18:48Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
+        "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.19,
+      "source_class_rank": 29,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-c0621293ea05",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.587,
+        "gravity": 0.0,
+        "prominence": 0.815
+      },
+      "newest_published_at": "2026-12-26T11:10:31Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "cnn.com",
+        "summary": "",
+        "title": "London's facial recognition cameras blur the lines between security and privacy",
+        "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr"
+      },
+      "score": 0.23,
+      "source_class_rank": 29,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-a6cc73f454ac",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:51Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Dc News Now",
+        "summary": "Quiet Saturday, nor'easter brings rain and snow Sunday-Monday",
+        "title": "Pleasant Saturday, nor'easter on the way",
+        "url": "https://www.dcnewsnow.com/weather/weather-forecast/pleasant-saturday-noreaster-on-the-way/"
+      },
+      "score": 0.093,
+      "source_class_rank": 30,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e036cf5ab6cd",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.792,
+        "gravity": 0.0,
+        "prominence": 0.468
+      },
+      "newest_published_at": "2026-12-26T18:57:33Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "theguardian.com",
+        "summary": "",
+        "title": "Women 'groomed' by their female therapists",
+        "url": "https://www.theguardian.com/society/2026/dec/26/she-said-your-eyes-just-took-my-breath-away-the-women-groomed-by-their-female-therapists"
+      },
+      "score": 0.228,
+      "source_class_rank": 30,
+      "source_classes": [
+        "Hacker News"
       ],
       "supporting_articles": []
     },
@@ -106,644 +2290,19 @@
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.939,
+        "freshness": 0.632,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T23:21:36Z",
+      "newest_published_at": "2026-12-26T13:05:14Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "BBC News",
-        "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
         "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
       },
-      "score": 0.279,
-      "source_class_rank": 5,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-44f528a7c9ff",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.904,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T22:23:20Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "NPR",
-        "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
-        "title": "Faith leaders warn AI personhood would harm society",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
-      },
-      "score": 0.269,
-      "source_class_rank": 6,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-dcff6cb4a436",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.858,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T21:01:04Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-        "title": "Bruce Willis' wife calls for US dementia registry",
-        "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.255,
-      "source_class_rank": 7,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-d43e4f6f3514",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.807,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T19:26:38Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-        "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.24,
-      "source_class_rank": 8,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-b1adb7c75fc2",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.807,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T19:25:43Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
-        "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
-        "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.24,
-      "source_class_rank": 9,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-86f853f3ba50",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.806,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T19:24:16Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.",
-        "title": "UK sees one of its mildest Christmas Days on record",
-        "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.24,
-      "source_class_rank": 10,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-04df7b7ec616",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.789,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T18:50:32Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "NPR",
-        "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
-        "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp"
-      },
-      "score": 0.235,
-      "source_class_rank": 11,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-8d33ae620dee",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.783,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T18:38:38Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
-        "title": "Strictly Come Dancing crowns its Christmas champions",
-        "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.233,
-      "source_class_rank": 12,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-211fc16ed773",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.755,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T17:42:42Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-        "title": "Harry Potter fans and critics give their verdicts on new TV show",
-        "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.225,
-      "source_class_rank": 13,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-adb440976710",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.751,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T17:33:44Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "NPR",
-        "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
-        "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult"
-      },
-      "score": 0.223,
-      "source_class_rank": 14,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-fc3a0404736c",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.707,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T16:00:00Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "Snopes",
-        "summary": "The reports of pet deaths cited in social media posts concerned a different vaccine from the pharmaceutical company.",
-        "title": "Posts claim Merck's rabies vaccine is killing dogs and cats. Here's the truth",
-        "url": "https://www.snopes.com/fact-check/merck-vaccine-dogs-and-cats/"
-      },
-      "score": 0.21,
-      "source_class_rank": 15,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-376974083ea0",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.695,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T15:33:54Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
-        "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-        "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.207,
-      "source_class_rank": 16,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-04ab6fd8f9e1",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.695,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T15:33:18Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "Science Daily",
-        "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
-        "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
-      },
-      "score": 0.207,
-      "source_class_rank": 17,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-9f4475f3046d",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.689,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T15:19:36Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
-        "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-        "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.205,
-      "source_class_rank": 18,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-b49f83f45e9c",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.685,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T15:10:04Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
-        "title": "Watch: The King's Christmas message in full",
-        "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.204,
-      "source_class_rank": 19,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-4bba856a8a3c",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.655,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T14:01:20Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-        "title": "China warns of global economic chaos over US chip law",
-        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.195,
-      "source_class_rank": 20,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-f160ccacf475",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.655,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T14:00:08Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "Financial Times",
-        "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
-        "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-        "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1"
-      },
-      "score": 0.195,
-      "source_class_rank": 21,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-261f670ebf6e",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.619,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T12:33:38Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "Science Daily",
-        "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also experienced improved cardiovascular fitness, fewer hospital admissions, and a reduced need for heart rhythm procedures.",
-        "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
-      },
-      "score": 0.184,
-      "source_class_rank": 22,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-bcf8ae7740b2",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.615,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T12:23:23Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.",
-        "title": "Murder arrest after man found stabbed in Birmingham house",
-        "url": "https://www.bbc.co.uk/news/articles/cwm22l418qnno?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.183,
-      "source_class_rank": 23,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-bc546b4b2b13",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.615,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T12:21:37Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "NPR",
-        "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-        "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
-      },
-      "score": 0.183,
-      "source_class_rank": 24,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-fe95204c7b5f",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.608,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T12:04:29Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
-        "title": "When England's players held a Christmas panto",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.181,
-      "source_class_rank": 25,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-d92df60529cd",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.607,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T12:02:24Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "BBC News",
-        "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-        "title": "66 goals in 10 games - the most remarkable day in English football history?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss"
-      },
-      "score": 0.18,
-      "source_class_rank": 26,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-b3523bc79536",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.606,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T12:00:00Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "NPR",
-        "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
-        "title": "How AI companies can avoid paying their fair share",
-        "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share"
-      },
-      "score": 0.18,
-      "source_class_rank": 27,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-d7d72a3891ac",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.606,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T12:00:00Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "Snopes",
-        "summary": "The figure originated from a real report, but its findings require additional context.",
-        "title": "Did nearly 30K Canadians die while waiting for medical care? Here's what the data shows",
-        "url": "https://www.snopes.com/fact-check/canada-waitlist-deaths/"
-      },
-      "score": 0.18,
-      "source_class_rank": 28,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-63b8cb889a65",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.606,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T12:00:00Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "Wired",
-        "summary": "Apple\u2019s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro\u2019s lid.",
-        "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-        "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"
-      },
-      "score": 0.18,
-      "source_class_rank": 29,
-      "source_classes": [
-        "RSS"
-      ],
-      "supporting_articles": []
-    },
-    {
-      "article_count": 1,
-      "cluster_id": "cluster-e94f0898cee3",
-      "metrics": {
-        "coverage": 0.289,
-        "diversity": 0.25,
-        "freshness": 0.589,
-        "gravity": 0.0,
-        "prominence": 0.5
-      },
-      "newest_published_at": "2026-12-25T11:15:00Z",
-      "primary_source_class": "RSS",
-      "representative": {
-        "publisher": "Wired",
-        "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku\u2019s operating system makes it easy to use.",
-        "title": "Element Roku TV Smart Projector Review: Simply Budget",
-        "url": "https://www.wired.com/review/element-roku-tv-smart-projector/"
-      },
-      "score": 0.175,
+      "score": 0.188,
       "source_class_rank": 30,
       "source_classes": [
         "RSS"
@@ -752,23 +2311,73 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-4eb8d22098af",
+      "cluster_id": "cluster-6cdc7ff2b803",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.583,
+        "freshness": 0.571,
+        "gravity": 0.0,
+        "prominence": 0.835
+      },
+      "newest_published_at": "2026-12-26T10:26:18Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!<p>Would anyone recommend another solution?",
+        "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+        "url": "https://github.com/MaxGramser/homeassistant_espscreen"
+      },
+      "score": 0.227,
+      "source_class_rank": 31,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-81f9aeea0cc5",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:51Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "The Sentinel",
+        "summary": "Child-Friendly Police Officer Award 2026 goes to Assam SI Chhandotpal Gogoi for child protection work. Read about the recognition and Sishu Mitra programme.",
+        "title": "Assam SI Chhandotpal Gogoi Receives Child-Friendly Police Officer Award 2026",
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-si-chhandotpal-gogoi-receives-child-friendly-police-officer-award-2026"
+      },
+      "score": 0.093,
+      "source_class_rank": 31,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-882720b182b7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.63,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T11:00:28Z",
+      "newest_published_at": "2026-12-26T13:00:00Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "Ars Technica",
-        "summary": "This holiday season, give the gift of repairability.",
-        "title": "My smoke alarm expired like a carton of milk\u2014your holiday gadgets don\u2019t have to",
-        "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+        "publisher": "NPR",
+        "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
+        "title": "Perspective: Another year, another chat with the man in the big red suit",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit"
       },
-      "score": 0.173,
+      "score": 0.187,
       "source_class_rank": 31,
       "source_classes": [
         "RSS"
@@ -777,23 +2386,73 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-9897ea4e8635",
+      "cluster_id": "cluster-75c21616f04f",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.583,
+        "freshness": 0.837,
+        "gravity": 0.0,
+        "prominence": 0.394
+      },
+      "newest_published_at": "2026-12-26T20:22:55Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "nonstationary.substack.com",
+        "summary": "",
+        "title": "It's Not That Impressive",
+        "url": "https://nonstationary.substack.com/p/its-not-that-impressive"
+      },
+      "score": 0.222,
+      "source_class_rank": 32,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3d2cdbf0aea8",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:47Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Yahoo! News",
+        "summary": "Dabo Swinney and the Clemson Tigers have four days left to prepare for a quarterback they have barely seen on film. The Tigers play the Oklahoma State Cowboys in the Pop-Tarts Bowl on Tuesday, and both teams will be without some of the players who got them there. Broderick Vehrs, a true freshman, will make [\u2026] The post What Clemson HC Dabo Swinney said about Oklahoma State\u2019s new quarterback before Pop-Tarts Bowl appeared first on Gridiron Heroics.",
+        "title": "What Clemson HC Dabo Swinney said about Oklahoma State\u2019s new quarterback before Pop-Tarts Bowl",
+        "url": "https://sports.yahoo.com/college-football/articles/clemson-hc-dabo-swinney-said-130447324.html"
+      },
+      "score": 0.093,
+      "source_class_rank": 32,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-09d4a0ed3e56",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.606,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T11:00:08Z",
+      "newest_published_at": "2026-12-26T12:00:00Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "Financial Times",
-        "summary": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
-        "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-        "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"
+        "publisher": "Wired",
+        "summary": "Apple\u2019s first folding phone supports the $79 Apple Pencil USB-C, but that doesn\u2019t mean you should buy one.",
+        "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+        "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/"
       },
-      "score": 0.173,
+      "score": 0.18,
       "source_class_rank": 32,
       "source_classes": [
         "RSS"
@@ -802,23 +2461,73 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-5e81bca3c77c",
+      "cluster_id": "cluster-021dc0cf726e",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.583,
+        "freshness": 0.735,
+        "gravity": 0.0,
+        "prominence": 0.508
+      },
+      "newest_published_at": "2026-12-26T17:00:32Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "ianbarber.blog",
+        "summary": "",
+        "title": "Why doesn't the compiler do that?",
+        "url": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/"
+      },
+      "score": 0.22,
+      "source_class_rank": 33,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d51965cd3d07",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:46Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Chroniclelive Co Uk",
+        "summary": "The annual event, which is organised by the Red Sky Foundation and Sunderland Lions, was attended by around 700 people, with many in fancy dress",
+        "title": "Sunderland Boxing Day dip in pictures as hundreds descend on Seaburn beach",
+        "url": "https://www.chroniclelive.co.uk/news/north-east-news/gallery/sunderland-boxing-day-dip-pictures-35106131"
+      },
+      "score": 0.093,
+      "source_class_rank": 33,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-5934c100a3fc",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.595,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T11:00:00Z",
+      "newest_published_at": "2026-12-26T11:32:03Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "Snopes",
-        "summary": "From claims of stiffing contractors to alleged FBI raids, we dug into our archives for recent investigations into the former president.",
-        "title": "12 rumors about Obama that spread after he left office, fact-checked",
-        "url": "https://www.snopes.com/collections/obama-rumors-collection/"
+        "publisher": "NPR",
+        "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
       },
-      "score": 0.173,
+      "score": 0.177,
       "source_class_rank": 33,
       "source_classes": [
         "RSS"
@@ -827,23 +2536,73 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-1d77a6462034",
+      "cluster_id": "cluster-1c944997d216",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.583,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:45Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Yardbarker",
+        "summary": "Former Rangers loanee Amad Diallo could be on his way out of Manchester United after failing to impress Mauricio Pochettino. The Argentine took over the reins of the relegation-threatened club in February and appeared to give all his players a chance to prove their worth.",
+        "title": "Former Rangers flop Amad Diallo could be set for Manchester United exit in January",
+        "url": "https://www.yardbarker.com/soccer/articles/former_rangers_flop_amad_diallo_could_be_set_for_manchester_united_exit_in_january/s1_17891_44761538"
+      },
+      "score": 0.093,
+      "source_class_rank": 34,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-957ddd24a872",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.932,
+        "gravity": 0.0,
+        "prominence": 0.277
+      },
+      "newest_published_at": "2026-12-26T23:10:56Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "theatlantic.com",
+        "summary": "",
+        "title": "The State That DOGE'd Itself",
+        "url": "https://www.theatlantic.com/politics/2026/12/florida-amendment-3-austerity-doge/689919/"
+      },
+      "score": 0.215,
+      "source_class_rank": 34,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-db2815ab8d87",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.595,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T11:00:00Z",
+      "newest_published_at": "2026-12-26T11:31:00Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "Wired",
-        "summary": "Apple\u2019s iPhone Duo finally made folding phones impossible to ignore\u2014and gave Android rivals a sudden boost.",
-        "title": "Folding Phones Finally Broke Through in 2026",
-        "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/"
+        "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
+        "title": "Best Puffer Jacket (2026): Patagonia, Arc\u2019teryx, REI",
+        "url": "https://www.wired.com/gallery/the-best-puffer-jacket/"
       },
-      "score": 0.173,
+      "score": 0.177,
       "source_class_rank": 34,
       "source_classes": [
         "RSS"
@@ -852,7 +2611,7 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-8b6c568cd129",
+      "cluster_id": "cluster-37232ff13c13",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
@@ -860,13 +2619,13 @@
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T11:00:00Z",
+      "newest_published_at": "2026-12-26T11:00:00Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "Wired",
-        "summary": "In 2026, I couldn\u2019t spend time online without seeing ads for \u201canti-doomscrolling hobbies.\u201d But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
-        "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-        "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/"
+        "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+        "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+        "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/"
       },
       "score": 0.173,
       "source_class_rank": 35,
@@ -877,21 +2636,121 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-a06d05ceced4",
+      "cluster_id": "cluster-4c1da20edd13",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.582,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:44Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Wsbt 22",
+        "summary": "No injuries reported after fire breaks out inside Fairfield Jr./Sr. High School",
+        "title": "No injuries reported after fire breaks out inside Fairfield Jr./Sr. High School",
+        "url": "https://wsbt.com/news/local/fire-flames-smoke-water-trucks-firefighters-school-buildling-ceiling-hallway-damage-minor-smoke-detecor-safety-system-repairs-cleanup-fairfield-jr-sr-high-school-junior-senior-goshen-elkhart-county-indiana"
+      },
+      "score": 0.093,
+      "source_class_rank": 35,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-84fbce845130",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.888,
+        "gravity": 0.0,
+        "prominence": 0.307
+      },
+      "newest_published_at": "2026-12-26T21:54:18Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "cbc.ca",
+        "summary": "",
+        "title": "Student on the hook for $10K after challenging bad grade on ethics exam in court",
+        "url": "https://www.cbc.ca/news/canada/ottawa/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethics-exam-in-court-9.7447188"
+      },
+      "score": 0.212,
+      "source_class_rank": 35,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e1efdcb89aa8",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.873,
+        "gravity": 0.0,
+        "prominence": 0.312
+      },
+      "newest_published_at": "2026-12-26T21:27:34Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "youtube.com",
+        "summary": "",
+        "title": "How Coding with AI Made Me a Dumber Software Engineer",
+        "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo"
+      },
+      "score": 0.21,
+      "source_class_rank": 36,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-847057472df5",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:43Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Cedar News",
+        "summary": "\u0646\u064f\u0634\u0631 \u0647\u0630\u0627 \u0627\u0644\u0645\u0642\u0627\u0644 \u0623\u0648\u0644\u0627\u064b \u0639\u0628\u0631 Cedarnews.net. \u0644\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u062e\u0628\u0627\u0631 \u0648\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u062d\u0635\u0631\u064a\u0629\u060c \u0632\u0648\u0631\u0648\u0646\u0627 \u0639\u0644\u0649 \u0645\u0648\u0642\u0639\u0646\u0627. NYC councilman demands: NYC Councilman Phil Wong demands a DOE probe after reports exposed the violent school pasts of teens accused of killing Jacky Liang. \u062a\u0645 \u0646\u0634\u0631 \u0647\u0630\u0627 \u0627\u0644\u062e\u0628\u0631 \u0639\u0628\u0631 \u0645\u0648\u0642\u0639 Cedarnews \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a. \u0644\u0644\u0627\u0637\u0644\u0627\u0639 \u0639\u0644\u0649 \u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u062e\u0628\u0627\u0631 \u0627\u0644\u0639\u0627\u062c\u0644\u0629 \u0648\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u062d\u0635\u0631\u064a\u0629\u060c \u0632\u0648\u0631\u0648\u0627 \u0645\u0648\u0642\u0639\u0646\u0627 \u0627\u0644\u0631\u0633\u0645\u064a.",
+        "title": "NYC councilman demands DOE discipline overhaul after Jacky Liang subway-stomping murder",
+        "url": "https://cedarnews.net/newstasks/1346119/nyc-councilman-demands-doe-discipline-overhaul-jacky/"
+      },
+      "score": 0.093,
+      "source_class_rank": 36,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-9e7f2f932030",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.583,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T10:56:42Z",
+      "newest_published_at": "2026-12-26T11:00:00Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "NPR",
-        "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-        "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-        "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+        "publisher": "Wired",
+        "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn\u2019t such a pain to use.",
+        "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+        "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/"
       },
       "score": 0.173,
       "source_class_rank": 36,
@@ -902,23 +2761,48 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-b214e09cf183",
+      "cluster_id": "cluster-1d392dc70701",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.572,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:43Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Press Trust Of Kashmir",
+        "summary": "BARAMULLA, DECEMBER 26(PTK): Amid continued snowfall across Kashmir, Sub-Divisional Magistrate (SDM) Pattan, Gulzar Ahmad, accompanied by the concerned Tehsildar, today visited various\u2026",
+        "title": "SDM Pattan inspects Essential Services across Sub-Division amid Snowfall",
+        "url": "https://presstrustofkashmir.com/sdm-pattan-inspects-essential-services-across-sub-division-amid-snowfall/"
+      },
+      "score": 0.093,
+      "source_class_rank": 37,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-aaba9ec118ae",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.583,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T10:30:00Z",
+      "newest_published_at": "2026-12-26T11:00:00Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "Wired",
-        "summary": "Shopping for a laptop can be infuriating. Here\u2019s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
-        "title": "Everything to Look for When Buying a New Laptop Right Now",
-        "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/"
+        "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses\u2014and Jeff Probst gets pissed.",
+        "title": "Prediction Markets Are Ruining Reality TV",
+        "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/"
       },
-      "score": 0.17,
+      "score": 0.173,
       "source_class_rank": 37,
       "source_classes": [
         "RSS"
@@ -927,23 +2811,73 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-19d1ff09c5e6",
+      "cluster_id": "cluster-d13ce1b786de",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.561,
+        "freshness": 0.662,
+        "gravity": 0.0,
+        "prominence": 0.549
+      },
+      "newest_published_at": "2026-12-26T14:18:15Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "last-page-game.vercel.app",
+        "summary": "a stickman game set inside a school notebook",
+        "title": "Show HN: Last Page",
+        "url": "https://last-page-game.vercel.app"
+      },
+      "score": 0.207,
+      "source_class_rank": 37,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-c3fbe875ddb7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.961,
+        "gravity": 0.0,
+        "prominence": 0.219
+      },
+      "newest_published_at": "2026-12-26T23:58:07Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "phoronix.com",
+        "summary": "",
+        "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4/F2FS/Btrfs/XFS Benchmarks",
+        "url": "https://www.phoronix.com/review/bcachefs-openzfs-2026"
+      },
+      "score": 0.205,
+      "source_class_rank": 38,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-cafde92ef5f0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.572,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T10:00:00Z",
+      "newest_published_at": "2026-12-26T10:30:00Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "NPR",
-        "summary": "The message is known as Jesus'\u00a0 \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
-        "title": "How 'love thy neighbor' became a political rallying cry",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry"
+        "publisher": "Wired",
+        "summary": "Level up your AI interactions, even if you\u2019re not on a paid Gemini plan.",
+        "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
+        "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
       },
-      "score": 0.167,
+      "score": 0.17,
       "source_class_rank": 38,
       "source_classes": [
         "RSS"
@@ -952,23 +2886,48 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-94af4b25c0d9",
+      "cluster_id": "cluster-cb4e705dae20",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.561,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:42Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Bne Intellinews",
+        "summary": "Gazprom expects 2027 EBITDA of at least RUB3.5 trillion ($42.7bn), after forecasting a record RUB4 trillion ($48.8bn) this year, chairman Viktor Zubkov said on December 22.",
+        "title": "CORPWATCH: Gazprom sees 2027 EBITDA of at least RUB3.5tn after record RUB4tn year as investment holds at $13bn",
+        "url": "https://www.intellinews.com/corpwatch-gazprom-sees-2027-ebitda-of-at-least-rub3-5tn-after-record-rub4tn-year-as-investment-holds-at-13bn/"
+      },
+      "score": 0.093,
+      "source_class_rank": 38,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-2c85898f6772",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.572,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T10:00:00Z",
+      "newest_published_at": "2026-12-26T10:30:00Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "Wired",
-        "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here\u2019s how it works.",
-        "title": "This Is What a Quantum Guitar Sounds Like",
-        "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"
+        "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+        "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+        "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/"
       },
-      "score": 0.167,
+      "score": 0.17,
       "source_class_rank": 39,
       "source_classes": [
         "RSS"
@@ -977,23 +2936,73 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-b83d86ea6f18",
+      "cluster_id": "cluster-5900300478c2",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.557,
+        "freshness": 0.793,
+        "gravity": 0.0,
+        "prominence": 0.367
+      },
+      "newest_published_at": "2026-12-26T18:58:43Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "nycoverworld.volkopat.me",
+        "summary": "When I first came across this project I was wondering what would a game be like in this? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46721802\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46721802</a><p>Purely vibecoded with a combined effort of Opus 5.6, Astra 6.3 and Neon, gave direction, pointed out bugs, initially wanted to build out a pokemon emeraldesque version of an open world game but it was hard to get that implemented in 3D.<p>Wanted a 1:1 parity with NYC, with",
+        "title": "Show HN: NYC Overworld \u2013 a 1:1 free-roam Manhattan in the browser",
+        "url": "https://nycoverworld.volkopat.me"
+      },
+      "score": 0.204,
+      "source_class_rank": 39,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-65866699b684",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:40Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "Digg",
+        "summary": "The Financial Times reports Amazon executives are wary of Meta over data sharing and potential commissions.",
+        "title": "Amazon in talks to connect with OpenAI and Meta AI agents, FT reports",
+        "url": "https://digg.com/tech/g2j502ps"
+      },
+      "score": 0.093,
+      "source_class_rank": 39,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-54fabcbe52af",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.561,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T09:47:36Z",
+      "newest_published_at": "2026-12-26T10:00:00Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "NPR",
-        "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
-        "title": "Morning news brief",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief"
+        "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting \u2014 even helping to change state law.",
+        "title": "How one family went from auto shop owners to environmental campaigners",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate"
       },
-      "score": 0.166,
+      "score": 0.167,
       "source_class_rank": 40,
       "source_classes": [
         "RSS"
@@ -1002,23 +3011,98 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-6f37c8eba924",
+      "cluster_id": "cluster-4576a1d47e3e",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.557,
+        "freshness": 0.632,
+        "gravity": 0.0,
+        "prominence": 0.0
+      },
+      "newest_published_at": "2026-12-26T13:04:40Z",
+      "primary_source_class": "NewsData",
+      "representative": {
+        "publisher": "The Hindu",
+        "summary": "",
+        "title": "Top news of the day: Hasina says death warrant doesn\u2019t deter her return to Bangladesh; nine killed in avalanches, rockfall in Kashmir, Ladakh; and more",
+        "url": "https://www.thehindu.com/news/national/top-news-of-the-day-on-december-26-2026/article71859164.ece"
+      },
+      "score": 0.093,
+      "source_class_rank": 40,
+      "source_classes": [
+        "NewsData"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-799f4554a7eb",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.711,
+        "gravity": 0.0,
+        "prominence": 0.462
+      },
+      "newest_published_at": "2026-12-26T16:07:58Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "news.ycombinator.com",
+        "summary": "I was just wondering what the HN crowd thinks about this.<p>The gist of the lean startup method is build a simple MVP, put it in front of customers, learn from their feedback, and improve it.<p>Is this still the way to go after AI&#x2F;LLMs?",
+        "title": "Ask HN: Is the \"Lean Startup\" Approach Dead in 2026?",
+        "url": "https://news.ycombinator.com/item?id=51062685"
+      },
+      "score": 0.203,
+      "source_class_rank": 40,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-3c05a2a5277e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.488,
+        "gravity": 0.0,
+        "prominence": 0.87
+      },
+      "newest_published_at": "2026-12-26T06:21:09Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "science.org",
+        "summary": "",
+        "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+      },
+      "score": 0.199,
+      "source_class_rank": 41,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-da998f7447e8",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.561,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T09:47:07Z",
+      "newest_published_at": "2026-12-26T10:00:00Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "NPR",
-        "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions.",
-        "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes"
+        "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+        "title": "Ahead of 2028, Vance navigates the VP trap",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap"
       },
-      "score": 0.165,
+      "score": 0.167,
       "source_class_rank": 41,
       "source_classes": [
         "RSS"
@@ -1027,23 +3111,48 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-f5a0c9eaac67",
+      "cluster_id": "cluster-2c0306d8289c",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.556,
+        "freshness": 0.692,
+        "gravity": 0.0,
+        "prominence": 0.464
+      },
+      "newest_published_at": "2026-12-26T15:26:31Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "news.ycombinator.com",
+        "summary": "I wanted to protect myself from AI driven attacks. So the simplest solution was to attack&#x2F;pentest yourself. Claude and codex refused and I can&#x27;t self-host. So I used DeepSeek harness with API key to attack our prod server. I gave it access to the codebase as well. It found a HIGH vulnerability and wrote an exploit to prove it. I had asked codex and claude multiple times to check the codebase for vulnerabilities. They found some low vulns but not this. But DeepSeek found it and I fixed ",
+        "title": "Attack yourself using DeepSeek API",
+        "url": "https://news.ycombinator.com/item?id=51062079"
+      },
+      "score": 0.198,
+      "source_class_rank": 42,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-55a32839c9b1",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.561,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T09:46:32Z",
+      "newest_published_at": "2026-12-26T10:00:00Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "NPR",
-        "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
-        "title": "Woman recalls how she became an organ donor for a child",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child"
+        "publisher": "Wired",
+        "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+        "title": "You\u2019ll Need to Update Your Phone More Often Now",
+        "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
       },
-      "score": 0.165,
+      "score": 0.167,
       "source_class_rank": 42,
       "source_classes": [
         "RSS"
@@ -1052,23 +3161,23 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-48602b56ced8",
+      "cluster_id": "cluster-8916cdc608b9",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.555,
+        "freshness": 0.561,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T09:43:10Z",
+      "newest_published_at": "2026-12-26T10:00:00Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "BBC News",
-        "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England\u2019s tour of South Africa after having an eye operation on Christmas Eve.",
-        "title": "Tribe out of tour after Christmas Eve eye surgery",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss"
+        "publisher": "Wired",
+        "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
+        "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+        "url": "https://www.wired.com/story/att-vs-tmobile/"
       },
-      "score": 0.165,
+      "score": 0.167,
       "source_class_rank": 43,
       "source_classes": [
         "RSS"
@@ -1077,23 +3186,73 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-805fd2a7e855",
+      "cluster_id": "cluster-cc9cee5993fa",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.539,
+        "freshness": 0.894,
+        "gravity": 0.0,
+        "prominence": 0.247
+      },
+      "newest_published_at": "2026-12-26T22:05:23Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "erwinflaming.ca",
+        "summary": "",
+        "title": "Mars Cannot Be Observed",
+        "url": "https://erwinflaming.ca/mars"
+      },
+      "score": 0.198,
+      "source_class_rank": 43,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-297b81c969bb",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.497,
+        "gravity": 0.0,
+        "prominence": 0.821
+      },
+      "newest_published_at": "2026-12-26T06:49:32Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "datatracker.ietf.org",
+        "summary": "",
+        "title": "Happy Eyeballs v3 in Firefox",
+        "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"
+      },
+      "score": 0.196,
+      "source_class_rank": 44,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-02456db764a0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.543,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T08:56:25Z",
+      "newest_published_at": "2026-12-26T09:09:57Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "Science Daily",
-        "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the drug intermittently remained 20% heavier than those treated continuously.",
-        "title": "Ozempic may become less effective every time you stop and restart it",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm"
+        "publisher": "NPR",
+        "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
       },
-      "score": 0.16,
+      "score": 0.162,
       "source_class_rank": 44,
       "source_classes": [
         "RSS"
@@ -1102,23 +3261,48 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-0eb9aa0120e9",
+      "cluster_id": "cluster-2d2779773161",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.532,
+        "freshness": 0.58,
+        "gravity": 0.0,
+        "prominence": 0.603
+      },
+      "newest_published_at": "2026-12-26T10:52:03Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "en.wikipedia.org",
+        "summary": "",
+        "title": "Logic Theorist",
+        "url": "https://en.wikipedia.org/wiki/Logic_Theorist"
+      },
+      "score": 0.19,
+      "source_class_rank": 45,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-b37cbc760a83",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.49,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T08:35:33Z",
+      "newest_published_at": "2026-12-26T06:29:17Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "BBC News",
-        "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-        "title": "The 26 best sports photos of 2026 - and the stories behind them",
-        "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss"
+        "publisher": "Science Daily",
+        "summary": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean life.",
+        "title": "Arctic sea ice is hiding far more life than scientists expected",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
       },
-      "score": 0.158,
+      "score": 0.146,
       "source_class_rank": 45,
       "source_classes": [
         "RSS"
@@ -1127,7 +3311,32 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-0a6e3a611331",
+      "cluster_id": "cluster-4ac7296bdc39",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.831,
+        "gravity": 0.0,
+        "prominence": 0.27
+      },
+      "newest_published_at": "2026-12-26T20:11:08Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "",
+        "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+        "url": "https://github.com/MuhammadSadiyev/zllm"
+      },
+      "score": 0.19,
+      "source_class_rank": 46,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-854a4102ee49",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
@@ -1135,13 +3344,13 @@
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T05:05:00Z",
+      "newest_published_at": "2026-12-26T05:05:00Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "NASA",
-        "summary": "APOD Science APOD APOD: 2026 December 25 \u2013\u2026 Today\u2019s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss \u00a0 APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region [&#8230;]",
-        "title": "APOD: 2026 December 25 \u2013 Star Forming Region S106: The Celestial Snow Angel",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+        "summary": "APOD Science APOD APOD: 2026 December 26 \u2013\u2026 Today\u2019s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss \u00a0 APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by [&#8230;]",
+        "title": "APOD: 2026 December 26 \u2013 Starry Night by Jean-Fran\u00e7ois Millet",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
       },
       "score": 0.138,
       "source_class_rank": 46,
@@ -1152,7 +3361,32 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-072e45b7bb92",
+      "cluster_id": "cluster-22c9e8d82255",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.538,
+        "gravity": 0.0,
+        "prominence": 0.671
+      },
+      "newest_published_at": "2026-12-26T08:55:13Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "nick-black.com",
+        "summary": "",
+        "title": "Glibc cbrt is not monotonic",
+        "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic"
+      },
+      "score": 0.188,
+      "source_class_rank": 47,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-cd649d76093b",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
@@ -1160,13 +3394,13 @@
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T05:00:18Z",
+      "newest_published_at": "2026-12-26T05:00:20Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "Financial Times",
-        "summary": "This is the season for temporarily liberating ourselves from the tyranny of the new",
-        "title": "There\u2019s a reason we return to old films at Christmas",
-        "url": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5"
+        "summary": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
+        "title": "Saab: the Swedish defence champion riding Europe\u2019s rearmament wave",
+        "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1"
       },
       "score": 0.138,
       "source_class_rank": 47,
@@ -1177,7 +3411,7 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-c3640d9d3150",
+      "cluster_id": "cluster-13630080964a",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
@@ -1185,13 +3419,13 @@
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T05:00:18Z",
+      "newest_published_at": "2026-12-26T05:00:20Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "Financial Times",
-        "summary": "Michael Burry\u2019s endorsement helps restore confidence in market for vintage champagne and burgundy",
-        "title": "Wine investors toast gains after three years in the red",
-        "url": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1"
+        "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+        "title": "German winemakers go teetotal as drinkers shy away from alcohol",
+        "url": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1"
       },
       "score": 0.138,
       "source_class_rank": 48,
@@ -1202,7 +3436,32 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-933fb29d0a78",
+      "cluster_id": "cluster-640516f4a1c9",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.484,
+        "gravity": 0.0,
+        "prominence": 0.766
+      },
+      "newest_published_at": "2026-12-26T06:07:48Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "archaeologymag.com",
+        "summary": "",
+        "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+        "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+      },
+      "score": 0.182,
+      "source_class_rank": 48,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-d4c93ac7bf1c",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
@@ -1210,13 +3469,13 @@
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T05:00:09Z",
+      "newest_published_at": "2026-12-26T05:00:20Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "Financial Times",
-        "summary": "Prices at world\u2019s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
-        "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
-        "url": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1"
+        "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+        "title": "China on course for $300bn tax record after crackdown on wealthy",
+        "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1"
       },
       "score": 0.138,
       "source_class_rank": 49,
@@ -1227,7 +3486,32 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-37b9d4bc0267",
+      "cluster_id": "cluster-a5b8022dedf7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.895,
+        "gravity": 0.0,
+        "prominence": 0.181
+      },
+      "newest_published_at": "2026-12-26T22:07:50Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "cs.cmu.edu",
+        "summary": "",
+        "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004) [pdf]",
+        "url": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf"
+      },
+      "score": 0.181,
+      "source_class_rank": 49,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-a49343d54c3c",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
@@ -1235,13 +3519,13 @@
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T05:00:09Z",
+      "newest_published_at": "2026-12-26T05:00:20Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "Financial Times",
-        "summary": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community",
-        "title": "\u2018Technologies come and go\u2019: inside Oxford\u2019s great library",
-        "url": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1"
+        "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
+        "title": "Stop checking your phone and embrace Twixtmas",
+        "url": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3"
       },
       "score": 0.138,
       "source_class_rank": 50,
@@ -1252,7 +3536,32 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-5a7314a731f8",
+      "cluster_id": "cluster-854ddd5c517b",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.527,
+        "gravity": 0.0,
+        "prominence": 0.64
+      },
+      "newest_published_at": "2026-12-26T08:22:22Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "moonotype.jross.dev",
+        "summary": "",
+        "title": "Moonotype: A font that runs Lua",
+        "url": "https://moonotype.jross.dev/"
+      },
+      "score": 0.179,
+      "source_class_rank": 50,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-e6bccf05d7da",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
@@ -1260,13 +3569,13 @@
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T05:00:09Z",
+      "newest_published_at": "2026-12-26T05:00:10Z",
       "primary_source_class": "RSS",
       "representative": {
         "publisher": "Financial Times",
-        "summary": "Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs",
-        "title": "How the Gulf conflict reshaped the global airline map",
-        "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1"
+        "summary": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
+        "title": "Luxury yachts prove no safe harbour from cyber attack",
+        "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1"
       },
       "score": 0.138,
       "source_class_rank": 51,
@@ -1277,32 +3586,310 @@
     },
     {
       "article_count": 1,
-      "cluster_id": "cluster-225c54b725f3",
+      "cluster_id": "cluster-7c09247a1f7b",
       "metrics": {
         "coverage": 0.289,
         "diversity": 0.25,
-        "freshness": 0.436,
+        "freshness": 0.491,
+        "gravity": 0.0,
+        "prominence": 0.703
+      },
+      "newest_published_at": "2026-12-26T06:32:15Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "github.com",
+        "summary": "",
+        "title": "Bookworm is a 3D PDF reader",
+        "url": "https://github.com/resarytrew/bookworm"
+      },
+      "score": 0.176,
+      "source_class_rank": 51,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-db4d8081609c",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.463,
         "gravity": 0.0,
         "prominence": 0.5
       },
-      "newest_published_at": "2026-12-25T03:27:26Z",
+      "newest_published_at": "2026-12-26T05:00:10Z",
       "primary_source_class": "RSS",
       "representative": {
-        "publisher": "Science Daily",
-        "summary": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.",
-        "title": "A common dietary fat may be fueling chronic itching",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm"
+        "publisher": "Financial Times",
+        "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos\u2019s Blue Origin",
+        "title": "Amazon falls further behind Starlink in satellite internet race",
+        "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1"
       },
-      "score": 0.13,
+      "score": 0.138,
       "source_class_rank": 52,
       "source_classes": [
         "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-98a5983451ea",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.793,
+        "gravity": 0.0,
+        "prominence": 0.219
+      },
+      "newest_published_at": "2026-12-26T18:58:00Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "chimcisaac.co",
+        "summary": "",
+        "title": "Teaching Inkling 2 Mini to Play Inkling in Super Smash Bros",
+        "url": "https://chimcisaac.co/writing/inkling"
+      },
+      "score": 0.169,
+      "source_class_rank": 52,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-134076e0cec1",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.454,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T04:28:36Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Science Daily",
+        "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
+        "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+      },
+      "score": 0.135,
+      "source_class_rank": 53,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ba1ee1b2e9a4",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.39,
+        "gravity": 0.0,
+        "prominence": 0.841
+      },
+      "newest_published_at": "2026-12-26T00:31:37Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "michiganmedicine.org",
+        "summary": "",
+        "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+        "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
+      },
+      "score": 0.156,
+      "source_class_rank": 53,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-c2adc88e6775",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.412,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T02:00:09Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "Financial Times",
+        "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+        "title": "The wild year in the world\u2019s hottest stock market",
+        "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1"
+      },
+      "score": 0.123,
+      "source_class_rank": 54,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-2b1e6d64cfe0",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.392,
+        "gravity": 0.0,
+        "prominence": 0.786
+      },
+      "newest_published_at": "2026-12-26T00:39:14Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "asminternational.org",
+        "summary": "",
+        "title": "Thin NbP wires outperform copper in computer chips",
+        "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+      },
+      "score": 0.15,
+      "source_class_rank": 54,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-0ce321caae40",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.419,
+        "gravity": 0.0,
+        "prominence": 0.627
+      },
+      "newest_published_at": "2026-12-26T02:23:44Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "mindstalk.net",
+        "summary": "",
+        "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+        "url": "https://mindstalk.net/vinge/vinge-sing.html"
+      },
+      "score": 0.14,
+      "source_class_rank": 55,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-ffe89028953c",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.382,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T00:00:29Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+        "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+        "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.114,
+      "source_class_rank": 55,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-85989159592e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.501,
+        "gravity": 0.0,
+        "prominence": 0.421
+      },
+      "newest_published_at": "2026-12-26T07:02:46Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "hardenedvault.com",
+        "summary": "",
+        "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+        "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0"
+      },
+      "score": 0.137,
+      "source_class_rank": 56,
+      "source_classes": [
+        "Hacker News"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-aec51accaee7",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.382,
+        "gravity": 0.0,
+        "prominence": 0.5
+      },
+      "newest_published_at": "2026-12-26T00:00:17Z",
+      "primary_source_class": "RSS",
+      "representative": {
+        "publisher": "BBC News",
+        "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+        "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+        "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss"
+      },
+      "score": 0.114,
+      "source_class_rank": 56,
+      "source_classes": [
+        "RSS"
+      ],
+      "supporting_articles": []
+    },
+    {
+      "article_count": 1,
+      "cluster_id": "cluster-0112a269cb0e",
+      "metrics": {
+        "coverage": 0.289,
+        "diversity": 0.25,
+        "freshness": 0.411,
+        "gravity": 0.0,
+        "prominence": 0.598
+      },
+      "newest_published_at": "2026-12-26T01:53:14Z",
+      "primary_source_class": "Hacker News",
+      "representative": {
+        "publisher": "eevblog.com",
+        "summary": "",
+        "title": "In-browser STM32 bare metal Arduino-like IDE",
+        "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/"
+      },
+      "score": 0.134,
+      "source_class_rank": 57,
+      "source_classes": [
+        "Hacker News"
       ],
       "supporting_articles": []
     }
   ],
   "coverage": {
     "completed_source_classes": [
+      "gdelt",
+      "hacker_news",
+      "newsdata",
       "rss"
     ],
     "enabled_source_classes": [
@@ -1311,18 +3898,14 @@
       "hacker_news",
       "newsdata"
     ],
-    "missing_source_classes": [
-      "gdelt",
-      "hacker_news",
-      "newsdata"
-    ]
+    "missing_source_classes": []
   },
-  "generated_at": "2026-12-26T01:08:01.404628Z",
+  "generated_at": "2026-12-27T01:07:10.962086Z",
   "metrics": {
-    "published_clusters": 52,
-    "retained_articles": 52
+    "published_clusters": 153,
+    "retained_articles": 165
   },
-  "report_date": "2026-12-25",
-  "status": "PARTIAL DATA",
+  "report_date": "2026-12-26",
+  "status": "READY",
   "version": 2
 }
