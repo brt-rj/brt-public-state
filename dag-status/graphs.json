@@ -1,8 +1,8 @@
 {
   "hypecheck_daily": {
-    "end_date": "2026-12-27T00:13:28.441619+00:00",
-    "generated_at": "2026-12-27T00:13:31.488342+00:00",
-    "logical_date": "2026-12-27T00:00:00+00:00",
+    "end_date": "2026-12-28T00:16:18.184142+00:00",
+    "generated_at": "2026-12-28T00:16:20.882142+00:00",
+    "logical_date": "2026-12-28T00:00:00+00:00",
     "tasks": [
       {
         "downstream": [
@@ -64,7 +64,7 @@
         "downstream": [],
         "duration_seconds": null,
         "operator": "TriggerDagRunOperator",
-        "state": "success",
+        "state": "failed",
         "task_id": "trigger_dbt_transform"
       }
     ]
