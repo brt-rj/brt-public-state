@@ -12,8 +12,8 @@
   },
   "error": null,
   "freshness": {
-    "last_attempt_at": "2026-12-28T00:00:04.802109Z",
-    "last_success_at": "2026-12-28T00:00:04.802109Z"
+    "last_attempt_at": "2026-12-29T00:00:04.601230Z",
+    "last_success_at": "2026-12-29T00:00:04.601230Z"
   },
   "kpis": {
     "avg_observed_session_seconds": null,
@@ -25,10 +25,10 @@
   "ok": true,
   "status": "fresh",
   "table": [],
-  "updated_at": "2026-12-28T00:00:04.802109Z",
+  "updated_at": "2026-12-29T00:00:04.601230Z",
   "window": {
     "days": 30,
-    "end_at": "2026-12-28T00:00:00Z",
-    "start_at": "2026-11-28T00:00:00Z"
+    "end_at": "2026-12-29T00:00:00Z",
+    "start_at": "2026-11-29T00:00:00Z"
   }
 }
