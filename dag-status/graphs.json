@@ -144,9 +144,9 @@
     ]
   },
   "saas_fraud__main_pipeline": {
-    "end_date": "2026-12-28T00:07:20.516196+00:00",
-    "generated_at": "2026-12-28T00:07:23.691056+00:00",
-    "logical_date": "2026-12-28T00:00:00+00:00",
+    "end_date": "2026-12-29T00:02:15.988818+00:00",
+    "generated_at": "2026-12-29T00:02:18.669605+00:00",
+    "logical_date": "2026-12-29T00:00:00+00:00",
     "tasks": [
       {
         "downstream": [
@@ -161,7 +161,7 @@
         "downstream": [],
         "duration_seconds": null,
         "operator": "EmptyOperator",
-        "state": "upstream_failed",
+        "state": "success",
         "task_id": "end"
       },
       {
@@ -288,7 +288,7 @@
         ],
         "duration_seconds": null,
         "operator": "TriggerDagRunOperator",
-        "state": "failed",
+        "state": "success",
         "task_id": "trigger_dbt_transform"
       }
     ]
