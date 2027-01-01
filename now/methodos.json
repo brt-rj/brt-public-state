@@ -1,281 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:33:58.831386+00:00",
+  "generated_at": "2027-01-01T14:45:31.024466+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2026-12-24",
-    "type": "mixed",
-    "status": "partial",
+    "date": "2027-01-01",
+    "type": "cardio",
+    "status": "completed",
     "exercises": [
       {
-        "exercise": "Pull-ups",
-        "sets": 3,
-        "top_set_load_kg": 0,
-        "top_set_reps": 8
+        "exercise": "Outdoor Walk",
+        "sets": null,
+        "top_set_load_kg": null,
+        "top_set_reps": null
       }
     ]
   },
   "acwr": {
-    "asOfDate": "2026-12-24",
-    "acute": 109.98,
-    "chronic": 592.78,
-    "acwr": 0.19,
-    "zone": "lower_than_baseline",
-    "incomplete": false,
-    "incompleteSessions": [],
+    "asOfDate": "2027-01-01",
+    "acute": 170.49,
+    "chronic": 545.75,
+    "acwr": null,
+    "zone": "incomplete_data",
+    "incomplete": true,
+    "incompleteSessions": [
+      {
+        "date": "2027-01-01",
+        "sessionId": "e463ed6e-3603-4ed3-a842-e7057c3fdf9c",
+        "missing": [
+          "rpe"
+        ]
+      }
+    ],
     "loadBreakdown": [
-      {
-        "date": "2026-11-20",
-        "sessionId": "2f8cc64b-ec18-45f3-89ac-319f2c22ba52",
-        "durationMin": 19,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-20",
-        "sessionId": "46d8921c-db74-4adb-8b5b-b33f7fc06c59",
-        "durationMin": 28,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-20",
-        "sessionId": "4b241dbc-7b91-4777-877c-1f6fe28289c1",
-        "durationMin": 18,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-20",
-        "sessionId": "8ca6b567-5430-423c-a6fa-c554e3fd9760",
-        "durationMin": 27,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-20",
-        "sessionId": "95f15a4f-464c-4305-b16f-fa7ab4b1e746",
-        "durationMin": 20,
-        "sessionRpe": 2,
-        "load": 40
-      },
-      {
-        "date": "2026-11-21",
-        "sessionId": "49d38b2e-15c1-4a2d-aefa-465c4e51a3b8",
-        "durationMin": 37,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-21",
-        "sessionId": "52612b66-ddaf-4aaf-a68e-4e51dd46e94b",
-        "durationMin": 15,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-21",
-        "sessionId": "8a177487-4538-43ce-8fe9-b26f9ecb4be5",
-        "durationMin": 20,
-        "sessionRpe": 2,
-        "load": 40
-      },
-      {
-        "date": "2026-11-21",
-        "sessionId": "f275c189-90f7-42f1-ac5b-c877cf2c7f2a",
-        "durationMin": 26,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-22",
-        "sessionId": "28b225f1-70e0-47e8-ab44-1828f91c52a8",
-        "durationMin": 20,
-        "sessionRpe": 1,
-        "load": 20
-      },
-      {
-        "date": "2026-11-22",
-        "sessionId": "603b1f60-4f11-4879-bcb2-3a56ff895cf8",
-        "durationMin": 41,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-22",
-        "sessionId": "99ccd5c2-249c-434d-a47d-8687d7ea0fb8",
-        "durationMin": 21,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-22",
-        "sessionId": "fa003c5b-3640-4839-a091-684c058b8166",
-        "durationMin": 42,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-23",
-        "sessionId": "0895b939-b42c-4561-a2ab-a870ca51e154",
-        "durationMin": 22,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-23",
-        "sessionId": "6346f714-3b10-45da-abce-9277a6eba48f",
-        "durationMin": 20,
-        "sessionRpe": 2,
-        "load": 40
-      },
-      {
-        "date": "2026-11-23",
-        "sessionId": "9c7c6247-3e04-4f17-b63d-aed5b0a480db",
-        "durationMin": 21,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-23",
-        "sessionId": "de45c155-1746-47b6-bcfa-c8132b07f145",
-        "durationMin": 28,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-24",
-        "sessionId": "38a67b8b-81f3-4517-852c-1c274b293832",
-        "durationMin": 20,
-        "sessionRpe": 2,
-        "load": 40
-      },
-      {
-        "date": "2026-11-24",
-        "sessionId": "5e65ac7a-30e4-4e34-a996-2be24c0cc013",
-        "durationMin": 15,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-24",
-        "sessionId": "82399773-354a-45e4-a663-6396c894fcc9",
-        "durationMin": 33,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-24",
-        "sessionId": "fb6ab5c2-b162-449c-846b-6a87433530f0",
-        "durationMin": 15,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-25",
-        "sessionId": "0409e0d3-d23c-469d-981e-0695d6431d84",
-        "durationMin": 23,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-25",
-        "sessionId": "9fe1f037-c743-441c-ba03-b73fcfda56f5",
-        "durationMin": 28,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-25",
-        "sessionId": "a81ddbd4-5b0d-454d-8f3a-020f13d06d27",
-        "durationMin": 20,
-        "sessionRpe": 2,
-        "load": 40
-      },
-      {
-        "date": "2026-11-25",
-        "sessionId": "b861447a-b5bd-461d-9c1b-1063bc1d639b",
-        "durationMin": 10,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-25",
-        "sessionId": "e143fdc5-3e40-4f9f-8230-cd5bad4f30d2",
-        "durationMin": 18,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-26",
-        "sessionId": "0eea9847-6a08-49c2-b8f9-772ac7a19284",
-        "durationMin": 18,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-26",
-        "sessionId": "6289e500-eebb-496f-838b-64265b127e89",
-        "durationMin": 20,
-        "sessionRpe": 2,
-        "load": 40
-      },
-      {
-        "date": "2026-11-26",
-        "sessionId": "681402eb-3196-489b-bee7-2bcff1da2d69",
-        "durationMin": 28,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-26",
-        "sessionId": "9270684e-d3fe-4fc4-85a6-bdd7183116b7",
-        "durationMin": 27,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-26",
-        "sessionId": "f649b5c6-410c-44da-a2b1-f86b1ecae748",
-        "durationMin": 18,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-27",
-        "sessionId": "06a24a55-f1b8-49ea-90eb-7003b06f40dd",
-        "durationMin": 20,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-27",
-        "sessionId": "4808c9f4-d89d-463e-b64f-31032944bd65",
-        "durationMin": 17,
-        "sessionRpe": 0,
-        "load": 0
-      },
-      {
-        "date": "2026-11-27",
-        "sessionId": "4a413627-183b-49c1-b6d1-3f115aad73cb",
-        "durationMin": 26,
-        "sessionRpe": 1,
-        "load": 26
-      },
-      {
-        "date": "2026-11-27",
-        "sessionId": "4bc142f8-313b-41cc-a706-db3d9a4ab896",
-        "durationMin": 20,
-        "sessionRpe": 2,
-        "load": 40
-      },
-      {
-        "date": "2026-11-27",
-        "sessionId": "6c45e901-8116-4b34-b2fc-68a8abbabeb0",
-        "durationMin": 20,
-        "sessionRpe": 0,
-        "load": 0
-      },
       {
         "date": "2026-11-28",
         "sessionId": "b2aa1784-6271-4cec-92f7-ccbef2102646",
@@ -1001,6 +757,223 @@
         "date": "2026-12-24",
         "sessionId": "1a5a393a-d2c8-4d59-9321-f36e46199cb9",
         "durationMin": 26,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-24",
+        "sessionId": "363d4483-2608-4b20-9466-e6029caf2c19",
+        "durationMin": 17,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-24",
+        "sessionId": "625d6a15-65a9-34ec-9f58-7262ff89aa52",
+        "durationMin": 27.91450023651123,
+        "sessionRpe": 1,
+        "load": 27.91
+      },
+      {
+        "date": "2026-12-24",
+        "sessionId": "9d87aabf-881c-3181-a103-9876f35828dc",
+        "durationMin": 11,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-25",
+        "sessionId": "134c86a4-9d06-4052-8bbc-76bd753165f4",
+        "durationMin": 1,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-25",
+        "sessionId": "4cef41ca-0500-482f-b54e-86d8ea0252f7",
+        "durationMin": 18,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-25",
+        "sessionId": "b16fc1f9-8a16-4f7b-864a-4fb00751afb6",
+        "durationMin": 24,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-25",
+        "sessionId": "d46738fb-095d-486b-9ec1-8c77a40a3e50",
+        "durationMin": 37,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-25",
+        "sessionId": "f5f522de-7ca8-4ed9-ad44-75e8a809ddf8",
+        "durationMin": 1,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-25",
+        "sessionId": "fe80c3d2-799c-3199-8b5e-6e6f4b1ac40c",
+        "durationMin": 15,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-26",
+        "sessionId": "78a02805-52d6-4745-a0d6-9c46ff0d3396",
+        "durationMin": 16,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-27",
+        "sessionId": "16757c69-19d0-4141-a8a1-e1f729476307",
+        "durationMin": 43,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-27",
+        "sessionId": "c47a418e-8396-477f-84dd-52ed3af8d781",
+        "durationMin": 28,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-28",
+        "sessionId": "0e0ef9c2-e4f9-377c-9f48-8e43aa068bc4",
+        "durationMin": 47.268816232681274,
+        "sessionRpe": 1,
+        "load": 47.27
+      },
+      {
+        "date": "2026-12-28",
+        "sessionId": "a1541f94-619d-457a-b178-27c841280db8",
+        "durationMin": 48,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-28",
+        "sessionId": "fbab326c-42d7-336f-b4ca-2c455cf32f95",
+        "durationMin": 50,
+        "sessionRpe": 1,
+        "load": 50
+      },
+      {
+        "date": "2026-12-29",
+        "sessionId": "4c9e26b5-e336-4ba2-b76b-1e59ddb916ed",
+        "durationMin": 19,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-29",
+        "sessionId": "c399351d-33d8-355e-b539-b01d9c790605",
+        "durationMin": 21.024066880345345,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-29",
+        "sessionId": "f5279ee2-b097-4ecf-9311-cc5706e30e68",
+        "durationMin": 22,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-30",
+        "sessionId": "4ee5118a-fd03-4ede-adfa-838cfd096ce4",
+        "durationMin": 33,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-30",
+        "sessionId": "55138541-9fe7-3b84-8600-fa65d6a4dcbc",
+        "durationMin": 10,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-30",
+        "sessionId": "5925579b-fbf3-3d5b-8acf-387c63258ebd",
+        "durationMin": 31.311367079615593,
+        "sessionRpe": 1,
+        "load": 31.31
+      },
+      {
+        "date": "2026-12-30",
+        "sessionId": "64831073-49a8-4b22-8fd3-5cbfea10c2b3",
+        "durationMin": 20,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-31",
+        "sessionId": "89e388e8-11f2-4e13-aae8-7f36126cfae9",
+        "durationMin": 32,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-31",
+        "sessionId": "9de41e21-81ee-42a2-983f-c90168a1a726",
+        "durationMin": 22,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2026-12-31",
+        "sessionId": "b3b2cc3d-3df3-30c6-a208-59cb14b37fa3",
+        "durationMin": 41.90605044364929,
+        "sessionRpe": 1,
+        "load": 41.91
+      },
+      {
+        "date": "2027-01-01",
+        "sessionId": "1cf4ffdf-43b9-4078-b7bd-4339ddfe2028",
+        "durationMin": 28,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2027-01-01",
+        "sessionId": "42051018-1749-3efa-9108-4952082afe75",
+        "durationMin": 5,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2027-01-01",
+        "sessionId": "984bdec8-3bb0-4825-9a0e-29d2a65eee96",
+        "durationMin": 13,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2027-01-01",
+        "sessionId": "ab32f5c7-2bb6-4186-beef-725aa6e4cc44",
+        "durationMin": 27,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2027-01-01",
+        "sessionId": "e463ed6e-3603-4ed3-a842-e7057c3fdf9c",
+        "durationMin": 5,
+        "sessionRpe": null,
+        "load": null
+      },
+      {
+        "date": "2027-01-01",
+        "sessionId": "ea659efd-7c85-4b03-8616-649cff65337e",
+        "durationMin": 11,
         "sessionRpe": 0,
         "load": 0
       }
