@@ -1,29 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T14:45:29.535588+00:00",
+  "generated_at": "2027-01-02T13:19:58.732999+00:00",
   "ok": true,
-  "now_playing": null,
+  "now_playing": {
+    "name": "Hangova",
+    "artist": "Anirudh Ravichander, Heisenberg",
+    "album_art_url": "https://i.scdn.co/image/ab67616d0000b273b90520d9172e8beeaeb6449b",
+    "url": "https://open.spotify.com/track/1W8MIxJT69pJTJpAbmIBGM",
+    "is_playing": true
+  },
   "recently_played": [
     {
-      "name": "Das and Parvathy - Instrumental",
+      "name": "The Rose - Instrumental",
       "artist": "Anirudh Ravichander",
       "album_art_url": "https://i.scdn.co/image/ab67616d0000b273b90520d9172e8beeaeb6449b",
-      "url": "https://open.spotify.com/track/5fbtzFbCrxvSPBAP8vfkKu",
-      "played_at": "2027-01-01T14:34:16.649Z"
+      "url": "https://open.spotify.com/track/7FDcB7pALXFWow9RZul1DP",
+      "played_at": "2027-01-02T13:16:58.968Z"
     },
     {
-      "name": "Bum Baa Diga Diga",
-      "artist": "Anirudh Ravichander, Vedan, Heisenberg",
-      "album_art_url": "https://i.scdn.co/image/ab67616d0000b273b90520d9172e8beeaeb6449b",
-      "url": "https://open.spotify.com/track/7sNHxjkI4mzpmz6ZVS6TF7",
-      "played_at": "2027-01-01T14:11:52.343Z"
-    },
-    {
-      "name": "Echoes of DC - Instrumental",
+      "name": "Namaste",
       "artist": "Anirudh Ravichander",
       "album_art_url": "https://i.scdn.co/image/ab67616d0000b273b90520d9172e8beeaeb6449b",
-      "url": "https://open.spotify.com/track/61k1tSvHCWGeGQCZbGRXCz",
-      "played_at": "2027-01-01T14:05:55.424Z"
+      "url": "https://open.spotify.com/track/5WY5v1piCQgZmOFIDjVvL5",
+      "played_at": "2027-01-02T13:14:44.510Z"
+    },
+    {
+      "name": "Ain't Nobody",
+      "artist": "Anirudh Ravichander, Heisenberg, Ram Kumar",
+      "album_art_url": "https://i.scdn.co/image/ab67616d0000b273b90520d9172e8beeaeb6449b",
+      "url": "https://open.spotify.com/track/38mVCLnD3fyvFIJM7THeYz",
+      "played_at": "2027-01-02T13:04:49.182Z"
     }
   ],
   "profile_url": "https://open.spotify.com"
