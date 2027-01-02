@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T14:45:31.024466+00:00",
+  "generated_at": "2027-01-02T13:20:00.211873+00:00",
   "ok": true,
   "latest_session": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "type": "cardio",
     "status": "completed",
     "exercises": [
@@ -16,36 +16,14 @@
     ]
   },
   "acwr": {
-    "asOfDate": "2027-01-01",
+    "asOfDate": "2027-01-02",
     "acute": 170.49,
-    "chronic": 545.75,
-    "acwr": null,
-    "zone": "incomplete_data",
-    "incomplete": true,
-    "incompleteSessions": [
-      {
-        "date": "2027-01-01",
-        "sessionId": "e463ed6e-3603-4ed3-a842-e7057c3fdf9c",
-        "missing": [
-          "rpe"
-        ]
-      }
-    ],
+    "chronic": 532.75,
+    "acwr": 0.32,
+    "zone": "lower_than_baseline",
+    "incomplete": false,
+    "incompleteSessions": [],
     "loadBreakdown": [
-      {
-        "date": "2026-11-28",
-        "sessionId": "b2aa1784-6271-4cec-92f7-ccbef2102646",
-        "durationMin": 27,
-        "sessionRpe": 1,
-        "load": 27
-      },
-      {
-        "date": "2026-11-28",
-        "sessionId": "e18798fb-360f-413b-9f02-f576f378bbfa",
-        "durationMin": 25,
-        "sessionRpe": 1,
-        "load": 25
-      },
       {
         "date": "2026-11-29",
         "sessionId": "78c42a9f-ca17-4e3e-97f8-0e8936abe79b",
@@ -967,13 +945,20 @@
         "date": "2027-01-01",
         "sessionId": "e463ed6e-3603-4ed3-a842-e7057c3fdf9c",
         "durationMin": 5,
-        "sessionRpe": null,
-        "load": null
+        "sessionRpe": 0,
+        "load": 0
       },
       {
         "date": "2027-01-01",
         "sessionId": "ea659efd-7c85-4b03-8616-649cff65337e",
         "durationMin": 11,
+        "sessionRpe": 0,
+        "load": 0
+      },
+      {
+        "date": "2027-01-02",
+        "sessionId": "bce8ed9f-fb58-4af9-a4d2-1c877253ecc4",
+        "durationMin": 16,
         "sessionRpe": 0,
         "load": 0
       }
