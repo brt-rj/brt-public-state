@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "generated_at": "2027-01-02T01:08:06.438918Z",
+      "report_date": "2027-01-01",
+      "retained_articles": 459,
+      "status": "READY"
+    },
+    {
       "generated_at": "2027-01-01T01:07:17.648038Z",
       "report_date": "2026-12-31",
       "retained_articles": 191,
@@ -937,6 +943,6 @@
       "status": "PARTIAL DATA"
     }
   ],
-  "latest_report_date": "2026-12-31",
+  "latest_report_date": "2027-01-01",
   "version": 1
 }
